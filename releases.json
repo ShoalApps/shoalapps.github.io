@@ -23,6 +23,12 @@
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-linux.tar.gz"
       },
       {
+        "name": "CuttleNotes-mac.dmg",
+        "size": 63669451,
+        "sha256": "2dccea5e271e1b70c91d883ebe68199d4b8eb9694b06659b9dfd118bf9c65c5f",
+        "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-mac.dmg"
+      },
+      {
         "name": "CuttleNotes-windows.msi",
         "size": 63643444,
         "sha256": "93407e17039fc7b507b76f4c4dad17a1f93c1312e3e9ad3caf4604ad7e158d8e",
@@ -42,8 +48,8 @@
       },
       {
         "name": "Squill-mac.dmg",
-        "size": 73937649,
-        "sha256": "db06d82893d82de0f69bee02a88da28e18a9ded662a19bb638a0ce860ce98a8e",
+        "size": 63669451,
+        "sha256": "2dccea5e271e1b70c91d883ebe68199d4b8eb9694b06659b9dfd118bf9c65c5f",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-mac.dmg"
       },
       {
