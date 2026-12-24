@@ -40,14 +40,41 @@
   "angelfish": {
     "name": "Angelfish",
     "latest": {
-      "build": 100,
-      "date": "2026-12-24T18:52:15Z",
-      "size": 224962904,
-      "sha256": "87a755f84c20e48962af43b86f3e34baebc6894a9728d334ff9ab0c5d659259c",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-100/Angelfish.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-100"
+      "build": 101,
+      "date": "2026-12-24T19:10:22Z",
+      "size": 225008700,
+      "sha256": "c1357b83613bb0059fc47b950901aaadc927cca4ed795d116c9bce17357fe16f",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-101/Angelfish.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-101"
     },
     "notes": [
+      {
+        "build": 101,
+        "date": "2026-12-24T19:10:22Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-101",
+        "items": [
+          {
+            "title": "Your full history",
+            "body": "Open You → History → See all to search everything you've watched on this phone, remove single videos, or pause history."
+          },
+          {
+            "title": "Hide a channel",
+            "body": "Choose Hide this channel from a video's menu to keep it out of your feeds, search and suggestions. Change your mind in Settings → Hidden channels."
+          },
+          {
+            "title": "Bring your subscriptions",
+            "body": "Import them from NewPipe or Google Takeout, or export your own, without signing in. It's in Settings → Subscriptions."
+          },
+          {
+            "title": "More in the player",
+            "body": "Repeat a section, fine-tune the speed in small steps, share a video at the current time, and add ten minutes to the sleep timer."
+          },
+          {
+            "title": "Fixes",
+            "body": "Signing in no longer removes channels you followed on this phone, and bells stay as you set them. Try again carries on from where a video stopped, the quality you pick stays picked, comments no longer appear under the wrong video, and saved downloads that start in the background finish."
+          }
+        ]
+      },
       {
         "build": 100,
         "date": "2026-12-24T18:52:15Z",
