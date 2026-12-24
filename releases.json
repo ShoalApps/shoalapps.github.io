@@ -2,24 +2,42 @@
   "squill": {
     "name": "CuttleNotes",
     "latest": {
-      "build": 39,
-      "date": "2026-12-16T10:02:22Z",
-      "size": 18026677,
-      "sha256": "8d7253de494a268050814c2d26c163bdeab5f911e5bae110e6a43c1aec328ad1",
-      "url": "https://github.com/ShoalApps/squill/releases/download/build-39/Squill.apk",
-      "page": "https://github.com/ShoalApps/squill/releases/tag/build-39"
+      "build": 40,
+      "date": "2026-12-24T23:37:37Z",
+      "size": 18124977,
+      "sha256": "9924eae6145082a033fa3ae8e0209210ad1e371d6db8b0cecc63fb40f70b5217",
+      "url": "https://github.com/ShoalApps/squill/releases/download/build-40/Squill.apk",
+      "page": "https://github.com/ShoalApps/squill/releases/tag/build-40"
     },
     "desktop": [
       {
+        "name": "CuttleNotes-linux.deb",
+        "size": 57321264,
+        "sha256": "92ff3e76fab4d4b91f2bd0293c63175b8858d6a29970a8df27e83f601420b4f6",
+        "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-linux.deb"
+      },
+      {
+        "name": "CuttleNotes-linux.tar.gz",
+        "size": 66818633,
+        "sha256": "43f1edbbdf4f5fab5031975531de3e55d610bf839d5f63c3151b1a1b326b80db",
+        "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-linux.tar.gz"
+      },
+      {
+        "name": "CuttleNotes-windows.msi",
+        "size": 63643444,
+        "sha256": "93407e17039fc7b507b76f4c4dad17a1f93c1312e3e9ad3caf4604ad7e158d8e",
+        "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-windows.msi"
+      },
+      {
         "name": "Squill-linux.deb",
-        "size": 58444506,
-        "sha256": "f54b847d89ba8c24313a8320aec7cdd29ff4c3cb40e29774e56aed2a4e70df88",
+        "size": 57321264,
+        "sha256": "92ff3e76fab4d4b91f2bd0293c63175b8858d6a29970a8df27e83f601420b4f6",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.deb"
       },
       {
         "name": "Squill-linux.tar.gz",
-        "size": 68630590,
-        "sha256": "0a3cc098febd591c5dc2067ea0a7c9c08d0a0480b3e8306a0e757bea1d3ebf31",
+        "size": 66818633,
+        "sha256": "43f1edbbdf4f5fab5031975531de3e55d610bf839d5f63c3151b1a1b326b80db",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.tar.gz"
       },
       {
@@ -30,24 +48,110 @@
       },
       {
         "name": "Squill-windows.msi",
-        "size": 64769365,
-        "sha256": "b07b3a1d687350ff4e58f7139fd689ab5147075ce2e889d2b105980582cd41a5",
+        "size": 63643444,
+        "sha256": "93407e17039fc7b507b76f4c4dad17a1f93c1312e3e9ad3caf4604ad7e158d8e",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-windows.msi"
       }
     ],
-    "notes": []
+    "notes": [
+      {
+        "build": 40,
+        "date": "2026-12-24T23:37:37Z",
+        "page": "https://github.com/ShoalApps/squill/releases/tag/build-40",
+        "items": [
+          {
+            "title": "Type a time in a reminder",
+            "body": "Write \"call mum tomorrow 5pm\" or \"bins every other tuesday\" and tap once to set it."
+          },
+          {
+            "title": "Repeats that fit",
+            "body": "Every 2 weeks, every 3 months, or only on the days you choose. Update Squill on all your devices, as older versions ring on the plain repeat."
+          },
+          {
+            "title": "Find reminders, and undo",
+            "body": "Search them, and take back a tick or a delete, on the phone and the computer."
+          },
+          {
+            "title": "Better note search",
+            "body": "Narrow it down with tag:, folder:, title:, is:todo or \"exact words\", and see the part that matched. Sort notes by date or name."
+          },
+          {
+            "title": "Find and replace, and an outline",
+            "body": "Look for words inside a note, change them all, or jump to a heading. Callouts and ==highlights== show in reading view."
+          },
+          {
+            "title": "Tidy shapes",
+            "body": "Hold the pen still at the end of a stroke to turn it into a clean line, circle or box. Undo brings back your own."
+          },
+          {
+            "title": "Slide layouts and themes",
+            "body": "Six layouts, six colour themes, and lines that help things line up as you drag."
+          },
+          {
+            "title": "A quicker computer app",
+            "body": "Ctrl+P goes to any note or command, F1 lists the shortcuts, and there's a trash, a web page export and find in a note."
+          },
+          {
+            "title": "Safer notes",
+            "body": "Words typed during a sync, a failed save or a clash between devices are kept, and renaming a note updates more kinds of link."
+          }
+        ]
+      }
+    ]
   },
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 101,
-      "date": "2026-12-24T19:10:22Z",
-      "size": 225008700,
-      "sha256": "c1357b83613bb0059fc47b950901aaadc927cca4ed795d116c9bce17357fe16f",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-101/Angelfish.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-101"
+      "build": 103,
+      "date": "2026-12-24T23:49:06Z",
+      "size": 225038552,
+      "sha256": "be68e4a0e39db1f6a55e849b8992787682af83d28ee9d58fd81e63fedacac942",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-103/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-103"
     },
     "notes": [
+      {
+        "build": 103,
+        "date": "2026-12-24T23:49:06Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-103",
+        "items": [
+          {
+            "title": "Angelfish is now CuttleTube",
+            "body": "It is the same app with a new name. Your accounts, playlists, history and downloads are all where you left them, and updates carry on as before."
+          },
+          {
+            "title": "Shoal is now Cuttle Apps",
+            "body": "The family has a new name too, and so does its installer. If yours still says Shoal, it still works and changes with its next update."
+          },
+          {
+            "title": "Ready for a new address",
+            "body": "Updates, the privacy policy and our website links keep working if the project's web address changes. A download that gets cut off is no longer mistaken for a finished update."
+          }
+        ]
+      },
+      {
+        "build": 102,
+        "date": "2026-12-24T23:34:57Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-102",
+        "items": [
+          {
+            "title": "Comments that are easier to read",
+            "body": "Replies open straight down instead of sweeping in from the side. Text is larger, names stand out, long comments fold behind Read more, and you can see how many there are."
+          },
+          {
+            "title": "A Home that knows you",
+            "body": "Signed in, Home follows YouTube's own order. Signed out, it now builds suggestions from what you've watched on this phone, mixed with your subscriptions."
+          },
+          {
+            "title": "Refreshing, the way you expect",
+            "body": "Home keeps loading as you scroll and stays where you left it. Pull down for new videos, or tap Home to go to the top and tap again to refresh."
+          },
+          {
+            "title": "Small comforts while watching",
+            "body": "Hold a finger on the video to play at double speed, and see how far you got along the bottom of each thumbnail."
+          }
+        ]
+      },
       {
         "build": 101,
         "date": "2026-12-24T19:10:22Z",
@@ -117,25 +221,119 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 94,
-      "date": "2026-12-24T18:41:27Z",
-      "size": 24357997,
-      "sha256": "b6d2969d4c6f7e01384d320b0c83c480d2b8b2cd6cfa78dfc61f4f066422ff17",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-94/Butterflyfish.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-94"
+      "build": 97,
+      "date": "2026-12-24T23:50:45Z",
+      "size": 24649293,
+      "sha256": "1fed0b6082c5def7a9452b51661ddf13b6969782371cb4081f06e07b469112b4",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-97/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-97"
     },
-    "notes": []
+    "notes": [
+      {
+        "build": 97,
+        "date": "2026-12-24T23:50:45Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-97",
+        "items": [
+          {
+            "title": "Butterflyfish is now CuttleFeed",
+            "body": "A new name and icon for the same app. Your accounts, drafts and settings are where you left them, and updates carry on as usual."
+          }
+        ]
+      },
+      {
+        "build": 95,
+        "date": "2026-12-24T23:35:11Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-95",
+        "items": [
+          {
+            "title": "Saved posts and quotes",
+            "body": "Save a post from its menu and find it at the top of your profile. The repost button now also quotes, and tapping the counts on a post shows who liked, reposted or quoted it."
+          },
+          {
+            "title": "Choose your feeds",
+            "body": "The new Feeds button on Home finds, previews, pins and reorders feeds. Search suggests people, remembers recent searches, shows what's trending and can filter by person, date and language."
+          },
+          {
+            "title": "Better notifications",
+            "body": "The tab shows how many are unread, similar ones share a row, and tapping a reply opens the reply. Settings can also show them as phone notifications, off unless you turn it on."
+          },
+          {
+            "title": "More say over who you meet",
+            "body": "Block or report posts and accounts, mute whole threads, and choose who can reply to or quote what you post."
+          },
+          {
+            "title": "Easier threads and posting",
+            "body": "Sort replies, continue long threads, pull to refresh, and get suggestions when you type an @. Web addresses link without https://."
+          },
+          {
+            "title": "Pitch black and text size",
+            "body": "Settings → Appearance has a pure black dark theme for OLED screens and four sizes for post text."
+          }
+        ]
+      }
+    ]
   },
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 45,
-      "date": "2026-12-24T18:40:13Z",
-      "size": 20693725,
-      "sha256": "c4d612cd1ce5b8392b56078a3d74043d54f542a423af9c96a06a52783e3d71d0",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-45/Shoal.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-45"
+      "build": 47,
+      "date": "2026-12-24T23:40:33Z",
+      "size": 21019032,
+      "sha256": "49d6266c75e5ec729279a65d5d38d05973b91e7a298c358f210e849fea143d26",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-47/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-47"
     },
-    "notes": []
+    "notes": [
+      {
+        "build": 47,
+        "date": "2026-12-24T23:40:33Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-47",
+        "items": [
+          {
+            "title": "Shoal is now Cuttle Apps",
+            "body": "A new name and icon for the same app. Your settings, sign-ins and updates carry on as before."
+          },
+          {
+            "title": "The other apps have new names too",
+            "body": "Angelfish is now CuttleTube, Butterflyfish is now CuttleFeed and Squill is now CuttleNotes. Each card shows the old name as well, and an app takes on its new name on your phone when it next updates."
+          }
+        ]
+      },
+      {
+        "build": 46,
+        "date": "2026-12-24T23:35:07Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-46",
+        "items": [
+          {
+            "title": "Downloads you can leave and cancel",
+            "body": "Opening Settings no longer stops a download. You can see its size and cancel it, and tapping twice doesn't start it twice."
+          },
+          {
+            "title": "Release channels that hold",
+            "body": "Switching to Beta or Stable no longer offers a Nightly build found earlier."
+          },
+          {
+            "title": "Mobile data when you say so",
+            "body": "If Shoal is set to Wi-Fi only, tapping Update now asks whether to use mobile data just this once."
+          },
+          {
+            "title": "A clearer What's new",
+            "body": "See the changes in every build an update brings, properly laid out."
+          },
+          {
+            "title": "Pitch black",
+            "body": "A new switch in Settings → Appearance makes the dark theme's backgrounds pure black, which suits OLED screens."
+          },
+          {
+            "title": "Shortcuts and a more honest widget",
+            "body": "Hold Shoal's icon for updates, accounts and history. The widget only says you're up to date after a check that worked."
+          },
+          {
+            "title": "Safer accounts",
+            "body": "Signing out asks first and clears more of the sign-in, and Bluesky and YouTube problems are explained with a way to try again."
+          }
+        ]
+      }
+    ]
   }
 }
