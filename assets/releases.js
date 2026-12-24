@@ -1,0 +1,154 @@
+/* The newest build of each app, from releases.json (scripts/releases.py keeps it up to date).
+
+   On any page:  <p data-release="angelfish"></p>
+   becomes "Build 100 · 24 December 2026 · 225 MB · What's new", followed by a "Check your download"
+   box with the file's SHA-256. If anything goes wrong it stays empty and out of sight.
+   On news.html it also draws the list of changes, in place of the plain links in the page.
+
+   Release notes are someone else's text: they only ever go in through textContent. */
+(() => {
+  const here = document.currentScript.src;
+  const root = new URL('../', here);
+  const list = document.getElementById('news');
+  const lines = document.querySelectorAll('[data-release]');
+  if (!list && !lines.length) return;
+
+  if (!document.querySelector('link[href*="assets/news.css"]')) {
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = new URL('assets/news.css' + new URL(here).search, root);
+    document.head.append(css);
+  }
+
+  const longDate = new Intl.DateTimeFormat(undefined, { dateStyle: 'long' });
+  const date = iso => longDate.format(new Date(iso));
+  const size = bytes => new Intl.NumberFormat(undefined, { style: 'unit', unit: 'megabyte', maximumFractionDigits: 0 }).format(bytes / 1e6);
+  const ours = url => typeof url === 'string' && url.startsWith('https://github.com/ShoalApps/') ? url : null;
+
+  function make(tag, props = {}, ...children) {
+    const el = Object.assign(document.createElement(tag), props);
+    el.append(...children.filter(Boolean));
+    return el;
+  }
+  function when(iso) {
+    return make('time', { dateTime: iso, textContent: date(iso) });
+  }
+  function link(url, text, className = '') {
+    return ours(url) && make('a', { href: url, textContent: text, className });
+  }
+
+  /* One line about the newest build */
+  function checksum(app) {
+    const { sha256, url } = app.latest;
+    if (!/^[0-9a-f]{64}$/.test(sha256)) return null;
+    const file = url.split('/').pop();
+    const code = make('code', { textContent: sha256 });
+    const said = make('span', { className: 'release-said' });
+    said.setAttribute('role', 'status');
+    const copy = make('button', { type: 'button', textContent: 'Copy' });
+    copy.setAttribute('aria-label', `Copy the SHA-256 of ${file}`);
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(sha256);
+        said.textContent = 'Copied';
+      } catch {
+        // No clipboard here: select it, ready to copy by hand.
+        getSelection().selectAllChildren(code);
+        said.textContent = 'Selected, ready to copy';
+      }
+      setTimeout(() => { said.textContent = ''; }, 4000);
+    });
+    return make('details', { className: 'release-check' },
+      make('summary', { textContent: 'Check your download' }),
+      make('p', { textContent: `The SHA-256 of ${file} should be exactly this:` }),
+      code,
+      make('div', { className: 'release-copy' }, copy, said));
+  }
+  function fill(el, app, slug) {
+    const { build, date: iso, size: bytes, url } = app.latest;
+    if (!ours(url)) return;
+    const parts = [make('span', { textContent: `Build ${build}` }), when(iso), make('span', { textContent: size(bytes) })];
+    if (!list) {
+      const more = make('a', { href: new URL(`news.html#${slug}`, root).href, textContent: 'What’s new' });
+      more.setAttribute('aria-label', `What’s new in ${app.name}`);
+      parts.push(more);
+    }
+    el.replaceChildren(...parts.flatMap((part, i) => i ? [' · ', part] : [part]));
+    el.classList.add('release-line');
+    el.hidden = false;
+    const check = checksum(app);
+    // A paragraph can't hold a details box, so it goes straight after.
+    if (check) el.localName === 'p' ? el.after(check) : el.append(check);
+  }
+
+  /* The list on news.html */
+  function entry(app, slug, note) {
+    const items = make('ul', {}, ...note.items.map(item => make('li', {},
+      item.title && make('strong', { textContent: item.body ? `${item.title}:` : item.title }),
+      item.title && item.body && ' ',
+      item.body && make('span', { textContent: item.body }))));
+    const newest = note.build === app.latest.build;
+    return make('article', { className: 'news-entry' },
+      make('h3', {}, app.name, ' ', make('span', { className: 'news-build', textContent: `build ${note.build}` })),
+      items,
+      make('p', { className: 'news-links' },
+        link(app.latest.url, newest ? `Download ${app.name}` : `Download the newest ${app.name}, build ${app.latest.build}`),
+        link(note.page, `Build ${note.build} on GitHub`)));
+  }
+  function empty(app, slug) {
+    const releases = `https://github.com/ShoalApps/${slug}/releases`;
+    return make('div', { className: 'news-entry' },
+      make('p', {}, `No notes for ${app.name} yet. The newest is build ${app.latest.build}, from `, when(app.latest.date), '.'),
+      make('p', { className: 'news-links' },
+        link(app.latest.url, `Download ${app.name}`), link(releases, `Every ${app.name} build on GitHub`)));
+  }
+  function news(apps) {
+    const slugs = Object.keys(apps);
+    const all = slugs
+      .flatMap(slug => apps[slug].notes.map(note => ({ slug, note })))
+      .sort((a, b) => b.note.date.localeCompare(a.note.date));
+    const status = document.getElementById('news-status');
+    const buttons = [...document.querySelectorAll('[data-filter]')];
+    const wanted = () => { const slug = location.hash.slice(1); return Object.hasOwn(apps, slug) ? slug : ''; };
+
+    function show(announce) {
+      const slug = wanted();
+      for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.filter === slug));
+      const shown = all.filter(one => !slug || one.slug === slug);
+      const out = [];
+      let day = null, group = null;
+      for (const one of shown) {
+        if (date(one.note.date) !== day) {
+          day = date(one.note.date);
+          group = make('section', {}, make('h2', {}, when(one.note.date)));
+          out.push(group);
+        }
+        group.append(entry(apps[one.slug], one.slug, one.note));
+      }
+      if (!shown.length && slug) out.push(empty(apps[slug], slug));
+      list.replaceChildren(...out);
+      if (announce) {
+        status.textContent = `${shown.length} ${shown.length === 1 ? 'update' : 'updates'} for ${slug ? apps[slug].name : 'every app'}`;
+      }
+    }
+    for (const button of buttons) button.addEventListener('click', () => {
+      // Not location.hash: choosing a filter shouldn't fill up the Back button.
+      history.replaceState(null, '', button.dataset.filter ? `#${button.dataset.filter}` : location.pathname + location.search);
+      show(true);
+    });
+    addEventListener('hashchange', () => show(true));
+    show(false);
+    document.getElementById('news-filter').hidden = false;
+  }
+
+  fetch(new URL('releases.json', root), { cache: 'no-cache' })
+    .then(response => { if (!response.ok) throw new Error(response.status); return response.json(); })
+    .then(apps => {
+      for (const el of lines) {
+        const slug = el.dataset.release;
+        if (Object.hasOwn(apps, slug)) fill(el, apps[slug], slug);
+      }
+      if (list) news(apps);
+    })
+    .catch(error => console.warn('Couldn’t load the newest builds.', error));
+})();

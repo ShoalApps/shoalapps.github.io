@@ -1,0 +1,32 @@
+/* The newest-build lines (any page) and the list on news.html. releases.js draws both. */
+
+[data-release]:empty { display: none; }
+.release-line { font-size: var(--text-small); color: var(--on-surface-variant); }
+.release-line a { display: inline-block; padding-block: 10px; margin-block: -10px; }
+.release-check { max-width: var(--measure); min-width: 0; font-size: var(--text-small); }
+.release-check summary { width: fit-content; min-height: 44px; padding-block: 9px; cursor: pointer; }
+.release-check p { margin-bottom: 8px; }
+.release-check code {
+  display: block; padding: 12px 14px; border-radius: 12px; overflow-wrap: anywhere;
+  background: var(--surface-container-high); color: var(--on-surface); font-size: var(--label); line-height: 1.5;
+}
+.release-copy { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-block: 8px 16px; }
+
+.release-copy button, .news-filter button {
+  min-height: 44px; padding: 8px 18px; border: 1px solid var(--outline); border-radius: 999px;
+  background: transparent; color: var(--on-surface); font-size: var(--text-small); font-weight: 600;
+}
+.release-copy button:hover, .news-filter button:hover { background: var(--surface-container-high); }
+.news-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 28px 0; }
+.news-filter[hidden] { display: none; }
+.news-filter button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+.news-filter button:focus-visible, .release-copy button:focus-visible { outline-color: var(--primary); }
+
+.news-entry { margin-block: 24px 32px; }
+.news-build { color: var(--on-surface-variant); font-weight: 500; }
+.news-entry ul { margin-block: 12px 8px; }
+.news-links { display: flex; flex-wrap: wrap; column-gap: 24px; }
+.news-links a, .news-apps a { display: inline-flex; align-items: center; min-height: 44px; }
+.news-apps h3 { margin-top: 28px; }
+.news-apps p { margin: 6px 0 0; }
+#news-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
