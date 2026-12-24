@@ -1,4 +1,4 @@
-/* Shoal's shared design library. Every page loads this, and so can anything else:
+/* The shared design library. Every page loads this, and so can anything else:
      <link rel="stylesheet" href="https://shoalapps.github.io/assets/shoal.css">
    Change a colour or a size here and it changes everywhere. Pages only add layout of their own. */
 
@@ -24,7 +24,7 @@
   --spring: cubic-bezier(.34, 1.56, .64, 1);
   --emphasized: cubic-bezier(.2, 0, 0, 1);
 
-  /* Palette: Shoal sea green. palette.js swaps these for a full Material You scheme. */
+  /* Palette: sea green. palette.js swaps these for a full Material You scheme. */
   --primary: #006b5e; --on-primary: #ffffff;
   --primary-container: #9ff2e2; --on-primary-container: #005047;
   --secondary-container: #cae6de; --on-secondary-container: #334b46;

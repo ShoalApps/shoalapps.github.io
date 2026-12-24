@@ -71,7 +71,7 @@
   document.addEventListener('visibilitychange', () => { if(document.hidden) clearEffects(); });
 })();
 
-// Clams on the sea floor: one for each person following Shoal on GitHub.
+// Clams on the sea floor: one for each person following us on GitHub.
 (async () => {
   const section = document.getElementById('clams');
   const bed = document.getElementById('clam-bed');
@@ -153,7 +153,7 @@
   note.textContent = people.length === 1 ? 'One pearl on our sea floor. ' : `${people.length} pearls on our sea floor. `;
   const join = document.createElement('a');
   join.href = 'https://github.com/ShoalApps';
-  join.textContent = 'Follow Shoal on GitHub to add yours';
+  join.textContent = 'Follow us on GitHub to add yours';
   note.append(join);
   section.hidden = false;
   window.addEventListener('resize', () => {

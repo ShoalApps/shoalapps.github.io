@@ -16,11 +16,12 @@ import urllib.error
 import urllib.request
 from xml.sax.saxutils import escape, quoteattr
 
-ORG = "ShoalApps"
-SITE = "https://shoalapps.github.io/"
-# The order the website shows them in. Each app's download is <name>.apk; some releases also
-# carry copies under the app's older names, for phones that still look for those.
-APPS = {"squill": "Squill", "angelfish": "Angelfish", "butterflyfish": "Butterflyfish", "shoal": "Shoal"}
+ORG = os.environ.get("GITHUB_REPOSITORY_OWNER", "ShoalApps")
+SITE = f"https://{ORG.lower()}.github.io/"
+# The order the website shows them in, by repository. Each release's download is <file>.apk, with copies
+# under the app's older names for phones that still look for those.
+APPS = {"squill": "CuttleNotes", "angelfish": "CuttleTube", "butterflyfish": "CuttleFeed", "shoal": "Cuttle Apps"}
+OLD_FILES = {"squill": "Squill.apk", "angelfish": "Angelfish.apk", "butterflyfish": "Butterflyfish.apk", "shoal": "Shoal.apk"}
 MAX_NOTES = 12
 MAX_TEXT = 600
 
@@ -113,7 +114,8 @@ def collect(slug, name):
     latest = None
     for build, release in builds:
         # A release whose APK is still uploading isn't the newest anyone can install.
-        apk = next((a for a in release["assets"] if a["name"] == f"{name}.apk" and a["state"] == "uploaded"), None)
+        ready = {a["name"]: a for a in release["assets"] if a["state"] == "uploaded"}
+        apk = ready.get(f"{name.replace(' ', '')}.apk") or ready.get(OLD_FILES[slug])
         if apk:
             latest = {"build": build, "date": release["published_at"], **asset(apk), "page": release["html_url"]}
             break
@@ -142,14 +144,14 @@ def feed(apps):
     out = [
         '<?xml version="1.0" encoding="utf-8"?>',
         '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">',
-        "  <title>What's new in the Shoal apps</title>",
-        "  <subtitle>Changes worth knowing about in Squill, Angelfish, Butterflyfish and Shoal.</subtitle>",
+        "  <title>What's new in the Cuttle apps</title>",
+        "  <subtitle>Changes worth knowing about in CuttleNotes, CuttleTube, CuttleFeed and Cuttle Apps.</subtitle>",
         f"  <id>{SITE}feed.xml</id>",
         f'  <link rel="self" type="application/atom+xml" href="{SITE}feed.xml"/>',
         f'  <link rel="alternate" type="text/html" href="{SITE}news.html"/>',
         f"  <icon>{SITE}logo.svg</icon>",
         f"  <updated>{updated}</updated>",
-        "  <author><name>Shoal</name></author>",
+        "  <author><name>Cuttle Apps</name></author>",
     ]
     for date, slug, name, note in entries:
         # The content is HTML inside XML, so the text in it is escaped twice.

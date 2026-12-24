@@ -1,47 +1,110 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">
-  <title>What's new in the Shoal apps</title>
-  <subtitle>Changes worth knowing about in Squill, Angelfish, Butterflyfish and Shoal.</subtitle>
+  <title>What's new in the Cuttle apps</title>
+  <subtitle>Changes worth knowing about in CuttleNotes, CuttleTube, CuttleFeed and Cuttle Apps.</subtitle>
   <id>https://shoalapps.github.io/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-24T19:10:22Z</updated>
-  <author><name>Shoal</name></author>
+  <updated>2026-12-24T23:50:45Z</updated>
+  <author><name>Cuttle Apps</name></author>
   <entry>
-    <title>Angelfish build 101</title>
+    <title>CuttleFeed build 97</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-97</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-97"/>
+    <published>2026-12-24T23:50:45Z</published>
+    <updated>2026-12-24T23:50:45Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Butterflyfish is now CuttleFeed:&lt;/strong&gt; A new name and icon for the same app. Your accounts, drafts and settings are where you left them, and updates carry on as usual.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 103</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-103</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-103"/>
+    <published>2026-12-24T23:49:06Z</published>
+    <updated>2026-12-24T23:49:06Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Angelfish is now CuttleTube:&lt;/strong&gt; It is the same app with a new name. Your accounts, playlists, history and downloads are all where you left them, and updates carry on as before.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Shoal is now Cuttle Apps:&lt;/strong&gt; The family has a new name too, and so does its installer. If yours still says Shoal, it still works and changes with its next update.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ready for a new address:&lt;/strong&gt; Updates, the privacy policy and our website links keep working if the project's web address changes. A download that gets cut off is no longer mistaken for a finished update.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 47</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-47</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-47"/>
+    <published>2026-12-24T23:40:33Z</published>
+    <updated>2026-12-24T23:40:33Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Shoal is now Cuttle Apps:&lt;/strong&gt; A new name and icon for the same app. Your settings, sign-ins and updates carry on as before.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The other apps have new names too:&lt;/strong&gt; Angelfish is now CuttleTube, Butterflyfish is now CuttleFeed and Squill is now CuttleNotes. Each card shows the old name as well, and an app takes on its new name on your phone when it next updates.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 40</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-40</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-40"/>
+    <published>2026-12-24T23:37:37Z</published>
+    <updated>2026-12-24T23:37:37Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Type a time in a reminder:&lt;/strong&gt; Write "call mum tomorrow 5pm" or "bins every other tuesday" and tap once to set it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Repeats that fit:&lt;/strong&gt; Every 2 weeks, every 3 months, or only on the days you choose. Update Squill on all your devices, as older versions ring on the plain repeat.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Find reminders, and undo:&lt;/strong&gt; Search them, and take back a tick or a delete, on the phone and the computer.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Better note search:&lt;/strong&gt; Narrow it down with tag:, folder:, title:, is:todo or "exact words", and see the part that matched. Sort notes by date or name.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Find and replace, and an outline:&lt;/strong&gt; Look for words inside a note, change them all, or jump to a heading. Callouts and ==highlights== show in reading view.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tidy shapes:&lt;/strong&gt; Hold the pen still at the end of a stroke to turn it into a clean line, circle or box. Undo brings back your own.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Slide layouts and themes:&lt;/strong&gt; Six layouts, six colour themes, and lines that help things line up as you drag.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A quicker computer app:&lt;/strong&gt; Ctrl+P goes to any note or command, F1 lists the shortcuts, and there's a trash, a web page export and find in a note.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Safer notes:&lt;/strong&gt; Words typed during a sync, a failed save or a clash between devices are kept, and renaming a note updates more kinds of link.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 95</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-95</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-95"/>
+    <published>2026-12-24T23:35:11Z</published>
+    <updated>2026-12-24T23:35:11Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Saved posts and quotes:&lt;/strong&gt; Save a post from its menu and find it at the top of your profile. The repost button now also quotes, and tapping the counts on a post shows who liked, reposted or quoted it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Choose your feeds:&lt;/strong&gt; The new Feeds button on Home finds, previews, pins and reorders feeds. Search suggests people, remembers recent searches, shows what's trending and can filter by person, date and language.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Better notifications:&lt;/strong&gt; The tab shows how many are unread, similar ones share a row, and tapping a reply opens the reply. Settings can also show them as phone notifications, off unless you turn it on.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;More say over who you meet:&lt;/strong&gt; Block or report posts and accounts, mute whole threads, and choose who can reply to or quote what you post.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Easier threads and posting:&lt;/strong&gt; Sort replies, continue long threads, pull to refresh, and get suggestions when you type an @. Web addresses link without https://.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pitch black and text size:&lt;/strong&gt; Settings → Appearance has a pure black dark theme for OLED screens and four sizes for post text.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 46</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-46</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-46"/>
+    <published>2026-12-24T23:35:07Z</published>
+    <updated>2026-12-24T23:35:07Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Downloads you can leave and cancel:&lt;/strong&gt; Opening Settings no longer stops a download. You can see its size and cancel it, and tapping twice doesn't start it twice.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Release channels that hold:&lt;/strong&gt; Switching to Beta or Stable no longer offers a Nightly build found earlier.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Mobile data when you say so:&lt;/strong&gt; If Shoal is set to Wi-Fi only, tapping Update now asks whether to use mobile data just this once.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A clearer What's new:&lt;/strong&gt; See the changes in every build an update brings, properly laid out.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pitch black:&lt;/strong&gt; A new switch in Settings → Appearance makes the dark theme's backgrounds pure black, which suits OLED screens.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Shortcuts and a more honest widget:&lt;/strong&gt; Hold Shoal's icon for updates, accounts and history. The widget only says you're up to date after a check that worked.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Safer accounts:&lt;/strong&gt; Signing out asks first and clears more of the sign-in, and Bluesky and YouTube problems are explained with a way to try again.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 102</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-102</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-102"/>
+    <published>2026-12-24T23:34:57Z</published>
+    <updated>2026-12-24T23:34:57Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Comments that are easier to read:&lt;/strong&gt; Replies open straight down instead of sweeping in from the side. Text is larger, names stand out, long comments fold behind Read more, and you can see how many there are.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A Home that knows you:&lt;/strong&gt; Signed in, Home follows YouTube's own order. Signed out, it now builds suggestions from what you've watched on this phone, mixed with your subscriptions.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Refreshing, the way you expect:&lt;/strong&gt; Home keeps loading as you scroll and stays where you left it. Pull down for new videos, or tap Home to go to the top and tap again to refresh.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Small comforts while watching:&lt;/strong&gt; Hold a finger on the video to play at double speed, and see how far you got along the bottom of each thumbnail.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 101</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-101</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-101"/>
     <published>2026-12-24T19:10:22Z</published>
     <updated>2026-12-24T19:10:22Z</updated>
-    <category term="angelfish" label="Angelfish"/>
+    <category term="angelfish" label="CuttleTube"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Your full history:&lt;/strong&gt; Open You → History → See all to search everything you've watched on this phone, remove single videos, or pause history.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hide a channel:&lt;/strong&gt; Choose Hide this channel from a video's menu to keep it out of your feeds, search and suggestions. Change your mind in Settings → Hidden channels.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Bring your subscriptions:&lt;/strong&gt; Import them from NewPipe or Google Takeout, or export your own, without signing in. It's in Settings → Subscriptions.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;More in the player:&lt;/strong&gt; Repeat a section, fine-tune the speed in small steps, share a video at the current time, and add ten minutes to the sleep timer.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Fixes:&lt;/strong&gt; Signing in no longer removes channels you followed on this phone, and bells stay as you set them. Try again carries on from where a video stopped, the quality you pick stays picked, comments no longer appear under the wrong video, and saved downloads that start in the background finish.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>Angelfish build 100</title>
+    <title>CuttleTube build 100</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-100</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-100"/>
     <published>2026-12-24T18:52:15Z</published>
     <updated>2026-12-24T18:52:15Z</updated>
-    <category term="angelfish" label="Angelfish"/>
+    <category term="angelfish" label="CuttleTube"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Pitch black:&lt;/strong&gt; A new switch in Settings → Appearance makes the dark theme's backgrounds pure black, which suits OLED screens. Buttons, toggles and highlights keep your Material You colours.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>Angelfish build 99</title>
+    <title>CuttleTube build 99</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-99</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-99"/>
     <published>2026-12-24T18:41:54Z</published>
     <updated>2026-12-24T18:41:54Z</updated>
-    <category term="angelfish" label="Angelfish"/>
+    <category term="angelfish" label="CuttleTube"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Cleaner translations:&lt;/strong&gt; Stray ▁ marks no longer appear between words in 23 languages, including French, Greek and Malay. A few phrases that hadn't translated properly now show in English instead.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>Angelfish build 91</title>
+    <title>CuttleTube build 91</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-91</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-91"/>
     <published>2026-11-11T18:55:44Z</published>
     <updated>2026-11-11T18:55:44Z</updated>
-    <category term="angelfish" label="Angelfish"/>
+    <category term="angelfish" label="CuttleTube"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Videos play after YouTube redirects them:&lt;/strong&gt; The player keeps the video connection on HTTPS when YouTube's servers redirect a request, fixing the cleartext error that stopped some videos from starting.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A new look for What's New:&lt;/strong&gt; Release notes follow your Material You colours, with animated cards and a shape that morphs as the screen opens. The same notes appear on GitHub alongside the APK.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>

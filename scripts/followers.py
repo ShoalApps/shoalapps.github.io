@@ -1,4 +1,4 @@
-"""Writes followers.json: everyone following ShoalApps on GitHub, oldest first as GitHub lists them.
+"""Writes followers.json: everyone following us on GitHub, oldest first as GitHub lists them.
 
 Each is drawn as a pearl inside a clam on the website's sea floor. Run by GitHub Actions with its token,
 so the website never calls the GitHub API from visitors' browsers.
@@ -7,7 +7,7 @@ import json
 import os
 import urllib.request
 
-ORG = "ShoalApps"
+ORG = os.environ.get("GITHUB_REPOSITORY_OWNER", "ShoalApps")
 # The maintainer's alternate accounts aren't followers to show off.
 HIDDEN = {"aaronateataco2", "calamitycocoa2"}
 
