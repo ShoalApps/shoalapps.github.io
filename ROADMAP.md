@@ -6,8 +6,9 @@ Squill is Shoal’s flagship. This roadmap groups the work across the apps by pr
 
 - **Squill** — Markdown notes and folders, a link graph with drag-to-link, a welcome tour with Squilly, encrypted notes, desktop sync, painting layer groups, rulers and perspective guides, and custom brushes and palettes.
 - **Shoal** — First-run setup for background updates and per-app controls to keep an installed version, in-app release notes with expandable history, an update history of installs, updates and failures, and Stable, Beta and Nightly release channels.
+- **Website** — A What’s new page and feed, a Help page, the build, date and size of every download with a checksum to check it, and your chosen colours on every page.
 - **Shared library** — The support card, app language, What's New, error reports, Expressive shapes and settings tiles are shared by Shoal, Angelfish and Butterflyfish, along with the self-updater in Angelfish and Butterflyfish, so one library update reaches each of them.
-- **Angelfish** — Local playlists, adaptive video buffering, and optional offline downloads based on subscriptions.
+- **Angelfish** — Local playlists, adaptive video buffering, optional offline downloads based on subscriptions, and pitch black backgrounds for OLED screens.
 - **Butterflyfish** — Offline drafts, including replies, an upstream compatibility screen, mu-style code formatting, explanations for unavailable quotes, larger photo galleries, pinned posts on profiles, text limits that count emoji correctly, private local follows, an NSFW-only filter, optional break reminders, and polished likes, reposts and follows, staying signed in through network failures, safer profile editing, clearer loading errors, and switching between several Bluesky and X accounts.
 
 ## Next

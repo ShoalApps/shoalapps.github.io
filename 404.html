@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Shoal</title>
+<meta name="description" content="There's no page at this address. Find your way back to Shoal's apps, help and news.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#006b5e">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/shoal.css?v=20261224">
+<script src="/assets/theme.js?v=20261224"></script>
+<!-- GitHub Pages shows this page for a missing address at any depth, so every link here starts with a slash. -->
+<style>
+  :root { --glow: var(--surface); --sand: color-mix(in srgb, var(--abyss) 76%, var(--secondary-container)); --bank: color-mix(in srgb, var(--sand) 65%, var(--foam)); --weed: color-mix(in srgb, var(--primary-container) 55%, var(--foam)); }
+  :root[data-theme="dark"] { --glow: var(--primary); }
+  body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; background: linear-gradient(var(--surface), color-mix(in srgb, var(--surface) 40%, var(--primary-container))) var(--surface); }
+  .top { padding-block: 10px; }
+  .top .brand { width: fit-content; }
+  .top img { border-radius: 9px; }
+  main { flex: 1; display: flex; flex-direction: column; }
+  .words { padding-block: clamp(20px, 5vh, 56px) 8px; }
+  .words p { margin-block: 18px 26px; font-size: clamp(19px, 1.05rem + .4vw, 23px); line-height: 1.45; max-width: 34ch; }
+  .scene { position: relative; margin-top: auto; pointer-events: none; }
+  .scene svg { display: block; }
+  .art { position: relative; z-index: 1; width: min(100% - 16px, 720px); height: auto; margin-inline: auto; }
+  .floor { position: absolute; inset: auto 0 0; width: 100%; height: 19%; }
+  .deep-sand { height: clamp(20px, 5vh, 56px); margin-top: -3px; background: var(--sand); }
+  .swim { animation: swim 9s ease-in-out infinite; }
+  .away { animation: away 14s ease-in-out infinite; }
+  .tail, .sway, .lamp { transform-box: fill-box; }
+  .tail { transform-origin: 100% 50%; animation: tail 2.6s ease-in-out infinite; }
+  .sway { transform-origin: 50% 100%; animation: sway 8s ease-in-out infinite; }
+  .lamp { transform-origin: 50% 0; animation: lamp 4.5s ease-in-out infinite; }
+  .rise { animation: rise 6s ease-in infinite; }
+  .rise.late { animation-delay: -3s; }
+  @keyframes swim { 50% { transform: translate(10px, -9px); } }
+  @keyframes away { 50% { transform: translateX(-16px); } }
+  @keyframes tail { 50% { transform: scaleX(.86); } }
+  @keyframes sway { 50% { transform: skewX(4deg); } }
+  @keyframes lamp { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(5deg); } }
+  @keyframes rise { from { transform: none; opacity: 0; } 20% { opacity: 1; } to { transform: translateY(-70px); opacity: 0; } }
+  @media (min-width: 1000px) {
+    main { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+    .words { grid-area: 1 / 1; align-self: center; z-index: 2; padding: 0 0 12vh var(--gutter); margin-left: max(0px, (100vw - var(--page-width)) / 2 - var(--gutter)); }
+    .scene { grid-area: 1 / 1 / 2 / 3; align-self: end; margin: 0; }
+    .art { width: min(62%, 860px); margin-inline: auto max(var(--gutter), (100vw - var(--page-width)) / 2); }
+  }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/logo.svg" alt="" width="32" height="32">Shoal</a></div></header>
+<main>
+  <div class="words wrap">
+    <h1>Lost <em>at sea.</em></h1>
+    <p>There's no page here. It may have moved, or the link took a wrong turn.</p>
+    <nav class="row" aria-label="Find your way back">
+      <a class="btn filled" href="/">Back to the surface</a>
+      <a class="btn tonal" href="/#apps">The apps</a>
+      <a class="btn tonal" href="/help.html">Help</a>
+      <a class="btn tonal" href="/news.html">What's new</a>
+    </nav>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <svg class="floor" viewBox="0 0 1440 100" preserveAspectRatio="none" focusable="false">
+      <path fill="var(--bank)" d="M0 34C260 34 400 0 720 12S1180 40 1440 20V80H0Z"/>
+      <path fill="var(--sand)" d="M0 52C300 60 460 26 760 36S1200 62 1440 46V100H0Z"/>
+    </svg>
+    <svg class="art" viewBox="0 0 760 460" focusable="false">
+      <defs><clipPath id="fish-body"><path d="M188 239C216 176 276 152 324 158 368 163 398 196 410 226 414 236 412 242 404 250 384 284 344 308 296 306 250 304 208 280 188 239Z"/></clipPath></defs>
+      <!-- The rest of the shoal, heading off the other way. -->
+      <g class="away" fill="var(--primary)" opacity=".42">
+        <path d="M58 74C67 61 88 61 106 74 88 87 67 87 58 74Z M104 74 121 62 117 74 121 86Z"/>
+        <path d="M122 118C131 105 152 105 170 118 152 131 131 131 122 118Z M168 118 185 106 181 118 185 130Z"/>
+        <path d="M142 42C149 32 165 32 179 42 165 52 149 52 142 42Z M177 42 190 33 187 42 190 51Z"/>
+      </g>
+      <!-- Weed behind the bank. -->
+      <g class="sway" fill="none" stroke="var(--primary)" stroke-linecap="round" opacity=".5">
+        <path stroke-width="13" d="M66 420C40 380 88 350 66 306S78 250 70 226"/>
+        <path stroke-width="10" d="M98 420C120 388 86 366 102 332S96 290 104 276"/>
+      </g>
+      <!-- Lantern light, behind the signs. -->
+      <g class="swim" fill="var(--glow)"><circle cx="452" cy="250" r="104" opacity=".2"/><circle cx="452" cy="250" r="70" opacity=".28"/><circle cx="452" cy="250" r="42" opacity=".4"/></g>
+      <!-- The signpost. -->
+      <g>
+        <path fill="var(--tertiary-container)" d="M590 72Q600 60 610 72L614 424H586Z"/>
+        <g stroke="var(--surface)" stroke-width="3" stroke-linejoin="round">
+          <path fill="var(--primary)" d="M514 92 690 84 722 112 692 142 516 146Z"/>
+          <path fill="var(--secondary-container)" d="M686 170 520 162 486 192 518 222 684 226Z"/>
+          <path fill="var(--primary-container)" d="M536 250 676 244 704 268 678 294 538 298Z"/>
+        </g>
+        <g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+          <path stroke="var(--on-primary)" d="M568 101 552 124H578M572 112V134M600 100C586 100 586 133 600 133S614 100 600 100ZM643 99 627 122H653M647 110V132"/>
+          <path stroke="var(--on-secondary-container)" d="M540 194q12-13 24 0t24 0 24 0 24 0 24 0"/>
+          <path stroke="var(--on-primary-container)" d="M608 262C609 250 630 251 628 264 627 272 618 271 618 279M618 289V289.1"/>
+        </g>
+        <g fill="var(--on-tertiary-container)" opacity=".8"><circle cx="600" cy="80" r="3"/><circle cx="600" cy="236" r="3"/><circle cx="600" cy="308" r="3"/></g>
+      </g>
+      <!-- The lost fish, holding up a lantern to read it. -->
+      <g class="swim">
+        <path class="tail" fill="var(--primary)" d="M206 232C180 216 160 186 134 178 126 176 123 182 126 189 134 210 142 222 142 237S132 264 124 284C121 292 126 297 134 294 160 286 182 258 206 246Z"/>
+        <path fill="var(--primary)" d="M236 186C240 150 262 128 296 122 306 120 310 126 308 134 306 144 310 152 320 162L300 190ZM262 292C258 312 244 326 232 332 226 336 228 342 236 342 266 342 292 330 304 300Z"/>
+        <path fill="var(--primary)" d="M188 239C216 176 276 152 324 158 368 163 398 196 410 226 414 236 412 242 404 250 384 284 344 308 296 306 250 304 208 280 188 239Z"/>
+        <g clip-path="url(#fish-body)" fill="none" stroke="var(--on-primary)" opacity=".2"><path stroke-width="22" d="M272 140C244 190 244 270 276 320"/><path stroke-width="12" d="M236 150C214 200 214 260 238 310"/></g>
+        <g fill="none" stroke="var(--on-primary)" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M256 170 284 142M276 164 298 136M150 200 184 230M148 274 184 246"/></g>
+        <circle fill="var(--on-primary)" cx="350" cy="210" r="25"/><circle fill="var(--primary)" cx="359" cy="206" r="12"/><circle fill="var(--on-primary)" cx="363" cy="202" r="4"/>
+        <path fill="none" stroke="var(--on-primary)" stroke-width="5" stroke-linecap="round" d="M330 175Q346 164 364 172M370 256Q381 244 397 249"/>
+        <!-- Lantern, hung from a stick held in the fin. -->
+        <path fill="none" stroke="var(--tertiary-container)" stroke-width="7" stroke-linecap="round" d="M306 272C368 298 432 268 452 196"/>
+        <path fill="var(--primary)" stroke="var(--on-primary)" stroke-width="3" stroke-linejoin="round" d="M294 246C324 250 344 266 342 280 338 294 306 296 284 280 274 268 278 246 294 246Z"/>
+        <g class="lamp">
+          <path fill="none" stroke="var(--tertiary-container)" stroke-width="4" d="M452 196V210M438 222C438 206 466 206 466 222"/>
+          <path fill="var(--foam)" stroke="var(--tertiary-container)" stroke-width="5" stroke-linejoin="round" d="M435 230H469L476 272H428Z"/>
+          <path fill="var(--tertiary-container)" d="M432 220H472Q476 220 476 225V232H428V225Q428 220 432 220ZM426 270H478V277Q478 282 473 282H431Q426 282 426 277Z"/>
+          <path fill="var(--tertiary-container)" d="M454 236C454 246 464 248 464 258 464 265 459 269 452 269S440 265 440 258C440 253 444 251 445 246 448 249 449 250 450 251 453 247 454 242 454 236Z"/>
+        </g>
+        <g fill="none" stroke="var(--primary)" stroke-width="3"><circle class="rise" cx="424" cy="172" r="7"/><circle class="rise late" cx="412" cy="150" r="4"/></g>
+      </g>
+      <!-- On the sea floor. Sand covers every root. -->
+      <g fill="var(--sand)"><path d="M36 424C48 400 118 398 134 424 126 444 44 444 36 424Z"/></g>
+      <path fill="var(--bank)" d="M566 432C574 410 626 410 636 432 628 442 574 442 566 432Z"/>
+      <path fill="var(--bank)" d="M640 430c-6-28 14-40 32-34 20-18 50 4 48 34-1 10-78 11-80 0Z"/>
+      <path fill="var(--weed)" opacity=".5" d="M660 412c8-8 16-8 24-4-6 4-14 8-24 4Z"/>
+      <g class="sway" fill="none" stroke="var(--weed)" stroke-width="8" stroke-linecap="round"><path d="M558 432c-10-14 6-24-2-40M542 434c-12-10-4-18-14-28"/></g>
+      <!-- A starfish, no help at all. -->
+      <g transform="translate(330 424) rotate(-8)"><path fill="var(--weed)" stroke="var(--weed)" stroke-width="9" stroke-linejoin="round" d="M0-24 7-8 25-7 11 4 16 21 0 12-16 21-11 4-25-7-7-8Z"/><g fill="var(--abyss)"><circle cx="-5" cy="-2" r="2.6"/><circle cx="6" cy="-2" r="2.6"/></g><path fill="none" stroke="var(--abyss)" stroke-width="2.4" stroke-linecap="round" d="M-3 6H5"/></g>
+      <g fill="var(--weed)" opacity=".45"><ellipse cx="180" cy="440" rx="6" ry="2.5"/><ellipse cx="202" cy="446" rx="3" ry="1.5"/><ellipse cx="470" cy="444" rx="6" ry="2.5"/><ellipse cx="736" cy="442" rx="5" ry="2"/></g>
+    </svg>
+  </div>
+</main>
+<div class="deep-sand"></div>
+</body>
+</html>

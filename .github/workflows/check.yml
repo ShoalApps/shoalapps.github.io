@@ -1,0 +1,20 @@
+name: Check the site
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Links, ids, data and drawings
+        run: python3 scripts/check-site.py
+      - name: Scripts parse
+        run: for file in assets/*.js; do node --check "$file" || exit 1; done

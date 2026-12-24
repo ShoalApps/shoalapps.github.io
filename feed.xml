@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">
+  <title>What's new in the Shoal apps</title>
+  <subtitle>Changes worth knowing about in Squill, Angelfish, Butterflyfish and Shoal.</subtitle>
+  <id>https://shoalapps.github.io/feed.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
+  <icon>https://shoalapps.github.io/logo.svg</icon>
+  <updated>2026-12-24T18:52:15Z</updated>
+  <author><name>Shoal</name></author>
+  <entry>
+    <title>Angelfish build 100</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-100</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-100"/>
+    <published>2026-12-24T18:52:15Z</published>
+    <updated>2026-12-24T18:52:15Z</updated>
+    <category term="angelfish" label="Angelfish"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Pitch black:&lt;/strong&gt; A new switch in Settings → Appearance makes the dark theme's backgrounds pure black, which suits OLED screens. Buttons, toggles and highlights keep your Material You colours.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Angelfish build 99</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-99</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-99"/>
+    <published>2026-12-24T18:41:54Z</published>
+    <updated>2026-12-24T18:41:54Z</updated>
+    <category term="angelfish" label="Angelfish"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Cleaner translations:&lt;/strong&gt; Stray ▁ marks no longer appear between words in 23 languages, including French, Greek and Malay. A few phrases that hadn't translated properly now show in English instead.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Angelfish build 91</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-91</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-91"/>
+    <published>2026-11-11T18:55:44Z</published>
+    <updated>2026-11-11T18:55:44Z</updated>
+    <category term="angelfish" label="Angelfish"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Videos play after YouTube redirects them:&lt;/strong&gt; The player keeps the video connection on HTTPS when YouTube's servers redirect a request, fixing the cleartext error that stopped some videos from starting.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A new look for What's New:&lt;/strong&gt; Release notes follow your Material You colours, with animated cards and a shape that morphs as the screen opens. The same notes appear on GitHub alongside the APK.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

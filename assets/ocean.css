@@ -48,6 +48,12 @@ section { scroll-margin-top: 88px; }
 .swatch { width: 44px; height: 44px; padding: 0; border: 10px solid transparent; background-clip: padding-box !important; border-radius: 50%; outline-offset: -5px; }
 .swatch[aria-pressed="true"] { outline: 2px solid var(--on-surface); }
 .theme-toggle, #motion-toggle { min-height: 44px; padding: 8px 16px; border: 1px solid var(--outline); border-radius: 999px; color: inherit; background: transparent; font-size: var(--label); }
+/* A code to carry the page over to a phone. Only useful on a computer. */
+.phone-code { display: none; align-items: center; gap: 16px; margin-top: 28px; }
+.phone-code svg { flex: none; width: 104px; height: 104px; padding: 10px; border-radius: 16px; background: #fff; color: #10201d; shape-rendering: crispEdges; }
+.phone-code p { margin: 0; max-width: 34ch; font-size: var(--text-small); line-height: 1.45; }
+.phone-code b { display: block; }
+@media (min-width: 900px) and (hover: hover) and (pointer: fine) { .phone-code { display: flex; } }
 .surface-art { margin-top: clamp(20px, 3vw, 40px); }
 .surface-art svg { width: 100%; height: clamp(56px, 7vw, 110px); }
 .surface-art path { vector-effect: non-scaling-stroke; }
@@ -100,6 +106,8 @@ figcaption { margin-top: 12px; color: var(--on-surface-variant); font-size: var(
 .squill-desktop { margin-top: 24px; font-size: var(--text-small); }
 .feature-heading { display: grid; gap: 12px var(--spread-gap); margin-block: clamp(40px, 5vw, 72px) 24px; align-items: end; }
 .feature-heading p { margin: 0; color: var(--on-surface-variant); font-size: var(--text-small); }
+.release { margin-top: 12px; font-size: var(--text-small); }
+.butter-features { margin-top: clamp(40px, 5vw, 72px); }
 .features { display: grid; gap: 0 clamp(24px, 3vw, 48px); }
 .feature { padding-block: 18px 22px; border-top: 1px solid var(--outline); }
 .feature b { display: block; margin-bottom: 6px; font-size: 18px; line-height: 1.3; }

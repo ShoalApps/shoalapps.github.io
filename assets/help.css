@@ -1,0 +1,55 @@
+/* The help page. Everything it can share comes from shoal.css (.doc); this is only its own layout. */
+.doc h1 + p { font-size: clamp(19px, 1.05rem + .4vw, 23px); line-height: 1.45; }
+.doc h3 { margin-block: 32px 12px; font-size: 21px; }
+.doc ol { margin: 0 0 1.1em; padding-left: 1.5em; }
+.doc ol > li::marker { color: var(--primary); font-weight: 700; }
+.doc li { padding-left: .2em; }
+
+/* Contents */
+.contents { margin-block: 32px 0; padding: 20px 24px; border-radius: 24px; background: var(--surface-container); }
+.contents h2 { margin: 0 0 4px; padding: 0; border: 0; font-size: 21px; }
+.doc .contents ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 0 24px; margin: 0; padding: 0; list-style: none; }
+.contents li { margin: 0; padding: 0; }
+.contents a { display: flex; align-items: center; min-height: 44px; font-size: var(--text-small); font-weight: 600; text-decoration: none; }
+.contents a:hover { text-decoration: underline; }
+
+/* Which app: a table that stays readable on a narrow phone. */
+.doc .apps td { padding-block: 6px; vertical-align: middle; overflow-wrap: break-word; }
+.doc .apps th, .doc .apps td a { white-space: nowrap; overflow-wrap: normal; }
+.doc .apps tbody th { vertical-align: middle; }
+.doc .apps td a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; }
+
+/* Commands */
+.doc pre { max-width: 100%; margin: 0 0 1.1em; padding: 14px 18px; overflow-x: auto; border-radius: 16px; background: var(--surface-container-high); font-size: var(--label); line-height: 1.6; }
+.doc code { font-family: ui-monospace, "Cascadia Mono", "Roboto Mono", Menlo, monospace; font-size: .95em; overflow-wrap: anywhere; }
+.doc pre code { font-size: inherit; overflow-wrap: normal; }
+.note { padding: 16px 20px; border-radius: 16px; background: var(--secondary-container); color: var(--on-secondary-container); }
+.doc .note a { color: inherit; }
+
+/* Questions */
+.doc details { margin-bottom: 8px; border-radius: 20px; background: var(--surface-container-low); scroll-margin-top: 24px; }
+.doc details[open] { background: var(--surface-container); }
+.doc summary { display: flex; align-items: center; gap: 16px; min-height: 56px; padding: 12px 20px; border-radius: 20px; cursor: pointer; font-weight: 650; line-height: 1.35; list-style: none; }
+.doc summary::-webkit-details-marker { display: none; }
+.doc summary::after { content: ""; flex: none; width: 9px; height: 9px; margin: -4px 4px 0 auto; border: solid var(--primary); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); transition: transform .2s var(--emphasized); }
+.doc details[open] > summary::after { margin-top: 5px; transform: rotate(225deg); }
+.doc summary:hover { background: var(--surface-container-high); }
+.doc summary:focus-visible { outline-offset: -3px; }
+.answer { padding: 4px 20px 20px; }
+.answer > :last-child { margin-bottom: 0; }
+
+/* Links that stand on their own line get a full-size target. */
+.doc .targets { padding: 0; list-style: none; }
+.doc .targets li { margin: 0; padding: 0; }
+.doc .targets a { display: inline-flex; align-items: center; min-height: 44px; }
+.end { margin-top: 48px; }
+.end a { display: inline-block; padding-block: 9px; }
+
+@media (max-width: 480px) {
+  .contents { padding: 16px 18px; border-radius: 20px; }
+  .doc .apps thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .doc .apps, .doc .apps tbody, .doc .apps tr, .doc .apps th, .doc .apps td { display: block; }
+  .doc .apps tr { padding-block: 12px 4px; border-bottom: 1px solid var(--outline-variant); }
+  .doc .apps th, .doc .apps td { padding: 0; border: 0; }
+  .doc .apps th { font-size: 18px; }
+}

@@ -1,0 +1,114 @@
+{
+  "squill": {
+    "name": "Squill",
+    "latest": {
+      "build": 39,
+      "date": "2026-12-16T10:02:22Z",
+      "size": 18026677,
+      "sha256": "8d7253de494a268050814c2d26c163bdeab5f911e5bae110e6a43c1aec328ad1",
+      "url": "https://github.com/ShoalApps/squill/releases/download/build-39/Squill.apk",
+      "page": "https://github.com/ShoalApps/squill/releases/tag/build-39"
+    },
+    "desktop": [
+      {
+        "name": "Squill-linux.deb",
+        "size": 58444506,
+        "sha256": "f54b847d89ba8c24313a8320aec7cdd29ff4c3cb40e29774e56aed2a4e70df88",
+        "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.deb"
+      },
+      {
+        "name": "Squill-linux.tar.gz",
+        "size": 68630590,
+        "sha256": "0a3cc098febd591c5dc2067ea0a7c9c08d0a0480b3e8306a0e757bea1d3ebf31",
+        "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.tar.gz"
+      },
+      {
+        "name": "Squill-mac.dmg",
+        "size": 73937649,
+        "sha256": "db06d82893d82de0f69bee02a88da28e18a9ded662a19bb638a0ce860ce98a8e",
+        "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-mac.dmg"
+      },
+      {
+        "name": "Squill-windows.msi",
+        "size": 64769365,
+        "sha256": "b07b3a1d687350ff4e58f7139fd689ab5147075ce2e889d2b105980582cd41a5",
+        "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-windows.msi"
+      }
+    ],
+    "notes": []
+  },
+  "angelfish": {
+    "name": "Angelfish",
+    "latest": {
+      "build": 100,
+      "date": "2026-12-24T18:52:15Z",
+      "size": 224962904,
+      "sha256": "87a755f84c20e48962af43b86f3e34baebc6894a9728d334ff9ab0c5d659259c",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-100/Angelfish.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-100"
+    },
+    "notes": [
+      {
+        "build": 100,
+        "date": "2026-12-24T18:52:15Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-100",
+        "items": [
+          {
+            "title": "Pitch black",
+            "body": "A new switch in Settings → Appearance makes the dark theme's backgrounds pure black, which suits OLED screens. Buttons, toggles and highlights keep your Material You colours."
+          }
+        ]
+      },
+      {
+        "build": 99,
+        "date": "2026-12-24T18:41:54Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-99",
+        "items": [
+          {
+            "title": "Cleaner translations",
+            "body": "Stray ▁ marks no longer appear between words in 23 languages, including French, Greek and Malay. A few phrases that hadn't translated properly now show in English instead."
+          }
+        ]
+      },
+      {
+        "build": 91,
+        "date": "2026-11-11T18:55:44Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-91",
+        "items": [
+          {
+            "title": "Videos play after YouTube redirects them",
+            "body": "The player keeps the video connection on HTTPS when YouTube's servers redirect a request, fixing the cleartext error that stopped some videos from starting."
+          },
+          {
+            "title": "A new look for What's New",
+            "body": "Release notes follow your Material You colours, with animated cards and a shape that morphs as the screen opens. The same notes appear on GitHub alongside the APK."
+          }
+        ]
+      }
+    ]
+  },
+  "butterflyfish": {
+    "name": "Butterflyfish",
+    "latest": {
+      "build": 94,
+      "date": "2026-12-24T18:41:27Z",
+      "size": 24357997,
+      "sha256": "b6d2969d4c6f7e01384d320b0c83c480d2b8b2cd6cfa78dfc61f4f066422ff17",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-94/Butterflyfish.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-94"
+    },
+    "notes": []
+  },
+  "shoal": {
+    "name": "Shoal",
+    "latest": {
+      "build": 45,
+      "date": "2026-12-24T18:40:13Z",
+      "size": 20693725,
+      "sha256": "c4d612cd1ce5b8392b56078a3d74043d54f542a423af9c96a06a52783e3d71d0",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-45/Shoal.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-45"
+    },
+    "notes": []
+  }
+}
