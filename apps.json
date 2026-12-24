@@ -1,22 +1,22 @@
 [
   {
     "slug": "shoal",
-    "name": "Shoal",
-    "description": "Install, update and manage the Shoal Android apps."
-  },
-  {
-    "slug": "angelfish",
-    "name": "Angelfish",
-    "description": "A YouTube client for Android with Material You, offline playback and SponsorBlock."
+    "name": "Cuttle Apps",
+    "description": "Install, update and manage the Cuttle Android apps."
   },
   {
     "slug": "butterflyfish",
-    "name": "Butterflyfish",
+    "name": "CuttleFeed",
     "description": "Bluesky and Twitter in a Material You Android app."
   },
   {
     "slug": "squill",
-    "name": "Squill",
+    "name": "CuttleNotes",
     "description": "Notes, drawing, painting, documents, slides and reminders, as files on your own devices, for Android and your computer."
+  },
+  {
+    "slug": "angelfish",
+    "name": "CuttleTube",
+    "description": "A YouTube client for Android with Material You, offline playback and SponsorBlock."
   }
 ]
