@@ -23,7 +23,7 @@
   const longDate = new Intl.DateTimeFormat(undefined, { dateStyle: 'long' });
   const date = iso => longDate.format(new Date(iso));
   const size = bytes => new Intl.NumberFormat(undefined, { style: 'unit', unit: 'megabyte', maximumFractionDigits: 0 }).format(bytes / 1e6);
-  const ours = url => typeof url === 'string' && url.startsWith('https://github.com/ShoalApps/') ? url : null;
+  const ours = url => /^https:\/\/github\.com\/[\w-]+\/(squill|angelfish|butterflyfish|shoal)\/releases\//.test(url) ? url : null;
 
   function make(tag, props = {}, ...children) {
     const el = Object.assign(document.createElement(tag), props);
@@ -96,7 +96,7 @@
         link(note.page, `Build ${note.build} on GitHub`)));
   }
   function empty(app, slug) {
-    const releases = `https://github.com/ShoalApps/${slug}/releases`;
+    const releases = app.latest.page.replace(/releases\/.*/, 'releases/');
     return make('div', { className: 'news-entry' },
       make('p', {}, `No notes for ${app.name} yet. The newest is build ${app.latest.build}, from `, when(app.latest.date), '.'),
       make('p', { className: 'news-links' },
@@ -147,6 +147,11 @@
       for (const el of lines) {
         const slug = el.dataset.release;
         if (Object.hasOwn(apps, slug)) fill(el, apps[slug], slug);
+      }
+      // The links in the page use a file name that always exists; swap in the newest build itself.
+      for (const el of document.querySelectorAll('a[data-apk]')) {
+        const url = Object.hasOwn(apps, el.dataset.apk) && ours(apps[el.dataset.apk].latest.url);
+        if (url) el.href = url;
       }
       if (list) news(apps);
     })

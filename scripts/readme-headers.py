@@ -43,7 +43,7 @@ def discover(org,local=None):
             if re.fullmatch('#[0-9A-Fa-f]{8}',fill):fill='#'+fill[3:]+fill[1:3]
             if not re.fullmatch('#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})',fill):raise ValueError('Unsupported icon colour: '+fill)
             paths.append(f'<path fill="{fill}" fill-rule="{escape(node.get(A+"fillType","nonzero").lower())}" d="{escape(node.get(A+"pathData",""),quote=True)}"/>')
-        apps.append({'slug':slug,'name':name,'description':meta.get('description',f'{name}: a Shoal app for Android.'),'paths':''.join(paths)})
+        apps.append({'slug':slug,'name':name,'description':meta.get('description',f'{name}: a Cuttle app for Android.'),'paths':''.join(paths)})
     if not apps:raise ValueError('No Android apps found; refusing to replace the catalogue')
     return sorted(apps,key=lambda a:(a['slug']!='shoal',a['name'].casefold()))
 
@@ -51,20 +51,20 @@ def icon(app,x,y,size):return f'<svg x="{x}" y="{y}" width="{size}" height="{siz
 def render(current,apps):
     others=[a for a in apps if a['slug']!=current['slug'] and a['slug'] not in ARCHIVED]
     columns=10;rows=max(1,(len(others)+columns-1)//columns);height=320+rows*96
-    out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{height}" viewBox="0 0 1200 {height}" role="img" aria-label="{escape(current["name"],quote=True)} - a Shoal app"><title>{escape(current["name"])} - a Shoal app</title><rect width="1200" height="{height}" rx="36" fill="#0e211f"/>',icon(current,60,40,172),f'<text x="265" y="143" fill="#def5ed" font-family="sans-serif" font-size="70" font-weight="700">{escape(current["name"])}</text>']
+    out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{height}" viewBox="0 0 1200 {height}" role="img" aria-label="{escape(current["name"],quote=True)} - a Cuttle app"><title>{escape(current["name"])} - a Cuttle app</title><rect width="1200" height="{height}" rx="36" fill="#0e211f"/>',icon(current,60,40,172),f'<text x="265" y="143" fill="#def5ed" font-family="sans-serif" font-size="70" font-weight="700">{escape(current["name"])}</text>']
     shoal=next(a for a in apps if a['slug']=='shoal')
-    out.extend([icon(shoal,268,176,48),'<text x="332" y="211" fill="#9ff2e2" font-family="sans-serif" font-size="29">A Shoal app</text>','<path d="M64 263H1136" stroke="#38534e"/>','<text x="66" y="302" fill="#b6cec6" font-family="sans-serif" font-size="17">SWIM WITH THE REST OF THE SHOAL</text>'])
+    out.extend([icon(shoal,268,176,48),'<text x="332" y="211" fill="#9ff2e2" font-family="sans-serif" font-size="29">A Cuttle app</text>','<path d="M64 263H1136" stroke="#38534e"/>','<text x="66" y="302" fill="#b6cec6" font-family="sans-serif" font-size="17">MEET THE REST OF THE FAMILY</text>'])
     for i,app in enumerate(others):
         x=64+(i%columns)*108;y=322+(i//columns)*96
         out.extend([icon(app,x,y,62),f'<text x="{x+31}" y="{y+81}" text-anchor="middle" fill="#c4e0d7" font-family="sans-serif" font-size="12">{escape(app["name"])}</text>'])
     return ''.join(out)+'</svg>\n'
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--org',default='ShoalApps');parser.add_argument('--local-root',type=Path);args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('--org',default=os.environ.get('GITHUB_REPOSITORY_OWNER','ShoalApps'));parser.add_argument('--local-root',type=Path);args=parser.parse_args()
     apps=discover(args.org,args.local_root);out=ROOT/'assets/readme';out.mkdir(parents=True,exist_ok=True)
     for app in apps:(out/(app['slug']+'.svg')).write_text(render(app,apps))
     shoal=next(a for a in apps if a['slug']=='shoal')
-    (out/'shoalapps.github.io.svg').write_text(render(dict(shoal,slug='shoalapps.github.io',name='Shoal Apps'),apps))
+    (out/'shoalapps.github.io.svg').write_text(render(dict(shoal,slug='shoalapps.github.io',name='Cuttle Apps'),apps))
     (ROOT/'apps.json').write_text(json.dumps([{k:v for k,v in a.items() if k!='paths'} for a in apps],indent=2)+'\n')
     print(f'Rendered {len(apps)+1} headers from {len(apps)} discovered apps')
 if __name__=='__main__':main()

@@ -66,7 +66,7 @@ section { scroll-margin-top: 88px; }
 .deep .specimen { color: inherit; }
 .squill-layout, .angel-layout, .butter-layout, .installer-layout { display: grid; gap: clamp(28px, 5vw, var(--spread-gap)); align-items: center; }
 .squill-layout > *, .angel-layout > *, .butter-layout > *, .installer-layout > *, .hero > * { min-width: 0; }
-.squill h2, .angel-copy h2, .butter-copy h2, .installer h2 { margin-block: 20px; }
+.squill h2, .angel-copy h2, .butter-copy h2, .installer h2 { margin-block: 12px 20px; }
 .app-name { margin-block: 20px 12px; font-weight: 700; }
 .squill-art { width: min(100%, 460px); margin-inline: auto; }
 .angel-art { width: min(70%, 300px); margin-top: 28px; }
@@ -77,10 +77,10 @@ section { scroll-margin-top: 88px; }
 .icon-source { position: relative; display: inline-block; width: 68px; height: 68px; vertical-align: middle; isolation: isolate; flex-shrink: 0; }
 .icon { display: block; width: 100%; height: 100%; border-radius: 22px; background: var(--fish-c); }
 .icon path.cookie, .icon path.ink { fill: var(--fish-p); }
-.icon path.fish { fill: var(--icon-white, #fff); }
+.icon .fish { fill: var(--icon-white, #fff); }
 :root[data-theme="dark"] .icon { background: var(--fish-dc); }
 :root[data-theme="dark"] .icon path.cookie, :root[data-theme="dark"] .icon path.ink { fill: var(--fish-dp); }
-:root[data-theme="dark"] .icon path.fish { fill: var(--fish-dc); }
+:root[data-theme="dark"] .icon .fish { fill: var(--fish-dc); }
 .icon-source::after { content: ""; position: absolute; inset: -4px; border-radius: 26px; border: 2px solid transparent; pointer-events: none; }
 .fish-card:not(.archived):hover .icon-source::after, .fish-card:not(.archived):focus-within .icon-source::after, .icon-source.glowing::after { border-color: color-mix(in srgb, var(--primary) 55%, transparent); box-shadow: 0 0 24px color-mix(in srgb, var(--primary) 28%, transparent); }
 .icon-light { position: absolute; inset: 0; border-radius: 22px; overflow: hidden; pointer-events: none; }
@@ -106,6 +106,10 @@ figcaption { margin-top: 12px; color: var(--on-surface-variant); font-size: var(
 .squill-desktop { margin-top: 24px; font-size: var(--text-small); }
 .feature-heading { display: grid; gap: 12px var(--spread-gap); margin-block: clamp(40px, 5vw, 72px) 24px; align-items: end; }
 .feature-heading p { margin: 0; color: var(--on-surface-variant); font-size: var(--text-small); }
+/* The names the apps had before. */
+.formerly { margin: 14px 0 0; color: var(--on-surface-variant); font-size: var(--label); }
+.deep .formerly { color: inherit; }
+.renamed { margin: 20px 0 16px; padding: 14px 18px; border-radius: 18px; background: var(--secondary-container); color: var(--on-secondary-container); font-size: var(--text-small); line-height: 1.5; }
 .release { margin-top: 12px; font-size: var(--text-small); }
 .butter-features { margin-top: clamp(40px, 5vw, 72px); }
 .features { display: grid; gap: 0 clamp(24px, 3vw, 48px); }

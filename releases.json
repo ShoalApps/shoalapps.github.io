@@ -1,6 +1,6 @@
 {
   "squill": {
-    "name": "Squill",
+    "name": "CuttleNotes",
     "latest": {
       "build": 39,
       "date": "2026-12-16T10:02:22Z",
@@ -38,7 +38,7 @@
     "notes": []
   },
   "angelfish": {
-    "name": "Angelfish",
+    "name": "CuttleTube",
     "latest": {
       "build": 101,
       "date": "2026-12-24T19:10:22Z",
@@ -115,7 +115,7 @@
     ]
   },
   "butterflyfish": {
-    "name": "Butterflyfish",
+    "name": "CuttleFeed",
     "latest": {
       "build": 94,
       "date": "2026-12-24T18:41:27Z",
@@ -127,7 +127,7 @@
     "notes": []
   },
   "shoal": {
-    "name": "Shoal",
+    "name": "Cuttle Apps",
     "latest": {
       "build": 45,
       "date": "2026-12-24T18:40:13Z",
