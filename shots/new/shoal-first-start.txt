@@ -1,0 +1,1 @@
+Help fix bugs? | Cuttle Apps can send anonymous crash and error reports to its developers (through Sentry) so problems get fixed. They include the error, the app and Android version and the phone model, never your accounts, history or anything you've looked at. You can change this in Settings. | Privacy policy | No thanks | Send reports

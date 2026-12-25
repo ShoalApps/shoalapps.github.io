@@ -1,0 +1,7 @@
+#getting-started | Welcome to CuttleNotes | Your notes, your files
+Every note in CuttleNotes is an ordinary Markdown file in an ordinary folder, kept on this phone. Back them up from Settings and any Markdown app can open them.
+Try these
+Formatting
+You can write italics, bold, crosse | Tick this box in reading view | Press the pencil at the top to edit, and the eye to read again | Pin this note, or give it a colour, from the menu | Follow a link: How links work | Open the Graph tab to see how your notes join up | 0 of 5 done | How links work | Type two square brackets to link to another note: Welcome to CuttleNotes.
+Linking to a note you haven't written yet is fine: An idea for later shows up in the graph, and following it makes the note.
+Rename a note and every link to it is upd | Search | Search your notes | Today's note | More | New | Notes | Reminders | Graph
