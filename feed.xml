@@ -6,8 +6,44 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-25T00:02:00Z</updated>
+  <updated>2026-12-25T04:53:29Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleFeed build 99</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-99</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-99"/>
+    <published>2026-12-25T04:53:29Z</published>
+    <updated>2026-12-25T04:53:29Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A much smaller download:&lt;/strong&gt; CuttleFeed is about a third of its former size, with nothing taken away.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tidier here and there:&lt;/strong&gt; Signing in with an app password no longer leaves Home empty. Searching posts signed out now says what to do, full-screen video covers the whole screen, photos keep a close button, and names get more room beside handles.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 45</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-45</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-45"/>
+    <published>2026-12-25T04:50:10Z</published>
+    <updated>2026-12-25T04:50:10Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Reminders keep the time you typed:&lt;/strong&gt; Write "bins every other Tuesday 7pm" and press Save. The date, time and repeat are set as you type, with no suggestion to tap first, on phones and computers.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Save is always in reach:&lt;/strong&gt; The keyboard no longer covers Save and Cancel when you jot down a reminder, and the last page of the tour shows both of its buttons on small screens.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Lines stay lines:&lt;/strong&gt; Reading view, web pages, PDFs and Word files keep the line breaks you typed instead of running them together.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Slides:&lt;/strong&gt; Layouts rearranges the slide you're on and keeps your words. Double-tap a placeholder and start typing to replace it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Smaller touches:&lt;/strong&gt; Search opens the keyboard straight away, warning and tip callouts have their own colours and pictures, and every item in a note's menu has an icon.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 44</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-44</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-44"/>
+    <published>2026-12-25T04:35:20Z</published>
+    <updated>2026-12-25T04:35:20Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A much smaller download:&lt;/strong&gt; The same app with the unused parts of its libraries taken out. Every release is now used on a test phone, updating from an old version, before it's published.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 48</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-48</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-48"/>
+    <published>2026-12-25T00:50:10Z</published>
+    <updated>2026-12-25T00:50:10Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A simpler home screen:&lt;/strong&gt; Apps are grouped by what they need, and each update says what it brings. Tap an app for its versions, notes and everything else. How installs work has moved to Settings, and only comes back here if it needs your help.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A much smaller app:&lt;/strong&gt; Cuttle Apps is now about 7 MB instead of 20 MB. Code and pictures nothing used are gone, and everything works as before.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Smaller downloads for other apps too:&lt;/strong&gt; When an app offers a small version for your phone's processor, Cuttle Apps now picks that one by itself.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleNotes build 42</title>
     <id>tag:shoalapps.github.io,2026:squill/build-42</id>

@@ -2,64 +2,102 @@
   "squill": {
     "name": "CuttleNotes",
     "latest": {
-      "build": 42,
-      "date": "2026-12-25T00:02:00Z",
-      "size": 18127168,
-      "sha256": "aefcd8c49f5f039d6896b764737e08f3001ffb7ed06cbbb8454dad68ab37232c",
-      "url": "https://github.com/ShoalApps/squill/releases/download/build-42/CuttleNotes.apk",
-      "page": "https://github.com/ShoalApps/squill/releases/tag/build-42"
+      "build": 45,
+      "date": "2026-12-25T04:50:10Z",
+      "size": 5614244,
+      "sha256": "8d83c3bd5d6c37fd0c02ae25421694528bc751911d45049625288806b9e90b4e",
+      "url": "https://github.com/ShoalApps/squill/releases/download/build-45/CuttleNotes.apk",
+      "page": "https://github.com/ShoalApps/squill/releases/tag/build-45"
     },
     "desktop": [
       {
         "name": "CuttleNotes-linux.deb",
-        "size": 57321588,
-        "sha256": "64bb392038dcecde8bb3cb52ce4e0edc04f1bcb4af6574be31e66e1584db6752",
+        "size": 57317076,
+        "sha256": "ec80d6918405380478cc75e3886de595411cb8c82f9869d28e0d96d050c9677d",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-linux.deb"
       },
       {
         "name": "CuttleNotes-linux.tar.gz",
-        "size": 66805013,
-        "sha256": "eedf06e9889216f00e79d95b8a0869f6a080f439b24e5c6cffe6b6e75406bc06",
+        "size": 66831978,
+        "sha256": "1c17e9c8128976ed3d6091599b0781e43de5fc4cf913385a50133934c0899d5a",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-linux.tar.gz"
       },
       {
         "name": "CuttleNotes-mac.dmg",
-        "size": 63669451,
-        "sha256": "2dccea5e271e1b70c91d883ebe68199d4b8eb9694b06659b9dfd118bf9c65c5f",
+        "size": 63684440,
+        "sha256": "00a8981edfd3855f745e57f41aa5c85a4329adc67e2c10be9f5f8630f34f47d1",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-mac.dmg"
       },
       {
         "name": "CuttleNotes-windows.msi",
-        "size": 63643443,
-        "sha256": "88e0f303d98e47ea610f4dcd96280e3bde23c4a1e359fb6e55981cf485fa9a0e",
+        "size": 63651634,
+        "sha256": "2b39de2d5ed7b85e9123b92e618a91722eff1dd023a93bbe34ce7a814b3cdf02",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-windows.msi"
       },
       {
         "name": "Squill-linux.deb",
-        "size": 57321588,
-        "sha256": "64bb392038dcecde8bb3cb52ce4e0edc04f1bcb4af6574be31e66e1584db6752",
+        "size": 57317076,
+        "sha256": "ec80d6918405380478cc75e3886de595411cb8c82f9869d28e0d96d050c9677d",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.deb"
       },
       {
         "name": "Squill-linux.tar.gz",
-        "size": 66805013,
-        "sha256": "eedf06e9889216f00e79d95b8a0869f6a080f439b24e5c6cffe6b6e75406bc06",
+        "size": 66831978,
+        "sha256": "1c17e9c8128976ed3d6091599b0781e43de5fc4cf913385a50133934c0899d5a",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.tar.gz"
       },
       {
         "name": "Squill-mac.dmg",
-        "size": 63669451,
-        "sha256": "2dccea5e271e1b70c91d883ebe68199d4b8eb9694b06659b9dfd118bf9c65c5f",
+        "size": 63684440,
+        "sha256": "00a8981edfd3855f745e57f41aa5c85a4329adc67e2c10be9f5f8630f34f47d1",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-mac.dmg"
       },
       {
         "name": "Squill-windows.msi",
-        "size": 63643443,
-        "sha256": "88e0f303d98e47ea610f4dcd96280e3bde23c4a1e359fb6e55981cf485fa9a0e",
+        "size": 63651634,
+        "sha256": "2b39de2d5ed7b85e9123b92e618a91722eff1dd023a93bbe34ce7a814b3cdf02",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-windows.msi"
       }
     ],
     "notes": [
+      {
+        "build": 45,
+        "date": "2026-12-25T04:50:10Z",
+        "page": "https://github.com/ShoalApps/squill/releases/tag/build-45",
+        "items": [
+          {
+            "title": "Reminders keep the time you typed",
+            "body": "Write \"bins every other Tuesday 7pm\" and press Save. The date, time and repeat are set as you type, with no suggestion to tap first, on phones and computers."
+          },
+          {
+            "title": "Save is always in reach",
+            "body": "The keyboard no longer covers Save and Cancel when you jot down a reminder, and the last page of the tour shows both of its buttons on small screens."
+          },
+          {
+            "title": "Lines stay lines",
+            "body": "Reading view, web pages, PDFs and Word files keep the line breaks you typed instead of running them together."
+          },
+          {
+            "title": "Slides",
+            "body": "Layouts rearranges the slide you're on and keeps your words. Double-tap a placeholder and start typing to replace it."
+          },
+          {
+            "title": "Smaller touches",
+            "body": "Search opens the keyboard straight away, warning and tip callouts have their own colours and pictures, and every item in a note's menu has an icon."
+          }
+        ]
+      },
+      {
+        "build": 44,
+        "date": "2026-12-25T04:35:20Z",
+        "page": "https://github.com/ShoalApps/squill/releases/tag/build-44",
+        "items": [
+          {
+            "title": "A much smaller download",
+            "body": "The same app with the unused parts of its libraries taken out. Every release is now used on a test phone, updating from an old version, before it's published."
+          }
+        ]
+      },
       {
         "build": 42,
         "date": "2026-12-25T00:02:00Z",
@@ -131,12 +169,12 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 103,
-      "date": "2026-12-24T23:49:06Z",
-      "size": 225038552,
-      "sha256": "be68e4a0e39db1f6a55e849b8992787682af83d28ee9d58fd81e63fedacac942",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-103/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-103"
+      "build": 104,
+      "date": "2026-12-25T03:19:14Z",
+      "size": 225038148,
+      "sha256": "da0bf97a0d210bdc75c6f83d8f9877623ea5e6d5e627669cf61aea1ecc04be59",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-104/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-104"
     },
     "notes": [
       {
@@ -250,14 +288,29 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 98,
-      "date": "2026-12-24T23:59:26Z",
-      "size": 24897155,
-      "sha256": "e20d047ec959ee2eec44d4f7e94ebc7d4c9ea3bc67420a66ccd6e91ee387cbd5",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-98/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-98"
+      "build": 99,
+      "date": "2026-12-25T04:53:29Z",
+      "size": 8687460,
+      "sha256": "c9a2ac8090c9350457df1766125300249345a689b41ca88f0abc8d8adaaa0647",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-99/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-99"
     },
     "notes": [
+      {
+        "build": 99,
+        "date": "2026-12-25T04:53:29Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-99",
+        "items": [
+          {
+            "title": "A much smaller download",
+            "body": "CuttleFeed is about a third of its former size, with nothing taken away."
+          },
+          {
+            "title": "Tidier here and there",
+            "body": "Signing in with an app password no longer leaves Home empty. Searching posts signed out now says what to do, full-screen video covers the whole screen, photos keep a close button, and names get more room beside handles."
+          }
+        ]
+      },
       {
         "build": 98,
         "date": "2026-12-24T23:59:26Z",
@@ -324,14 +377,33 @@
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 47,
-      "date": "2026-12-24T23:40:33Z",
-      "size": 21019032,
-      "sha256": "49d6266c75e5ec729279a65d5d38d05973b91e7a298c358f210e849fea143d26",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-47/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-47"
+      "build": 49,
+      "date": "2026-12-25T02:58:57Z",
+      "size": 6831410,
+      "sha256": "556436585aecb45a5431c8f3cc89b71fc3ff3244b1ad5a2d4c76ae433a73f55d",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-49/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-49"
     },
     "notes": [
+      {
+        "build": 48,
+        "date": "2026-12-25T00:50:10Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-48",
+        "items": [
+          {
+            "title": "A simpler home screen",
+            "body": "Apps are grouped by what they need, and each update says what it brings. Tap an app for its versions, notes and everything else. How installs work has moved to Settings, and only comes back here if it needs your help."
+          },
+          {
+            "title": "A much smaller app",
+            "body": "Cuttle Apps is now about 7 MB instead of 20 MB. Code and pictures nothing used are gone, and everything works as before."
+          },
+          {
+            "title": "Smaller downloads for other apps too",
+            "body": "When an app offers a small version for your phone's processor, Cuttle Apps now picks that one by itself."
+          }
+        ]
+      },
       {
         "build": 47,
         "date": "2026-12-24T23:40:33Z",
