@@ -6,8 +6,26 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-24T23:50:45Z</updated>
+  <updated>2026-12-25T00:02:00Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleNotes build 42</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-42</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-42"/>
+    <published>2026-12-25T00:02:00Z</published>
+    <updated>2026-12-25T00:02:00Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Squill is now CuttleNotes:&lt;/strong&gt; A new name and icon, and part of Cuttle Apps, which was called Shoal. Your notes, settings, folders and paired devices all stay as they were, and this installs as a normal update.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tick things off from the list:&lt;/strong&gt; Checklists show their first few items on the card, and you can tick them without opening the note.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One New button:&lt;/strong&gt; Notes, checklists, drawings, paintings and presentations all start from the same place.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Search up top:&lt;/strong&gt; The search bar is always there above your notes.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 98</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-98</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-98"/>
+    <published>2026-12-24T23:59:26Z</published>
+    <updated>2026-12-24T23:59:26Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;RSS feeds:&lt;/strong&gt; Follow any website, blog, podcast or YouTube channel with a feed: Home → Feeds → RSS. Articles open in a clean reader with stars, a text size button and Next unread. Import and export lists (OPML) to move between apps.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Lemmy:&lt;/strong&gt; Browse Lemmy's communities without an account, or sign in to vote, save, subscribe and reply. Choose your server in Home → Feeds → Lemmy.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Everything on one Home:&lt;/strong&gt; Once you add RSS or Lemmy, Home gets buttons for All, Bluesky, RSS, Lemmy and X. All mixes Bluesky, RSS and your Lemmy subscriptions, newest first.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleFeed build 97</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-97</id>

@@ -2,24 +2,24 @@
   "squill": {
     "name": "CuttleNotes",
     "latest": {
-      "build": 40,
-      "date": "2026-12-24T23:37:37Z",
-      "size": 18124977,
-      "sha256": "9924eae6145082a033fa3ae8e0209210ad1e371d6db8b0cecc63fb40f70b5217",
-      "url": "https://github.com/ShoalApps/squill/releases/download/build-40/Squill.apk",
-      "page": "https://github.com/ShoalApps/squill/releases/tag/build-40"
+      "build": 42,
+      "date": "2026-12-25T00:02:00Z",
+      "size": 18127168,
+      "sha256": "aefcd8c49f5f039d6896b764737e08f3001ffb7ed06cbbb8454dad68ab37232c",
+      "url": "https://github.com/ShoalApps/squill/releases/download/build-42/CuttleNotes.apk",
+      "page": "https://github.com/ShoalApps/squill/releases/tag/build-42"
     },
     "desktop": [
       {
         "name": "CuttleNotes-linux.deb",
-        "size": 57321264,
-        "sha256": "92ff3e76fab4d4b91f2bd0293c63175b8858d6a29970a8df27e83f601420b4f6",
+        "size": 57321588,
+        "sha256": "64bb392038dcecde8bb3cb52ce4e0edc04f1bcb4af6574be31e66e1584db6752",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-linux.deb"
       },
       {
         "name": "CuttleNotes-linux.tar.gz",
-        "size": 66818633,
-        "sha256": "43f1edbbdf4f5fab5031975531de3e55d610bf839d5f63c3151b1a1b326b80db",
+        "size": 66805013,
+        "sha256": "eedf06e9889216f00e79d95b8a0869f6a080f439b24e5c6cffe6b6e75406bc06",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-linux.tar.gz"
       },
       {
@@ -30,20 +30,20 @@
       },
       {
         "name": "CuttleNotes-windows.msi",
-        "size": 63643444,
-        "sha256": "93407e17039fc7b507b76f4c4dad17a1f93c1312e3e9ad3caf4604ad7e158d8e",
+        "size": 63643443,
+        "sha256": "88e0f303d98e47ea610f4dcd96280e3bde23c4a1e359fb6e55981cf485fa9a0e",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-windows.msi"
       },
       {
         "name": "Squill-linux.deb",
-        "size": 57321264,
-        "sha256": "92ff3e76fab4d4b91f2bd0293c63175b8858d6a29970a8df27e83f601420b4f6",
+        "size": 57321588,
+        "sha256": "64bb392038dcecde8bb3cb52ce4e0edc04f1bcb4af6574be31e66e1584db6752",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.deb"
       },
       {
         "name": "Squill-linux.tar.gz",
-        "size": 66818633,
-        "sha256": "43f1edbbdf4f5fab5031975531de3e55d610bf839d5f63c3151b1a1b326b80db",
+        "size": 66805013,
+        "sha256": "eedf06e9889216f00e79d95b8a0869f6a080f439b24e5c6cffe6b6e75406bc06",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.tar.gz"
       },
       {
@@ -54,12 +54,35 @@
       },
       {
         "name": "Squill-windows.msi",
-        "size": 63643444,
-        "sha256": "93407e17039fc7b507b76f4c4dad17a1f93c1312e3e9ad3caf4604ad7e158d8e",
+        "size": 63643443,
+        "sha256": "88e0f303d98e47ea610f4dcd96280e3bde23c4a1e359fb6e55981cf485fa9a0e",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-windows.msi"
       }
     ],
     "notes": [
+      {
+        "build": 42,
+        "date": "2026-12-25T00:02:00Z",
+        "page": "https://github.com/ShoalApps/squill/releases/tag/build-42",
+        "items": [
+          {
+            "title": "Squill is now CuttleNotes",
+            "body": "A new name and icon, and part of Cuttle Apps, which was called Shoal. Your notes, settings, folders and paired devices all stay as they were, and this installs as a normal update."
+          },
+          {
+            "title": "Tick things off from the list",
+            "body": "Checklists show their first few items on the card, and you can tick them without opening the note."
+          },
+          {
+            "title": "One New button",
+            "body": "Notes, checklists, drawings, paintings and presentations all start from the same place."
+          },
+          {
+            "title": "Search up top",
+            "body": "The search bar is always there above your notes."
+          }
+        ]
+      },
       {
         "build": 40,
         "date": "2026-12-24T23:37:37Z",
@@ -227,14 +250,33 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 97,
-      "date": "2026-12-24T23:50:45Z",
-      "size": 24649293,
-      "sha256": "1fed0b6082c5def7a9452b51661ddf13b6969782371cb4081f06e07b469112b4",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-97/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-97"
+      "build": 98,
+      "date": "2026-12-24T23:59:26Z",
+      "size": 24897155,
+      "sha256": "e20d047ec959ee2eec44d4f7e94ebc7d4c9ea3bc67420a66ccd6e91ee387cbd5",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-98/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-98"
     },
     "notes": [
+      {
+        "build": 98,
+        "date": "2026-12-24T23:59:26Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-98",
+        "items": [
+          {
+            "title": "RSS feeds",
+            "body": "Follow any website, blog, podcast or YouTube channel with a feed: Home → Feeds → RSS. Articles open in a clean reader with stars, a text size button and Next unread. Import and export lists (OPML) to move between apps."
+          },
+          {
+            "title": "Lemmy",
+            "body": "Browse Lemmy's communities without an account, or sign in to vote, save, subscribe and reply. Choose your server in Home → Feeds → Lemmy."
+          },
+          {
+            "title": "Everything on one Home",
+            "body": "Once you add RSS or Lemmy, Home gets buttons for All, Bluesky, RSS, Lemmy and X. All mixes Bluesky, RSS and your Lemmy subscriptions, newest first."
+          }
+        ]
+      },
       {
         "build": 97,
         "date": "2026-12-24T23:50:45Z",
