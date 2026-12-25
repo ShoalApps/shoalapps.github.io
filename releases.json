@@ -218,19 +218,77 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 106,
-      "date": "2026-12-25T05:51:52Z",
-      "size": 207499203,
-      "sha256": "1f2cd96fed9640f8ceebb83a27367cd808bed31080d95332594dc9f2bc494d01",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-106/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-106",
+      "build": 109,
+      "date": "2026-12-25T13:38:27Z",
+      "size": 207520755,
+      "sha256": "5ce147341a0b60489e037ea426340400f5ea9f8ccae81aeb4e9dbe39b78e7afc",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-109/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-109",
       "phone": {
-        "size": 61130668,
-        "sha256": "fc6cda2487a64d0d661d8da452c846c440d59be09e948a9d6580c1aaa30def59",
-        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-106/CuttleTube-arm64-v8a.apk"
+        "size": 61152224,
+        "sha256": "870a779b4d03865ae36240cea8432a26bc6086ba55e40389b055fe61ec6d0441",
+        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-109/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 109,
+        "date": "2026-12-25T13:38:27Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-109",
+        "items": [
+          {
+            "title": "A new opening",
+            "body": "The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet."
+          },
+          {
+            "title": "Swipe down to leave full screen",
+            "body": "Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings."
+          },
+          {
+            "title": "Home is there when you open it",
+            "body": "The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at."
+          },
+          {
+            "title": "Less waiting for videos",
+            "body": "Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends."
+          },
+          {
+            "title": "Less buffering",
+            "body": "More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone."
+          },
+          {
+            "title": "Clearer messages when a video won't play",
+            "body": "The player gives YouTube's reason in plain words, without the error code around it."
+          }
+        ]
+      },
+      {
+        "build": 108,
+        "date": "2026-12-25T11:15:13Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-108",
+        "items": [
+          {
+            "title": "A new opening",
+            "body": "The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet."
+          },
+          {
+            "title": "Swipe down to leave full screen",
+            "body": "Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings."
+          },
+          {
+            "title": "Home is there when you open it",
+            "body": "The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at."
+          },
+          {
+            "title": "Less waiting for videos",
+            "body": "Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends."
+          },
+          {
+            "title": "Less buffering",
+            "body": "More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone."
+          }
+        ]
+      },
       {
         "build": 106,
         "date": "2026-12-25T05:51:52Z",
@@ -369,14 +427,29 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 101,
-      "date": "2026-12-25T09:05:46Z",
-      "size": 8720676,
-      "sha256": "3cdb2603c230d9342d98f57dfef633cd1f221b5aa80264ab141d83c23957c00c",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-101/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-101"
+      "build": 102,
+      "date": "2026-12-25T11:58:20Z",
+      "size": 8737340,
+      "sha256": "0481ffd5b1d614e4114b11855c6b4fcec5141fa9225958729404241b96af2afd",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-102/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-102"
     },
     "notes": [
+      {
+        "build": 102,
+        "date": "2026-12-25T11:58:20Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-102",
+        "items": [
+          {
+            "title": "Lemmy replies in Notifications",
+            "body": "When you're signed in to Lemmy, answers to you and mentions of you show in Notifications and count on its badge. Tap one to see it in its conversation."
+          },
+          {
+            "title": "Find Lemmy communities from Search",
+            "body": "Once you've added Lemmy, Search has a Communities tab beside Posts and People."
+          }
+        ]
+      },
       {
         "build": 101,
         "date": "2026-12-25T09:05:46Z",
@@ -473,14 +546,29 @@
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 50,
-      "date": "2026-12-25T09:49:53Z",
-      "size": 6844194,
-      "sha256": "70a04f82ab3aa4bafe6dd50a79533ac81368ba1885b77b53bd144572f2bc04b2",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-50/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-50"
+      "build": 52,
+      "date": "2026-12-25T12:14:24Z",
+      "size": 6844118,
+      "sha256": "57bba59c3a74fb4bd2ad073912e0c4074171ba3831eb7cc2e8f4f7134c9b5a0d",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-52/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-52"
     },
     "notes": [
+      {
+        "build": 52,
+        "date": "2026-12-25T12:14:24Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-52",
+        "items": [
+          {
+            "title": "Update straight from the notification",
+            "body": "Update notifications now have an Update button that starts everything that's ready. Update all on the home-screen widget does the same, where before it only looked for updates."
+          },
+          {
+            "title": "Downloads carry on where they stopped",
+            "body": "If the connection drops, Cuttle Apps tries again by itself and continues from what it already has, even after it's been closed. Cancelling still clears the download."
+          }
+        ]
+      },
       {
         "build": 50,
         "date": "2026-12-25T09:49:53Z",

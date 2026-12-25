@@ -6,8 +6,44 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-25T09:49:53Z</updated>
+  <updated>2026-12-25T13:38:27Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleTube build 109</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-109</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-109"/>
+    <published>2026-12-25T13:38:27Z</published>
+    <updated>2026-12-25T13:38:27Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A new opening:&lt;/strong&gt; The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Swipe down to leave full screen:&lt;/strong&gt; Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Home is there when you open it:&lt;/strong&gt; The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less waiting for videos:&lt;/strong&gt; Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less buffering:&lt;/strong&gt; More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Clearer messages when a video won't play:&lt;/strong&gt; The player gives YouTube's reason in plain words, without the error code around it.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 52</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-52</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-52"/>
+    <published>2026-12-25T12:14:24Z</published>
+    <updated>2026-12-25T12:14:24Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Update straight from the notification:&lt;/strong&gt; Update notifications now have an Update button that starts everything that's ready. Update all on the home-screen widget does the same, where before it only looked for updates.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Downloads carry on where they stopped:&lt;/strong&gt; If the connection drops, Cuttle Apps tries again by itself and continues from what it already has, even after it's been closed. Cancelling still clears the download.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 102</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-102</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-102"/>
+    <published>2026-12-25T11:58:20Z</published>
+    <updated>2026-12-25T11:58:20Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Lemmy replies in Notifications:&lt;/strong&gt; When you're signed in to Lemmy, answers to you and mentions of you show in Notifications and count on its badge. Tap one to see it in its conversation.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Find Lemmy communities from Search:&lt;/strong&gt; Once you've added Lemmy, Search has a Communities tab beside Posts and People.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 108</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-108</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-108"/>
+    <published>2026-12-25T11:15:13Z</published>
+    <updated>2026-12-25T11:15:13Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A new opening:&lt;/strong&gt; The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Swipe down to leave full screen:&lt;/strong&gt; Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Home is there when you open it:&lt;/strong&gt; The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less waiting for videos:&lt;/strong&gt; Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less buffering:&lt;/strong&gt; More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Cuttle Apps build 50</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-50</id>
