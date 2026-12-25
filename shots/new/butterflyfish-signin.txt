@@ -1,1 +1,0 @@
-Sign in with Bluesky | You'll sign in on Bluesky's own page, with your usual password and two-factor. CuttleFeed never sees your password. | Hosting provider | Bluesky Social | Change | Your handle (optional) | With a handle, you sign in on that account's own server | Continue to Bluesky | New to Bluesky? Create an account | Use an app password instead | Back | Sign in

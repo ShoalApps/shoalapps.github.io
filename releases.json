@@ -414,14 +414,29 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 105,
-      "date": "2026-12-25T20:58:18Z",
-      "size": 8737968,
-      "sha256": "b420542532f71f81e3ea818584b49543a53fcc68d95b23556dd1f9b197254909",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-105/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-105"
+      "build": 106,
+      "date": "2026-12-25T21:27:19Z",
+      "size": 8754704,
+      "sha256": "61042801cdc4866d2582ad2a4d0070fd1247b2dd6ab119025bbd6b858283eec9",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-106/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-106"
     },
     "notes": [
+      {
+        "build": 106,
+        "date": "2026-12-25T21:27:19Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-106",
+        "items": [
+          {
+            "title": "Write Lemmy posts",
+            "body": "Signed in to Lemmy, the pencil on Lemmy's Home and on every community starts a post: a title, and a link or some text if you like."
+          },
+          {
+            "title": "Find what you saved on Lemmy",
+            "body": "Posts you save now have a place of their own: Home → Lemmy → Saved."
+          }
+        ]
+      },
       {
         "build": 104,
         "date": "2026-12-25T20:56:13Z",
