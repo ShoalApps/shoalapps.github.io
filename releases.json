@@ -2,64 +2,113 @@
   "squill": {
     "name": "CuttleNotes",
     "latest": {
-      "build": 45,
-      "date": "2026-12-25T04:50:10Z",
-      "size": 5614244,
-      "sha256": "8d83c3bd5d6c37fd0c02ae25421694528bc751911d45049625288806b9e90b4e",
-      "url": "https://github.com/ShoalApps/squill/releases/download/build-45/CuttleNotes.apk",
-      "page": "https://github.com/ShoalApps/squill/releases/tag/build-45"
+      "build": 48,
+      "date": "2026-12-25T09:31:04Z",
+      "size": 5628545,
+      "sha256": "a0e978692e2dadd501886ba4c58280153142bfb77602a8f5e9d1992346fd9bcf",
+      "url": "https://github.com/ShoalApps/squill/releases/download/build-48/CuttleNotes.apk",
+      "page": "https://github.com/ShoalApps/squill/releases/tag/build-48"
     },
     "desktop": [
       {
         "name": "CuttleNotes-linux.deb",
-        "size": 57317076,
-        "sha256": "ec80d6918405380478cc75e3886de595411cb8c82f9869d28e0d96d050c9677d",
+        "size": 57375028,
+        "sha256": "2f5699bc212cd0d83fc8d65416557c2dd51a2617ee7d201fbcfd4e0398c195f3",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-linux.deb"
       },
       {
         "name": "CuttleNotes-linux.tar.gz",
-        "size": 66831978,
-        "sha256": "1c17e9c8128976ed3d6091599b0781e43de5fc4cf913385a50133934c0899d5a",
+        "size": 66856930,
+        "sha256": "d696f76eaf3d0c597177581a0ddadc34a932e56930f23415fdb1328639eef948",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-linux.tar.gz"
       },
       {
         "name": "CuttleNotes-mac.dmg",
-        "size": 63684440,
-        "sha256": "00a8981edfd3855f745e57f41aa5c85a4329adc67e2c10be9f5f8630f34f47d1",
+        "size": 63719971,
+        "sha256": "7b4e6c808463875bd032685ea5e37e88c9ae2bf57fc6a8d1ae664876622dfd05",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-mac.dmg"
       },
       {
         "name": "CuttleNotes-windows.msi",
-        "size": 63651634,
-        "sha256": "2b39de2d5ed7b85e9123b92e618a91722eff1dd023a93bbe34ce7a814b3cdf02",
+        "size": 63688497,
+        "sha256": "d56b67fe9ce98a12e02b01db581b51f71156d859698e537503fb3a08a9a63821",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/CuttleNotes-windows.msi"
       },
       {
         "name": "Squill-linux.deb",
-        "size": 57317076,
-        "sha256": "ec80d6918405380478cc75e3886de595411cb8c82f9869d28e0d96d050c9677d",
+        "size": 57375028,
+        "sha256": "2f5699bc212cd0d83fc8d65416557c2dd51a2617ee7d201fbcfd4e0398c195f3",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.deb"
       },
       {
         "name": "Squill-linux.tar.gz",
-        "size": 66831978,
-        "sha256": "1c17e9c8128976ed3d6091599b0781e43de5fc4cf913385a50133934c0899d5a",
+        "size": 66856930,
+        "sha256": "d696f76eaf3d0c597177581a0ddadc34a932e56930f23415fdb1328639eef948",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-linux.tar.gz"
       },
       {
         "name": "Squill-mac.dmg",
-        "size": 63684440,
-        "sha256": "00a8981edfd3855f745e57f41aa5c85a4329adc67e2c10be9f5f8630f34f47d1",
+        "size": 63719971,
+        "sha256": "7b4e6c808463875bd032685ea5e37e88c9ae2bf57fc6a8d1ae664876622dfd05",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-mac.dmg"
       },
       {
         "name": "Squill-windows.msi",
-        "size": 63651634,
-        "sha256": "2b39de2d5ed7b85e9123b92e618a91722eff1dd023a93bbe34ce7a814b3cdf02",
+        "size": 63688497,
+        "sha256": "d56b67fe9ce98a12e02b01db581b51f71156d859698e537503fb3a08a9a63821",
         "url": "https://github.com/ShoalApps/squill/releases/download/desktop-latest/Squill-windows.msi"
       }
     ],
     "notes": [
+      {
+        "build": 48,
+        "date": "2026-12-25T09:31:04Z",
+        "page": "https://github.com/ShoalApps/squill/releases/tag/build-48",
+        "items": [
+          {
+            "title": "Select several at once",
+            "body": "Hold any note, drawing, painting or presentation to start selecting, then tap more or press Select all. Delete, move, pin, colour or share them together from the top bar. Deleting has Undo."
+          },
+          {
+            "title": "The graph came alive",
+            "body": "Every note is now a little cuttlefish and every link a tentacle, on phones and computers. Notes you haven't written yet are outlines. They are now larger too, so you can see their faces."
+          },
+          {
+            "title": "Cut links",
+            "body": "Tap Cut links in the graph and swipe across a tentacle to unlink two notes. The words in your notes stay, and Undo puts the link back."
+          }
+        ]
+      },
+      {
+        "build": 47,
+        "date": "2026-12-25T08:51:09Z",
+        "page": "https://github.com/ShoalApps/squill/releases/tag/build-47",
+        "items": [
+          {
+            "title": "Select several at once",
+            "body": "Hold any note, drawing, painting or presentation to start selecting, then tap more or press Select all. Delete, move, pin, colour or share them together from the top bar. Deleting has Undo."
+          },
+          {
+            "title": "The graph came alive",
+            "body": "Every note is now a little cuttlefish and every link a tentacle, on phones and computers. Notes you haven't written yet are outlines."
+          },
+          {
+            "title": "Cut links",
+            "body": "Tap Cut links in the graph and swipe across a tentacle to unlink two notes. The words in your notes stay, and Undo puts the link back."
+          }
+        ]
+      },
+      {
+        "build": 46,
+        "date": "2026-12-25T07:34:22Z",
+        "page": "https://github.com/ShoalApps/squill/releases/tag/build-46",
+        "items": [
+          {
+            "title": "Meet Coulter",
+            "body": "The squid who gave the tour is now Coulter the cuttlefish, redrawn with a rippling frill to match the app's icon. Say hello again from Settings."
+          }
+        ]
+      },
       {
         "build": 45,
         "date": "2026-12-25T04:50:10Z",
@@ -320,14 +369,29 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 99,
-      "date": "2026-12-25T04:53:29Z",
-      "size": 8687460,
-      "sha256": "c9a2ac8090c9350457df1766125300249345a689b41ca88f0abc8d8adaaa0647",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-99/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-99"
+      "build": 101,
+      "date": "2026-12-25T09:05:46Z",
+      "size": 8720676,
+      "sha256": "3cdb2603c230d9342d98f57dfef633cd1f221b5aa80264ab141d83c23957c00c",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-101/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-101"
     },
     "notes": [
+      {
+        "build": 101,
+        "date": "2026-12-25T09:05:46Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-101",
+        "items": [
+          {
+            "title": "A better video player",
+            "body": "Double-tap a side to skip 10 seconds, hold for double speed, swipe up or down to close, and choose the speed, quality and captions. A button turns the screen for wide videos."
+          },
+          {
+            "title": "The screen stays on while you watch",
+            "body": "Your phone no longer dims and locks in the middle of a video. Paused or finished, it sleeps as usual."
+          }
+        ]
+      },
       {
         "build": 99,
         "date": "2026-12-25T04:53:29Z",
@@ -409,14 +473,33 @@
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 49,
-      "date": "2026-12-25T02:58:57Z",
-      "size": 6831410,
-      "sha256": "556436585aecb45a5431c8f3cc89b71fc3ff3244b1ad5a2d4c76ae433a73f55d",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-49/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-49"
+      "build": 50,
+      "date": "2026-12-25T09:49:53Z",
+      "size": 6844194,
+      "sha256": "70a04f82ab3aa4bafe6dd50a79533ac81368ba1885b77b53bd144572f2bc04b2",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-50/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-50"
     },
     "notes": [
+      {
+        "build": 50,
+        "date": "2026-12-25T09:49:53Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-50",
+        "items": [
+          {
+            "title": "A cuttlefish on the loading bars",
+            "body": "It swims along as an app downloads, and across while Cuttle Apps installs or looks for updates."
+          },
+          {
+            "title": "New releases are noticed sooner",
+            "body": "Cuttle Apps now looks every hour instead of once a day, and every few minutes while it's open. You're told once about each update, and an update that fails waits a day before it's tried again by itself."
+          },
+          {
+            "title": "See what changed everywhere",
+            "body": "Each update lists its changes right on the home screen and in its notification. The new What's new button shows the latest changes in every Cuttle app, and works offline once loaded."
+          }
+        ]
+      },
       {
         "build": 48,
         "date": "2026-12-25T00:50:10Z",

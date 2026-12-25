@@ -5,6 +5,12 @@ name: Take screenshots
 
 on:
   workflow_dispatch:
+    inputs:
+      app:
+        description: Which app
+        type: choice
+        options: [all, squill, angelfish, butterflyfish, shoal]
+        default: all
 
 permissions:
   contents: read
@@ -16,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        app: [squill, angelfish, butterflyfish, shoal]
+        app: ${{ fromJSON(inputs.app == 'all' && '["squill", "angelfish", "butterflyfish", "shoal"]' || format('["{0}"]', inputs.app)) }}
     steps:
       - uses: actions/checkout@v4
       - name: Let the emulator use the processor directly

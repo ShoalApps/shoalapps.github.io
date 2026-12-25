@@ -6,8 +6,53 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-25T05:51:52Z</updated>
+  <updated>2026-12-25T09:49:53Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>Cuttle Apps build 50</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-50</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-50"/>
+    <published>2026-12-25T09:49:53Z</published>
+    <updated>2026-12-25T09:49:53Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A cuttlefish on the loading bars:&lt;/strong&gt; It swims along as an app downloads, and across while Cuttle Apps installs or looks for updates.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;New releases are noticed sooner:&lt;/strong&gt; Cuttle Apps now looks every hour instead of once a day, and every few minutes while it's open. You're told once about each update, and an update that fails waits a day before it's tried again by itself.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;See what changed everywhere:&lt;/strong&gt; Each update lists its changes right on the home screen and in its notification. The new What's new button shows the latest changes in every Cuttle app, and works offline once loaded.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 48</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-48</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-48"/>
+    <published>2026-12-25T09:31:04Z</published>
+    <updated>2026-12-25T09:31:04Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Select several at once:&lt;/strong&gt; Hold any note, drawing, painting or presentation to start selecting, then tap more or press Select all. Delete, move, pin, colour or share them together from the top bar. Deleting has Undo.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The graph came alive:&lt;/strong&gt; Every note is now a little cuttlefish and every link a tentacle, on phones and computers. Notes you haven't written yet are outlines. They are now larger too, so you can see their faces.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Cut links:&lt;/strong&gt; Tap Cut links in the graph and swipe across a tentacle to unlink two notes. The words in your notes stay, and Undo puts the link back.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 101</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-101</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-101"/>
+    <published>2026-12-25T09:05:46Z</published>
+    <updated>2026-12-25T09:05:46Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A better video player:&lt;/strong&gt; Double-tap a side to skip 10 seconds, hold for double speed, swipe up or down to close, and choose the speed, quality and captions. A button turns the screen for wide videos.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The screen stays on while you watch:&lt;/strong&gt; Your phone no longer dims and locks in the middle of a video. Paused or finished, it sleeps as usual.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 47</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-47</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-47"/>
+    <published>2026-12-25T08:51:09Z</published>
+    <updated>2026-12-25T08:51:09Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Select several at once:&lt;/strong&gt; Hold any note, drawing, painting or presentation to start selecting, then tap more or press Select all. Delete, move, pin, colour or share them together from the top bar. Deleting has Undo.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The graph came alive:&lt;/strong&gt; Every note is now a little cuttlefish and every link a tentacle, on phones and computers. Notes you haven't written yet are outlines.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Cut links:&lt;/strong&gt; Tap Cut links in the graph and swipe across a tentacle to unlink two notes. The words in your notes stay, and Undo puts the link back.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleNotes build 46</title>
+    <id>tag:shoalapps.github.io,2026:squill/build-46</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/squill/releases/tag/build-46"/>
+    <published>2026-12-25T07:34:22Z</published>
+    <updated>2026-12-25T07:34:22Z</updated>
+    <category term="squill" label="CuttleNotes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Meet Coulter:&lt;/strong&gt; The squid who gave the tour is now Coulter the cuttlefish, redrawn with a rippling frill to match the app's icon. Say hello again from Settings.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleTube build 106</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-106</id>
