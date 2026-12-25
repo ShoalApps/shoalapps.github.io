@@ -2,7 +2,9 @@ name: Update what's new
 
 on:
   schedule:
-    - cron: "7 * * * *"
+    # GitHub skips most scheduled runs when it's busy: once an hour turned into twice in eleven hours.
+    # Asking more often means a new build shows up sooner. A run with nothing new changes nothing.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

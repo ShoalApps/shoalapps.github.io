@@ -57,10 +57,10 @@
   </ol>
 
   <h2 id="shoal">Letting Cuttle Apps do it for you</h2>
-  <p>Cuttle Apps is our installer. It lists the other apps, installs them with a tap, and looks for new versions once a day. Before installing anything, it checks that the download is the right app and that we signed it.</p>
+  <p>Cuttle Apps is our installer. It lists the other apps, installs them with a tap, and looks for new versions every hour. Before installing anything, it checks that the download is the right app and that we signed it.</p>
   <ol>
     <li>Install Cuttle Apps, following <a href="#install">the steps above</a>.</li>
-    <li>On <strong>Set up Cuttle Apps</strong>, allow it to install and update apps. You can also let it send notifications and stop Android's battery saving from delaying its daily check. Everything can be skipped, and you can come back to it from Settings.</li>
+    <li>On <strong>Set up Cuttle Apps</strong>, allow it to install and update apps. You can also let it send notifications and stop Android's battery saving from delaying its checks. Everything can be skipped, and you can come back to it from Settings.</li>
     <li>Tap <strong>Install</strong> beside any app you'd like.</li>
   </ol>
 
@@ -70,10 +70,10 @@
     <li><strong>Shevery</strong> (the one we suggest) or <strong>Shizuku</strong>. These let an app do a few extra things without rooting your phone. Install one from <a href="https://github.com/HmnDev-Tech/shevery">Shevery's page</a> or <a href="https://shizuku.rikka.app">Shizuku's site</a>, start it by following its own instructions, then tap <strong>Allow</strong> in Cuttle Apps. The two clash, so uninstall Shizuku before installing Shevery.</li>
     <li><strong>Root</strong>, if your phone is already rooted: tap <strong>Use root</strong>. Please don't root a phone just for this.</li>
   </ul>
-  <p>The card at the top of Cuttle Apps tells you which way it's working. To choose for yourself, go to <strong>Settings → Install with</strong>.</p>
+  <p>If the way you've chosen stops working, a card at the top of Cuttle Apps helps you put it right. To choose for yourself, go to <strong>Settings → Install with</strong>.</p>
 
   <h2 id="updates">Updates and release channels</h2>
-  <p><strong>With Cuttle Apps:</strong> open it and pull down to check, then tap <strong>Update</strong>. It also checks daily while <strong>Settings → Update automatically</strong> is on. <strong>Update history</strong>, in the same place, lists what was installed, what failed and why.</p>
+  <p><strong>With Cuttle Apps:</strong> open it and pull down to check, then tap <strong>Update</strong>. It also checks every hour while <strong>Settings → Update automatically</strong> is on. <strong>What's new</strong>, at the top, shows the latest changes in every app. <strong>Update history</strong>, in the same place, lists what was installed, what failed and why.</p>
   <p><strong>Without Cuttle Apps:</strong> CuttleTube and CuttleFeed look for a new version once a day and ask before installing it. In CuttleNotes, <strong>Settings → Check for updates</strong> opens its download page. You can also download the newest file again and install it over the top. That keeps your data, so there's no need to uninstall first.</p>
 
   <h3 id="channels">Nightly, Beta or Stable?</h3>
@@ -86,7 +86,7 @@
   <p>Moving to a slower channel doesn't take you back a version. Your apps stay as they are until the channel catches up.</p>
 
   <h3 id="keep-version">Keeping a version you like</h3>
-  <p>In Cuttle Apps, tap the three dots beside an app and choose <strong>Keep this version</strong>. Automatic updates and <strong>Update all</strong> will leave it alone. Choose <strong>Allow updates</strong> when you're ready. Bear in mind that an app you hold back won't get fixes either.</p>
+  <p>In Cuttle Apps, tap an app to open its details, then choose <strong>Keep this version</strong>. Automatic updates and <strong>Update all</strong> will leave it alone. Choose <strong>Allow updates</strong> when you're ready. Bear in mind that an app you hold back won't get fixes either.</p>
 
   <h2 id="checksum">Checking a download</h2>
   <p>This is optional. Cuttle Apps checks our signature for you, and Android won't update an app with a file signed by somebody else. It's handy if a download seems damaged, or came from somewhere other than here.</p>
@@ -156,7 +156,7 @@
         <li>you installed the app yourself rather than through Cuttle Apps, so Android still asks when Cuttle Apps updates it;</li>
         <li>Cuttle Apps is updating itself.</li>
       </ul>
-      <p>To stop the questions, use <a href="#silent-updates">Shevery, Shizuku or root</a>. If you've set up Shevery or Shizuku and it's asking again, look at the card at the top of Cuttle Apps. A <strong>Start</strong> button there means it isn't running.</p>
+      <p>To stop the questions, use <a href="#silent-updates">Shevery, Shizuku or root</a>. If you've set up Shevery or Shizuku and it's asking again, look for a card at the top of Cuttle Apps. A <strong>Start</strong> button there means it isn't running.</p>
     </div>
   </details>
   <details id="updates-not-arriving">
@@ -167,7 +167,8 @@
         <li><strong>Update automatically</strong> is on;</li>
         <li>you're on Wi-Fi, if <strong>Only on Wi-Fi</strong> is on;</li>
         <li><strong>Release channel</strong> isn't set to Beta or Stable, which wait before offering a new version;</li>
-        <li>battery optimisation is off, under <strong>Set up Cuttle Apps</strong>. Android can otherwise put off the daily check, sometimes for days.</li>
+        <li>battery optimisation is off, under <strong>Set up Cuttle Apps</strong>. Android can otherwise put off the checks, sometimes for days.</li>
+        <li>the update hasn't just failed. Cuttle Apps waits a day before trying that one again by itself, but you can tap <strong>Update</strong> whenever you like.</li>
       </ul>
       <p>Also look for <strong>Keeping this version</strong> on the app's card, and make sure Android's Data Saver isn't on.</p>
     </div>
