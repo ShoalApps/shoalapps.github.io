@@ -1,5 +1,6 @@
 # Takes fresh pictures of the published apps for the website.
-# It only saves them with the run. Someone looks at them before they go in shots/.
+# They go in shots/new/ on the branch it ran for, never on main, so someone looks at them first.
+# Then: python3 scripts/take-screenshots.py --use, which swaps the good ones in.
 name: Take screenshots
 
 on:
@@ -44,3 +45,32 @@ jobs:
         with:
           name: screenshots-${{ matrix.app }}
           path: out
+
+  save:
+    needs: screenshots
+    # Pictures only ever go to a branch of this repository that isn't main.
+    if: always() && (github.head_ref || github.ref_name) != 'main' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      BRANCH: ${{ github.head_ref || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/taken
+          merge-multiple: true
+      - name: Add the pictures to the branch
+        run: |
+          pip install -q pillow
+          python3 scripts/take-screenshots.py --shrink /tmp/taken
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shots/new
+          git diff --cached --quiet && exit 0
+          git commit -qm "Add new app pictures to look at"
+          git pull -q --rebase origin "$BRANCH"
+          git push -q origin "HEAD:refs/heads/$BRANCH"

@@ -4,12 +4,14 @@
 Usage: python3 scripts/take-screenshots.py <squill|angelfish|butterflyfish|shoal>
 
 Installs the newest published APK, walks to each screen and saves full-size PNGs in out/.
-The "Take screenshots" workflow runs it. Look at the pictures before putting any in shots/:
-    python3 scripts/take-screenshots.py --webp <folder of PNGs>
+The "Take screenshots" workflow runs it and puts small copies in shots/new/ on its branch.
+Look at them, delete any that aren't good, then swap the rest in:
+    python3 scripts/take-screenshots.py --use
 """
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -182,18 +184,33 @@ def capture(app):
         sys.exit("The app isn't running any more, so it probably crashed.")
 
 
-def webp(folder):
+def shrink(folder):
+    """Turns full-size PNGs into the site's small WebP files, in shots/new/, with the words that were on screen."""
     from PIL import Image
-    for name in sorted(p.stem for p in (ROOT / "shots").glob("*.webp")):
-        source = Path(folder) / f"{name}.png"
-        if source.exists():
-            Image.open(source).convert("RGB").resize((540, 1200), Image.LANCZOS).save(ROOT / "shots" / f"{name}.webp", quality=82, method=6)
-            print("wrote", name)
+    new = ROOT / "shots" / "new"
+    new.mkdir(parents=True, exist_ok=True)
+    for source in sorted(Path(folder).glob("*.png")):
+        Image.open(source).convert("RGB").resize((540, 1200), Image.LANCZOS).save(new / f"{source.stem}.webp", quality=82, method=6)
+        words = source.with_suffix(".txt")
+        if words.exists():
+            (new / words.name).write_text(words.read_text(encoding="utf-8"), encoding="utf-8")
+
+
+def use():
+    """Swaps in each new picture that has the same name as one the site shows, and removes the rest."""
+    new = ROOT / "shots" / "new"
+    for picture in sorted(new.glob("*.webp")):
+        if (ROOT / "shots" / picture.name).exists():
+            picture.replace(ROOT / "shots" / picture.name)
+            print("using", picture.name)
+    shutil.rmtree(new)
 
 
 if __name__ == "__main__":
-    if len(sys.argv) == 3 and sys.argv[1] == "--webp":
-        webp(sys.argv[2])
+    if len(sys.argv) == 3 and sys.argv[1] == "--shrink":
+        shrink(sys.argv[2])
+    elif sys.argv[1:] == ["--use"]:
+        use()
     elif len(sys.argv) == 2 and sys.argv[1] in PACKAGES:
         capture(sys.argv[1])
     else:
