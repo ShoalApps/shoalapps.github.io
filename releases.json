@@ -61,25 +61,6 @@
     ],
     "notes": [
       {
-        "build": 48,
-        "date": "2026-12-25T09:31:04Z",
-        "page": "https://github.com/ShoalApps/squill/releases/tag/build-48",
-        "items": [
-          {
-            "title": "Select several at once",
-            "body": "Hold any note, drawing, painting or presentation to start selecting, then tap more or press Select all. Delete, move, pin, colour or share them together from the top bar. Deleting has Undo."
-          },
-          {
-            "title": "The graph came alive",
-            "body": "Every note is now a little cuttlefish and every link a tentacle, on phones and computers. Notes you haven't written yet are outlines. They are now larger too, so you can see their faces."
-          },
-          {
-            "title": "Cut links",
-            "body": "Tap Cut links in the graph and swipe across a tentacle to unlink two notes. The words in your notes stay, and Undo puts the link back."
-          }
-        ]
-      },
-      {
         "build": 47,
         "date": "2026-12-25T08:51:09Z",
         "page": "https://github.com/ShoalApps/squill/releases/tag/build-47",
@@ -239,38 +220,6 @@
           {
             "title": "Downloads you can tidy",
             "body": "The You tab shows how much room your saved videos take, one by one and all together, with the newest first. Removed one by mistake? Undo brings it back."
-          },
-          {
-            "title": "Shorts keep moving",
-            "body": "A short swipe now turns to the next Short; before, a slower one could spring back. It works from anywhere on the screen, including the message over a Short that won't play, and that message says so when your connection is the problem."
-          },
-          {
-            "title": "Tidier settings",
-            "body": "The app language now sits with the other Appearance settings, and its list opens at the language you're using."
-          },
-          {
-            "title": "A new opening",
-            "body": "The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet."
-          },
-          {
-            "title": "Swipe down to leave full screen",
-            "body": "Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings."
-          },
-          {
-            "title": "Home is there when you open it",
-            "body": "The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at."
-          },
-          {
-            "title": "Less waiting for videos",
-            "body": "Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends."
-          },
-          {
-            "title": "Less buffering",
-            "body": "More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone."
-          },
-          {
-            "title": "Clearer messages when a video won't play",
-            "body": "The player gives YouTube's reason in plain words, without the error code around it."
           }
         ]
       },
@@ -286,30 +235,6 @@
           {
             "title": "Tidier settings",
             "body": "The app language now sits with the other Appearance settings, and its list opens at the language you're using."
-          },
-          {
-            "title": "A new opening",
-            "body": "The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet."
-          },
-          {
-            "title": "Swipe down to leave full screen",
-            "body": "Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings."
-          },
-          {
-            "title": "Home is there when you open it",
-            "body": "The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at."
-          },
-          {
-            "title": "Less waiting for videos",
-            "body": "Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends."
-          },
-          {
-            "title": "Less buffering",
-            "body": "More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone."
-          },
-          {
-            "title": "Clearer messages when a video won't play",
-            "body": "The player gives YouTube's reason in plain words, without the error code around it."
           }
         ]
       },
@@ -318,26 +243,6 @@
         "date": "2026-12-25T13:38:27Z",
         "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-109",
         "items": [
-          {
-            "title": "A new opening",
-            "body": "The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet."
-          },
-          {
-            "title": "Swipe down to leave full screen",
-            "body": "Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings."
-          },
-          {
-            "title": "Home is there when you open it",
-            "body": "The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at."
-          },
-          {
-            "title": "Less waiting for videos",
-            "body": "Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends."
-          },
-          {
-            "title": "Less buffering",
-            "body": "More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone."
-          },
           {
             "title": "Clearer messages when a video won't play",
             "body": "The player gives YouTube's reason in plain words, without the error code around it."
@@ -509,22 +414,26 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 105,
-      "date": "2026-12-25T20:58:18Z",
-      "size": 8737968,
-      "sha256": "b420542532f71f81e3ea818584b49543a53fcc68d95b23556dd1f9b197254909",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-105/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-105"
+      "build": 106,
+      "date": "2026-12-25T21:27:19Z",
+      "size": 8754704,
+      "sha256": "61042801cdc4866d2582ad2a4d0070fd1247b2dd6ab119025bbd6b858283eec9",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-106/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-106"
     },
     "notes": [
       {
-        "build": 105,
-        "date": "2026-12-25T20:58:18Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-105",
+        "build": 106,
+        "date": "2026-12-25T21:27:19Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-106",
         "items": [
           {
-            "title": "Videos in a small window",
-            "body": "Leave the app while a video plays and it carries on in a corner of the screen. Or tap the small window button in the player, and keep reading while you watch."
+            "title": "Write Lemmy posts",
+            "body": "Signed in to Lemmy, the pencil on Lemmy's Home and on every community starts a post: a title, and a link or some text if you like."
+          },
+          {
+            "title": "Find what you saved on Lemmy",
+            "body": "Posts you save now have a place of their own: Home → Lemmy → Saved."
           }
         ]
       },
