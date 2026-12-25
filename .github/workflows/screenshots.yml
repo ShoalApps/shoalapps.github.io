@@ -1,14 +1,10 @@
 # Takes fresh pictures of the published apps for the website.
-# They go in shots/new/ on the branch it ran for, never on main, so someone looks at them first.
+# Start it from the Actions tab and choose a branch other than main. The pictures go in shots/new/ on the branch it ran for, never on main, so someone looks at them first.
 # Then: python3 scripts/take-screenshots.py --use, which swaps the good ones in.
 name: Take screenshots
 
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - scripts/take-screenshots.py
-      - .github/workflows/screenshots.yml
 
 permissions:
   contents: read
@@ -49,16 +45,16 @@ jobs:
   save:
     needs: screenshots
     # Pictures only ever go to a branch of this repository that isn't main.
-    if: always() && (github.head_ref || github.ref_name) != 'main' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    if: always() && github.ref_name != 'main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
     env:
-      BRANCH: ${{ github.head_ref || github.ref_name }}
+      BRANCH: ${{ github.ref_name }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.head_ref || github.ref_name }}
+          ref: ${{ github.ref_name }}
       - uses: actions/download-artifact@v4
         with:
           path: /tmp/taken
