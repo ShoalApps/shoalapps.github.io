@@ -169,14 +169,46 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 104,
-      "date": "2026-12-25T03:19:14Z",
-      "size": 225038148,
-      "sha256": "da0bf97a0d210bdc75c6f83d8f9877623ea5e6d5e627669cf61aea1ecc04be59",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-104/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-104"
+      "build": 106,
+      "date": "2026-12-25T05:51:52Z",
+      "size": 207499203,
+      "sha256": "1f2cd96fed9640f8ceebb83a27367cd808bed31080d95332594dc9f2bc494d01",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-106/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-106",
+      "phone": {
+        "size": 61130668,
+        "sha256": "fc6cda2487a64d0d661d8da452c846c440d59be09e948a9d6580c1aaa30def59",
+        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-106/CuttleTube-arm64-v8a.apk"
+      }
     },
     "notes": [
+      {
+        "build": 106,
+        "date": "2026-12-25T05:51:52Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-106",
+        "items": [
+          {
+            "title": "A much smaller download",
+            "body": "About 61 MB on most phones, down from 225 MB, with nothing taken out. From the next update on, the app fetches only the file made for your device. CuttleTube.apk still installs on everything, including Waydroid."
+          },
+          {
+            "title": "When YouTube blocks a video",
+            "body": "If YouTube says it can't tell your network from a bot, the app now tries two other ways to play the video. If those are refused too, you can open it in YouTube, and there are still videos to watch next."
+          },
+          {
+            "title": "Search that keeps up with you",
+            "body": "Fast typing no longer loses letters, and the keyboard goes away when you search."
+          },
+          {
+            "title": "A calmer start",
+            "body": "A new install asks one question at a time, and Shorts opens straight away instead of behind a notice."
+          },
+          {
+            "title": "Tested before it reaches you",
+            "body": "Every build is now installed and used on a test phone before it is released, instead of after."
+          }
+        ]
+      },
       {
         "build": 103,
         "date": "2026-12-24T23:49:06Z",

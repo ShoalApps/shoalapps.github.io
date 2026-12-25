@@ -37,9 +37,16 @@
     return ours(url) && make('a', { href: url, textContent: text, className });
   }
 
+  /* The file the big button gives: the small one for most phones if there is one, or else the only one. */
+  const main = app => app.latest.phone && ours(app.latest.phone.url) ? app.latest.phone : app.latest;
+
   /* One line about the newest build */
-  function checksum(app) {
-    const { sha256, url } = app.latest;
+  function checksum(files) {
+    const sums = files.map(sum).filter(Boolean);
+    return sums.length ? make('details', { className: 'release-check' },
+      make('summary', { textContent: 'Check your download' }), ...sums.flat()) : null;
+  }
+  function sum({ sha256, url }) {
     if (!/^[0-9a-f]{64}$/.test(sha256)) return null;
     const file = url.split('/').pop();
     const code = make('code', { textContent: sha256 });
@@ -58,15 +65,16 @@
       }
       setTimeout(() => { said.textContent = ''; }, 4000);
     });
-    return make('details', { className: 'release-check' },
-      make('summary', { textContent: 'Check your download' }),
+    return [
       make('p', { textContent: `The SHA-256 of ${file} should be exactly this:` }),
       code,
-      make('div', { className: 'release-copy' }, copy, said));
+      make('div', { className: 'release-copy' }, copy, said)];
   }
   function fill(el, app, slug) {
-    const { build, date: iso, size: bytes, url } = app.latest;
+    const { build, date: iso, url } = app.latest;
     if (!ours(url)) return;
+    const file = main(app);
+    const bytes = file.size;
     const parts = [make('span', { textContent: `Build ${build}` }), when(iso), make('span', { textContent: size(bytes) })];
     if (!list) {
       const more = make('a', { href: new URL(`news.html#${slug}`, root).href, textContent: 'What’s new' });
@@ -76,9 +84,12 @@
     el.replaceChildren(...parts.flatMap((part, i) => i ? [' · ', part] : [part]));
     el.classList.add('release-line');
     el.hidden = false;
-    const check = checksum(app);
-    // A paragraph can't hold a details box, so it goes straight after.
-    if (check) el.localName === 'p' ? el.after(check) : el.append(check);
+    const every = file !== app.latest && make('p', { className: 'release-every' },
+      'This one is for most phones. If it won’t install, ',
+      link(url, `get the one for every device (${size(app.latest.size)})`), '.');
+    const extra = [every, checksum(every ? [file, app.latest] : [file])].filter(Boolean);
+    // A paragraph can't hold these, so they go straight after it.
+    el.localName === 'p' ? el.after(...extra) : el.append(...extra);
   }
 
   /* The list on news.html */
@@ -150,7 +161,7 @@
       }
       // The links in the page use a file name that always exists; swap in the newest build itself.
       for (const el of document.querySelectorAll('a[data-apk]')) {
-        const url = Object.hasOwn(apps, el.dataset.apk) && ours(apps[el.dataset.apk].latest.url);
+        const url = Object.hasOwn(apps, el.dataset.apk) && ours(main(apps[el.dataset.apk]).url);
         if (url) el.href = url;
       }
       if (list) news(apps);
