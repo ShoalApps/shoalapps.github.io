@@ -1,0 +1,1 @@
+Help fix bugs? | CuttleFeed can send anonymous crash and error reports to Cuttle Apps (through Sentry) so problems get fixed. They include the error, the app and Android version and the phone model, never your accounts, history or anything you've looked at. You can change this in Settings. | Send reports | Privacy policy | No thanks
