@@ -118,6 +118,9 @@ def collect(slug, name):
         apk = ready.get(f"{name.replace(' ', '')}.apk") or ready.get(OLD_FILES[slug])
         if apk:
             latest = {"build": build, "date": release["published_at"], **asset(apk), "page": release["html_url"]}
+            # A much smaller file for the processor nearly every phone has. The one above installs on anything.
+            if small := ready.get(f"{name.replace(' ', '')}-arm64-v8a.apk"):
+                latest["phone"] = asset(small)
             break
     if not latest:
         sys.exit(f"No {name}.apk in any release of {slug}")

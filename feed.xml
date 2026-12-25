@@ -6,8 +6,17 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-25T04:53:29Z</updated>
+  <updated>2026-12-25T05:51:52Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleTube build 106</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-106</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-106"/>
+    <published>2026-12-25T05:51:52Z</published>
+    <updated>2026-12-25T05:51:52Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A much smaller download:&lt;/strong&gt; About 61 MB on most phones, down from 225 MB, with nothing taken out. From the next update on, the app fetches only the file made for your device. CuttleTube.apk still installs on everything, including Waydroid.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;When YouTube blocks a video:&lt;/strong&gt; If YouTube says it can't tell your network from a bot, the app now tries two other ways to play the video. If those are refused too, you can open it in YouTube, and there are still videos to watch next.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Search that keeps up with you:&lt;/strong&gt; Fast typing no longer loses letters, and the keyboard goes away when you search.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A calmer start:&lt;/strong&gt; A new install asks one question at a time, and Shorts opens straight away instead of behind a notice.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tested before it reaches you:&lt;/strong&gt; Every build is now installed and used on a test phone before it is released, instead of after.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleFeed build 99</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-99</id>

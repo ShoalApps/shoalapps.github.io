@@ -3,6 +3,7 @@
 [data-release]:empty { display: none; }
 .release-line { font-size: var(--text-small); color: var(--on-surface-variant); }
 .release-line a { display: inline-block; padding-block: 10px; margin-block: -10px; }
+.release-every { max-width: var(--measure); margin-block: 8px 0; }
 .release-check { max-width: var(--measure); min-width: 0; font-size: var(--text-small); }
 .release-check summary { width: fit-content; min-height: 44px; padding-block: 9px; cursor: pointer; }
 .release-check p { margin-bottom: 8px; }
