@@ -218,19 +218,101 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 109,
-      "date": "2026-12-25T13:38:27Z",
-      "size": 207520755,
-      "sha256": "5ce147341a0b60489e037ea426340400f5ea9f8ccae81aeb4e9dbe39b78e7afc",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-109/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-109",
+      "build": 112,
+      "date": "2026-12-25T21:08:35Z",
+      "size": 207528811,
+      "sha256": "9217f61b420c68e16298de6d7bc1175c474c3751f68f83a36e979db6b898d36d",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-112/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-112",
       "phone": {
-        "size": 61152224,
-        "sha256": "870a779b4d03865ae36240cea8432a26bc6086ba55e40389b055fe61ec6d0441",
-        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-109/CuttleTube-arm64-v8a.apk"
+        "size": 61160280,
+        "sha256": "c04702dc55324ddef39cda326616e8da4a172b0c3aca10dc1070f8dfb4b52d5f",
+        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-112/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 112,
+        "date": "2026-12-25T21:08:35Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-112",
+        "items": [
+          {
+            "title": "Downloads you can tidy",
+            "body": "The You tab shows how much room your saved videos take, one by one and all together, with the newest first. Removed one by mistake? Undo brings it back."
+          },
+          {
+            "title": "Shorts keep moving",
+            "body": "A short swipe now turns to the next Short; before, a slower one could spring back. It works from anywhere on the screen, including the message over a Short that won't play, and that message says so when your connection is the problem."
+          },
+          {
+            "title": "Tidier settings",
+            "body": "The app language now sits with the other Appearance settings, and its list opens at the language you're using."
+          },
+          {
+            "title": "A new opening",
+            "body": "The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet."
+          },
+          {
+            "title": "Swipe down to leave full screen",
+            "body": "Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings."
+          },
+          {
+            "title": "Home is there when you open it",
+            "body": "The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at."
+          },
+          {
+            "title": "Less waiting for videos",
+            "body": "Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends."
+          },
+          {
+            "title": "Less buffering",
+            "body": "More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone."
+          },
+          {
+            "title": "Clearer messages when a video won't play",
+            "body": "The player gives YouTube's reason in plain words, without the error code around it."
+          }
+        ]
+      },
+      {
+        "build": 111,
+        "date": "2026-12-25T20:43:07Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-111",
+        "items": [
+          {
+            "title": "Shorts keep moving",
+            "body": "A short swipe now turns to the next Short; before, a slower one could spring back. It works from anywhere on the screen, including the message over a Short that won't play, and that message says so when your connection is the problem."
+          },
+          {
+            "title": "Tidier settings",
+            "body": "The app language now sits with the other Appearance settings, and its list opens at the language you're using."
+          },
+          {
+            "title": "A new opening",
+            "body": "The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet."
+          },
+          {
+            "title": "Swipe down to leave full screen",
+            "body": "Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings."
+          },
+          {
+            "title": "Home is there when you open it",
+            "body": "The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at."
+          },
+          {
+            "title": "Less waiting for videos",
+            "body": "Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends."
+          },
+          {
+            "title": "Less buffering",
+            "body": "More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone."
+          },
+          {
+            "title": "Clearer messages when a video won't play",
+            "body": "The player gives YouTube's reason in plain words, without the error code around it."
+          }
+        ]
+      },
       {
         "build": 109,
         "date": "2026-12-25T13:38:27Z",
@@ -427,14 +509,51 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 102,
-      "date": "2026-12-25T11:58:20Z",
-      "size": 8737340,
-      "sha256": "0481ffd5b1d614e4114b11855c6b4fcec5141fa9225958729404241b96af2afd",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-102/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-102"
+      "build": 105,
+      "date": "2026-12-25T20:58:18Z",
+      "size": 8737968,
+      "sha256": "b420542532f71f81e3ea818584b49543a53fcc68d95b23556dd1f9b197254909",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-105/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-105"
     },
     "notes": [
+      {
+        "build": 105,
+        "date": "2026-12-25T20:58:18Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-105",
+        "items": [
+          {
+            "title": "Videos in a small window",
+            "body": "Leave the app while a video plays and it carries on in a corner of the screen. Or tap the small window button in the player, and keep reading while you watch."
+          }
+        ]
+      },
+      {
+        "build": 104,
+        "date": "2026-12-25T20:56:13Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-104",
+        "items": [
+          {
+            "title": "Videos in a small window",
+            "body": "Leave the app while a video plays and it carries on in a corner of the screen. Or tap the small window button in the player, and keep reading while you watch."
+          }
+        ]
+      },
+      {
+        "build": 103,
+        "date": "2026-12-25T20:25:50Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-103",
+        "items": [
+          {
+            "title": "Hear about new articles",
+            "body": "Choose the RSS feeds you don't want to miss: Feeds → RSS → a feed's menu → Notify me of new articles. Your phone checks them itself, about every half hour."
+          },
+          {
+            "title": "Phone notifications for Lemmy",
+            "body": "Replies to you on Lemmy, and mentions of you, now reach you while the app is closed. Turn on \"Notify me on this phone\" in Settings; if it's on already, there's nothing to do."
+          }
+        ]
+      },
       {
         "build": 102,
         "date": "2026-12-25T11:58:20Z",
@@ -546,14 +665,40 @@
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 52,
-      "date": "2026-12-25T12:14:24Z",
-      "size": 6844118,
-      "sha256": "57bba59c3a74fb4bd2ad073912e0c4074171ba3831eb7cc2e8f4f7134c9b5a0d",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-52/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-52"
+      "build": 56,
+      "date": "2026-12-25T21:21:35Z",
+      "size": 6844166,
+      "sha256": "c1eab9976361416772c191269ac4d8171ad48da625ae409492d0145669bcc7bf",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-56/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-56"
     },
     "notes": [
+      {
+        "build": 56,
+        "date": "2026-12-25T21:21:35Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-56",
+        "items": [
+          {
+            "title": "See the download size first",
+            "body": "Each app shows how big its update or install is before you start it, for your phone's own processor. The mobile data question says how much it would use."
+          }
+        ]
+      },
+      {
+        "build": 54,
+        "date": "2026-12-25T20:40:30Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-54",
+        "items": [
+          {
+            "title": "Add the widget from Settings",
+            "body": "Settings → Background updates → Add the widget puts it on your home screen, where it shows what's ready and can update everything with one tap. Its preview picture now looks like the real thing too."
+          },
+          {
+            "title": "What's new without the repeats",
+            "body": "Each change is listed once, under the build that first had it, instead of again for every build that followed."
+          }
+        ]
+      },
       {
         "build": 52,
         "date": "2026-12-25T12:14:24Z",

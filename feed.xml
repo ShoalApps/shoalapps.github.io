@@ -6,8 +6,71 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-25T13:38:27Z</updated>
+  <updated>2026-12-25T21:21:35Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>Cuttle Apps build 56</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-56</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-56"/>
+    <published>2026-12-25T21:21:35Z</published>
+    <updated>2026-12-25T21:21:35Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;See the download size first:&lt;/strong&gt; Each app shows how big its update or install is before you start it, for your phone's own processor. The mobile data question says how much it would use.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 112</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-112</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-112"/>
+    <published>2026-12-25T21:08:35Z</published>
+    <updated>2026-12-25T21:08:35Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Downloads you can tidy:&lt;/strong&gt; The You tab shows how much room your saved videos take, one by one and all together, with the newest first. Removed one by mistake? Undo brings it back.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Shorts keep moving:&lt;/strong&gt; A short swipe now turns to the next Short; before, a slower one could spring back. It works from anywhere on the screen, including the message over a Short that won't play, and that message says so when your connection is the problem.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tidier settings:&lt;/strong&gt; The app language now sits with the other Appearance settings, and its list opens at the language you're using.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A new opening:&lt;/strong&gt; The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Swipe down to leave full screen:&lt;/strong&gt; Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Home is there when you open it:&lt;/strong&gt; The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less waiting for videos:&lt;/strong&gt; Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less buffering:&lt;/strong&gt; More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Clearer messages when a video won't play:&lt;/strong&gt; The player gives YouTube's reason in plain words, without the error code around it.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 105</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-105</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-105"/>
+    <published>2026-12-25T20:58:18Z</published>
+    <updated>2026-12-25T20:58:18Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Videos in a small window:&lt;/strong&gt; Leave the app while a video plays and it carries on in a corner of the screen. Or tap the small window button in the player, and keep reading while you watch.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 104</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-104</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-104"/>
+    <published>2026-12-25T20:56:13Z</published>
+    <updated>2026-12-25T20:56:13Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Videos in a small window:&lt;/strong&gt; Leave the app while a video plays and it carries on in a corner of the screen. Or tap the small window button in the player, and keep reading while you watch.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 111</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-111</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-111"/>
+    <published>2026-12-25T20:43:07Z</published>
+    <updated>2026-12-25T20:43:07Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Shorts keep moving:&lt;/strong&gt; A short swipe now turns to the next Short; before, a slower one could spring back. It works from anywhere on the screen, including the message over a Short that won't play, and that message says so when your connection is the problem.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tidier settings:&lt;/strong&gt; The app language now sits with the other Appearance settings, and its list opens at the language you're using.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A new opening:&lt;/strong&gt; The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Swipe down to leave full screen:&lt;/strong&gt; Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Home is there when you open it:&lt;/strong&gt; The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less waiting for videos:&lt;/strong&gt; Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Less buffering:&lt;/strong&gt; More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Clearer messages when a video won't play:&lt;/strong&gt; The player gives YouTube's reason in plain words, without the error code around it.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 54</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-54</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-54"/>
+    <published>2026-12-25T20:40:30Z</published>
+    <updated>2026-12-25T20:40:30Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Add the widget from Settings:&lt;/strong&gt; Settings → Background updates → Add the widget puts it on your home screen, where it shows what's ready and can update everything with one tap. Its preview picture now looks like the real thing too.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;What's new without the repeats:&lt;/strong&gt; Each change is listed once, under the build that first had it, instead of again for every build that followed.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 103</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-103</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-103"/>
+    <published>2026-12-25T20:25:50Z</published>
+    <updated>2026-12-25T20:25:50Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Hear about new articles:&lt;/strong&gt; Choose the RSS feeds you don't want to miss: Feeds → RSS → a feed's menu → Notify me of new articles. Your phone checks them itself, about every half hour.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Phone notifications for Lemmy:&lt;/strong&gt; Replies to you on Lemmy, and mentions of you, now reach you while the app is closed. Turn on "Notify me on this phone" in Settings; if it's on already, there's nothing to do.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleTube build 109</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-109</id>
