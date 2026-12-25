@@ -36,12 +36,21 @@ section { scroll-margin-top: 88px; }
 .surface-scene { padding-top: clamp(32px, 5vw, 72px); }
 .hero { display: grid; gap: clamp(24px, 4vw, 48px); align-items: center; }
 .hero h1 em { display: inline-block; }
-.hero-bottom { margin-top: 20px; }
+.hero .lede { margin-top: 20px; }
 .hero .row { margin-top: 24px; }
 .hero-visual { max-width: 520px; margin-inline: auto; width: 100%; }
 .hero-crew { width: 100%; }
-.dive-note { margin: 12px 0 0; font-size: clamp(19px, 1.4vw, 23px); line-height: 1.3; letter-spacing: -.01em; }
-.dive-note a { display: flex; align-items: center; width: fit-content; min-height: 44px; font-size: var(--text-small); letter-spacing: 0; }
+.hero-hint { margin: 16px 0 0; max-width: 52ch; color: var(--on-surface-variant); font-size: var(--text-small); }
+/* What each app is for, before anything else. */
+.picks { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.pick { display: flex; align-items: center; gap: 16px; height: 100%; min-height: 84px; padding: 14px 18px 14px 14px; border-radius: 24px; background: var(--primary-container); color: var(--on-primary-container); text-decoration: none; font-size: var(--text-small); line-height: 1.4; }
+.pick:hover, .pick:focus-visible { background: var(--secondary-container); color: var(--on-secondary-container); }
+.pick:hover b, .pick:focus-visible b { text-decoration: underline; }
+.pick b { display: block; font-size: 18px; }
+.pick-icon { flex: none; width: 56px; height: 56px; border-radius: 18px; }
+.surface-more { display: grid; gap: 24px var(--spread-gap); align-items: center; margin-top: clamp(28px, 4vw, 48px); }
+.surface-more .tint { margin-top: 20px; }
+.support { margin: 16px 0 0; }
 .tint { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 28px; font-size: var(--text-small); }
 .tint > span:first-child { flex-basis: 100%; }
 #swatches { display: flex; flex-wrap: wrap; gap: 2px; }
@@ -49,7 +58,7 @@ section { scroll-margin-top: 88px; }
 .swatch[aria-pressed="true"] { outline: 2px solid var(--on-surface); }
 .theme-toggle, #motion-toggle { min-height: 44px; padding: 8px 16px; border: 1px solid var(--outline); border-radius: 999px; color: inherit; background: transparent; font-size: var(--label); }
 /* A code to carry the page over to a phone. Only useful on a computer. */
-.phone-code { display: none; align-items: center; gap: 16px; margin-top: 28px; }
+.phone-code { display: none; align-items: center; gap: 16px; }
 .phone-code svg { flex: none; width: 104px; height: 104px; padding: 10px; border-radius: 16px; background: #fff; color: #10201d; shape-rendering: crispEdges; }
 .phone-code p { margin: 0; max-width: 34ch; font-size: var(--text-small); line-height: 1.45; }
 .phone-code b { display: block; }
@@ -109,7 +118,7 @@ figcaption { margin-top: 12px; color: var(--on-surface-variant); font-size: var(
 /* The names the apps had before. */
 .formerly { margin: 14px 0 0; color: var(--on-surface-variant); font-size: var(--label); }
 .deep .formerly { color: inherit; }
-.renamed { margin: 20px 0 16px; padding: 14px 18px; border-radius: 18px; background: var(--secondary-container); color: var(--on-secondary-container); font-size: var(--text-small); line-height: 1.5; }
+.renamed { margin: 0; padding: 14px 18px; border-radius: 18px; background: var(--secondary-container); color: var(--on-secondary-container); font-size: var(--text-small); line-height: 1.5; }
 .release { margin-top: 12px; font-size: var(--text-small); }
 .butter-features { margin-top: clamp(40px, 5vw, 72px); }
 .features { display: grid; gap: 0 clamp(24px, 3vw, 48px); }
@@ -269,6 +278,9 @@ footer { background: var(--abyss); color: var(--foam); }
   .links { display: flex; }
   .mobile-menu { display: none; }
   .hero { grid-template-columns: 1.05fr 1fr; }
+  .hero-visual { grid-column: 2; grid-row: 1; max-width: 440px; }
+  .picks { grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .surface-more { grid-template-columns: 1.4fr 1fr; }
   .squill-layout, .angel-layout, .butter-layout, .installer-layout { grid-template-columns: 1fr 1fr; }
   .angel-layout > .screenshot-stage, .installer-layout > .screenshot-stage { grid-column: 1; grid-row: 1; }
   .angel-copy, .installer-layout > div:first-child { grid-column: 2; grid-row: 1; }

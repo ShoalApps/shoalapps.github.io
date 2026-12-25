@@ -125,11 +125,18 @@ def collect(slug, name):
     if not latest:
         sys.exit(f"No {name}.apk in any release of {slug}")
 
+    # Some releases repeat the notes of the ones before them. Each change belongs to the build that first had it.
     notes = []
-    for build, release in builds:
+    before = set()
+    for build, release in reversed(builds):
         items = news(release["body"]) if build <= latest["build"] else []
-        if items:
-            notes.append({"build": build, "date": release["published_at"], "page": release["html_url"], "items": items})
+        if not items:
+            continue
+        fresh = [item for item in items if item.get("title", item["body"]).lower() not in before]
+        before = {item.get("title", item["body"]).lower() for item in items}
+        if fresh:
+            notes.append({"build": build, "date": release["published_at"], "page": release["html_url"], "items": fresh})
+    notes.reverse()
     app = {"name": name, "latest": latest}
     if slug == "squill":
         desktop = get(f"{api}/tags/desktop-latest")

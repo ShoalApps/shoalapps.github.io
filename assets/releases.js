@@ -92,6 +92,38 @@
     el.localName === 'p' ? el.after(...extra) : el.append(...extra);
   }
 
+  function show(slug, app) {
+    for (const el of lines) if (el.dataset.release === slug) fill(el, app, slug);
+    // The links in the page use a file name that always exists; swap in the newest build itself.
+    for (const el of document.querySelectorAll('a[data-apk]')) {
+      const url = el.dataset.apk === slug && ours(main(app).url);
+      if (url) el.href = url;
+    }
+  }
+  /* releases.json can be hours behind, as GitHub runs its schedule when it has time. So the home page asks
+     GitHub itself, which already serves this page, and shows anything newer. If that fails, nothing changes. */
+  function newest(apps) {
+    for (const [slug, app] of Object.entries(apps)) {
+      const [, owner] = app.latest.url.match(/^https:\/\/github\.com\/([\w-]+)\//) || [];
+      if (!owner) continue;
+      fetch(`https://api.github.com/repos/${owner}/${slug}/releases/latest`)
+        .then(response => response.ok ? response.json() : null)
+        .then(release => {
+          const build = Number(/^build-(\d+)$/.exec(release?.tag_name)?.[1]);
+          if (!(build > app.latest.build)) return;
+          const file = old => {
+            const found = old && release.assets.find(a => a.name === old.url.split('/').pop() && a.state === 'uploaded');
+            return found && ours(found.browser_download_url)
+              && { url: found.browser_download_url, size: found.size, sha256: (found.digest || '').replace(/^sha256:/, '') };
+          };
+          const every = file(app.latest);
+          if (!every) return;
+          show(slug, { ...app, latest: { ...every, build, date: release.published_at, page: release.html_url, phone: file(app.latest.phone) } });
+        })
+        .catch(() => {});
+    }
+  }
+
   /* The list on news.html */
   function entry(app, slug, note) {
     const items = make('ul', {}, ...note.items.map(item => make('li', {},
@@ -155,16 +187,9 @@
   fetch(new URL('releases.json', root), { cache: 'no-cache' })
     .then(response => { if (!response.ok) throw new Error(response.status); return response.json(); })
     .then(apps => {
-      for (const el of lines) {
-        const slug = el.dataset.release;
-        if (Object.hasOwn(apps, slug)) fill(el, apps[slug], slug);
-      }
-      // The links in the page use a file name that always exists; swap in the newest build itself.
-      for (const el of document.querySelectorAll('a[data-apk]')) {
-        const url = Object.hasOwn(apps, el.dataset.apk) && ours(main(apps[el.dataset.apk]).url);
-        if (url) el.href = url;
-      }
+      for (const slug of Object.keys(apps)) show(slug, apps[slug]);
       if (list) news(apps);
+      else newest(apps);
     })
     .catch(error => console.warn('Couldn’t load the newest builds.', error));
 })();
