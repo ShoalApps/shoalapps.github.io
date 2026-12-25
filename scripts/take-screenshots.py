@@ -28,7 +28,7 @@ PACKAGES = {
     "shoal": "io.github.shoalapps.shoal",
 }
 # Buttons that close what an app shows on its first start. Error reports are declined.
-PROMPTS = ("No thanks", "Skip", "Not now", "Done", "Got it")
+PROMPTS = ("Wait", "No thanks", "Skip", "Not now", "Let's dive in", "Done", "Got it")
 
 
 def adb(*args, timeout=60):
@@ -82,9 +82,13 @@ def tap(label, exact=True, wait=2.5, lowest=False, tries=1):
 def clear_prompts():
     """What's new, the error report question and so on come one after another, so look until none is left."""
     quiet = 0
+    before = None
     for _ in range(12):
         shown = {v for text, described, _, _ in nodes() for v in (text, described)}
         button = next((b for b in PROMPTS if b in shown), None)
+        if button and shown == before:
+            return  # Pressing it did nothing, so it's only a word on the page.
+        before = shown
         if button:
             quiet = 0
             tap(button)
@@ -113,6 +117,7 @@ def squill():
 
 
 def angelfish():
+    # YouTube often won't play videos on GitHub's network. If the picture says so, keep the one the site has.
     shell(f"am start -a android.intent.action.VIEW -d 'https://www.youtube.com/watch?v=aircAruvnKk' {PACKAGES['angelfish']}")
     time.sleep(35)
     clear_prompts()
@@ -126,6 +131,7 @@ def angelfish():
 def butterflyfish():
     shell(f"am start -a android.intent.action.VIEW -d 'blobfish://signin' {PACKAGES['butterflyfish']}")
     time.sleep(6)
+    clear_prompts()
     shot("butterflyfish-signin")
     shell("input keyevent 4")
     time.sleep(2)
@@ -134,20 +140,27 @@ def butterflyfish():
     tap("RSS")
     shot("butterflyfish-rss-empty")
     if tap("Website or feed address", exact=False):
+        # NASA's news, as anyone may use its pictures.
         shell("input text https://www.nasa.gov/feed/")
-        shell("input keyevent 66")
+        tap("Add feed", wait=3)
         time.sleep(12)
         shot("butterflyfish-rss-added")
         shell("input keyevent 4")
         time.sleep(2)
         shell("input keyevent 4")
         time.sleep(5)
-        shot("butterflyfish-home")
         tap("RSS", wait=8)
         shot("butterflyfish-rss")
 
 
 def shoal():
+    width, height = [int(n) for n in re.findall(r"\d+", shell("wm size"))[:2]]
+    for _ in range(4):  # The setup page's button is at its end.
+        if tap("Finish", wait=8):
+            break
+        shell(f"input swipe {width // 2} {height * 3 // 4} {width // 2} {height // 4} 300")
+        time.sleep(1.5)
+    clear_prompts()
     shot("shoal-apps")
 
 
@@ -170,6 +183,8 @@ def capture(app):
     if "Success" not in installed:
         sys.exit("Couldn't install the app: " + installed)
     shell("cmd uimode night yes")
+    # Slow emulators say other apps aren't responding, which would cover the picture.
+    shell("settings put global hide_error_dialogs 1")
     # A plain status bar: ten o'clock, full battery, no notifications.
     shell("settings put global sysui_demo_allowed 1")
     for extra in ("enter", "clock -e hhmm 1000", "battery -e level 100 -e plugged false", "network -e wifi show -e level 4 -e fully true",
