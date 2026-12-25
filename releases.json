@@ -199,19 +199,34 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 112,
-      "date": "2026-12-25T21:08:35Z",
-      "size": 207528811,
-      "sha256": "9217f61b420c68e16298de6d7bc1175c474c3751f68f83a36e979db6b898d36d",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-112/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-112",
+      "build": 114,
+      "date": "2026-12-25T22:10:32Z",
+      "size": 207538199,
+      "sha256": "7318367bbccad01a5c176c156b0a905b78d53593606856232ceee0b2ccd05012",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-114/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-114",
       "phone": {
-        "size": 61160280,
-        "sha256": "c04702dc55324ddef39cda326616e8da4a172b0c3aca10dc1070f8dfb4b52d5f",
-        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-112/CuttleTube-arm64-v8a.apk"
+        "size": 61169664,
+        "sha256": "d2d687bc80621022bf99b044544e47bb8c8d348fdaa27c85a5ce55e67dd2e1c4",
+        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-114/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 114,
+        "date": "2026-12-25T22:10:32Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-114",
+        "items": [
+          {
+            "title": "See where you're going",
+            "body": "Drag along the seek bar and a small picture of that moment appears above your finger, with its time and chapter. The buttons step aside so you can see it."
+          },
+          {
+            "title": "Saving videos, more reliably",
+            "body": "The first download could fail before it began when your mobile network shares its address with many other people. There's now a second way to get what it needs. And when a download does fail, it tells you the real reason."
+          }
+        ]
+      },
       {
         "build": 112,
         "date": "2026-12-25T21:08:35Z",
@@ -414,14 +429,25 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 106,
-      "date": "2026-12-25T21:27:19Z",
-      "size": 8754704,
-      "sha256": "61042801cdc4866d2582ad2a4d0070fd1247b2dd6ab119025bbd6b858283eec9",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-106/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-106"
+      "build": 107,
+      "date": "2026-12-25T21:48:08Z",
+      "size": 8754892,
+      "sha256": "4c809094f19ff0950fd77933381dc25406be447346293efc380a7dab11951bed",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-107/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-107"
     },
     "notes": [
+      {
+        "build": 107,
+        "date": "2026-12-25T21:48:08Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-107",
+        "items": [
+          {
+            "title": "More than one Lemmy account",
+            "body": "Add your other Lemmy accounts under Feeds → Lemmy, then switch between them there or at the top of Lemmy's Home."
+          }
+        ]
+      },
       {
         "build": 106,
         "date": "2026-12-25T21:27:19Z",
@@ -574,14 +600,36 @@
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 56,
-      "date": "2026-12-25T21:21:35Z",
-      "size": 6844166,
-      "sha256": "c1eab9976361416772c191269ac4d8171ad48da625ae409492d0145669bcc7bf",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-56/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-56"
+      "build": 58,
+      "date": "2026-12-25T22:01:35Z",
+      "size": 7056159,
+      "sha256": "2c722aa17f728cda5420d140efe03d6d1bd4b7466abc97aad01f6ef77039366e",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-58/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-58"
     },
     "notes": [
+      {
+        "build": 58,
+        "date": "2026-12-25T22:01:35Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-58",
+        "items": [
+          {
+            "title": "A page for every app",
+            "body": "Tap an app to see pictures of it, what's new, its size and version, and everything you can do with it in one place. Pictures open full screen and work offline."
+          }
+        ]
+      },
+      {
+        "build": 57,
+        "date": "2026-12-25T21:35:37Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-57",
+        "items": [
+          {
+            "title": "Cuttle Apps tells you when it has updated itself",
+            "body": "Android closes Cuttle Apps while it's being updated. Now a notification says once that's done and what changed, and a tap opens it again."
+          }
+        ]
+      },
       {
         "build": 56,
         "date": "2026-12-25T21:21:35Z",

@@ -6,8 +6,44 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-25T21:27:19Z</updated>
+  <updated>2026-12-25T22:10:32Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleTube build 114</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-114</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-114"/>
+    <published>2026-12-25T22:10:32Z</published>
+    <updated>2026-12-25T22:10:32Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;See where you're going:&lt;/strong&gt; Drag along the seek bar and a small picture of that moment appears above your finger, with its time and chapter. The buttons step aside so you can see it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Saving videos, more reliably:&lt;/strong&gt; The first download could fail before it began when your mobile network shares its address with many other people. There's now a second way to get what it needs. And when a download does fail, it tells you the real reason.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 58</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-58</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-58"/>
+    <published>2026-12-25T22:01:35Z</published>
+    <updated>2026-12-25T22:01:35Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A page for every app:&lt;/strong&gt; Tap an app to see pictures of it, what's new, its size and version, and everything you can do with it in one place. Pictures open full screen and work offline.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 107</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-107</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-107"/>
+    <published>2026-12-25T21:48:08Z</published>
+    <updated>2026-12-25T21:48:08Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;More than one Lemmy account:&lt;/strong&gt; Add your other Lemmy accounts under Feeds → Lemmy, then switch between them there or at the top of Lemmy's Home.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 57</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-57</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-57"/>
+    <published>2026-12-25T21:35:37Z</published>
+    <updated>2026-12-25T21:35:37Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Cuttle Apps tells you when it has updated itself:&lt;/strong&gt; Android closes Cuttle Apps while it's being updated. Now a notification says once that's done and what changed, and a tap opens it again.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleFeed build 106</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-106</id>
