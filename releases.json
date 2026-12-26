@@ -199,19 +199,63 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 123,
-      "date": "2026-12-26T08:34:54Z",
-      "size": 207676391,
-      "sha256": "1ca6b9e3c381e0b1370e3ac7f437bc4f0502128629392911b600fa5309616cfc",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-123/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-123",
+      "build": 128,
+      "date": "2026-12-26T13:14:03Z",
+      "size": 207652075,
+      "sha256": "cd6f31dd3d13df8985e6fe95f7a3d97a5b16d81bac51c4ed1405489e3133cfdf",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-128/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-128",
       "phone": {
-        "size": 61307856,
-        "sha256": "18d9b78f854ad5cbe2408bdfb80863eb85492b5c25d79bc7e82f6db211496b99",
-        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-123/CuttleTube-arm64-v8a.apk"
+        "size": 61283540,
+        "sha256": "1d8a692fcf1bef4ab5b75d7ba3de71ea7454e2d1a472c488efe809580911c24e",
+        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-128/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 128,
+        "date": "2026-12-26T13:14:03Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-128",
+        "items": [
+          {
+            "title": "Fill the whole screen",
+            "body": "In full screen, spread two fingers to zoom away the black bars, and pinch to see the whole picture again. It remembers which you like."
+          }
+        ]
+      },
+      {
+        "build": 127,
+        "date": "2026-12-26T11:57:35Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-127",
+        "items": [
+          {
+            "title": "The player follows your finger",
+            "body": "A short swipe now shrinks or opens the player even if your finger slows before it lifts. Thank you to the person who tested it again."
+          }
+        ]
+      },
+      {
+        "build": 126,
+        "date": "2026-12-26T10:56:10Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-126",
+        "items": [
+          {
+            "title": "A speed for each channel",
+            "body": "In Playback speed, turn on Always for a channel, and all its videos start at that speed. Talks fast, music as it was meant."
+          }
+        ]
+      },
+      {
+        "build": 124,
+        "date": "2026-12-26T09:01:12Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-124",
+        "items": [
+          {
+            "title": "Clearer in your language",
+            "body": "About 150 labels are rewritten in 13 languages, from Spanish to Korean. Elsewhere, broken translations show in English for now."
+          }
+        ]
+      },
       {
         "build": 123,
         "date": "2026-12-26T08:34:54Z",
@@ -319,72 +363,86 @@
             "body": "Narrow a search by upload date and length, or put the most popular first. Tap Filters above the results."
           }
         ]
-      },
-      {
-        "build": 114,
-        "date": "2026-12-25T22:10:32Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-114",
-        "items": [
-          {
-            "title": "See where you're going",
-            "body": "Drag along the seek bar and a small picture of that moment appears above your finger, with its time and chapter. The buttons step aside so you can see it."
-          },
-          {
-            "title": "Saving videos, more reliably",
-            "body": "The first download could fail before it began when your mobile network shares its address with many other people. There's now a second way to get what it needs. And when a download does fail, it tells you the real reason."
-          }
-        ]
-      },
-      {
-        "build": 112,
-        "date": "2026-12-25T21:08:35Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-112",
-        "items": [
-          {
-            "title": "Downloads you can tidy",
-            "body": "The You tab shows how much room your saved videos take, one by one and all together, with the newest first. Removed one by mistake? Undo brings it back."
-          }
-        ]
-      },
-      {
-        "build": 111,
-        "date": "2026-12-25T20:43:07Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-111",
-        "items": [
-          {
-            "title": "Shorts keep moving",
-            "body": "A short swipe now turns to the next Short; before, a slower one could spring back. It works from anywhere on the screen, including the message over a Short that won't play, and that message says so when your connection is the problem."
-          },
-          {
-            "title": "Tidier settings",
-            "body": "The app language now sits with the other Appearance settings, and its list opens at the language you're using."
-          }
-        ]
-      },
-      {
-        "build": 109,
-        "date": "2026-12-25T13:38:27Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-109",
-        "items": [
-          {
-            "title": "Clearer messages when a video won't play",
-            "body": "The player gives YouTube's reason in plain words, without the error code around it."
-          }
-        ]
       }
     ]
   },
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 115,
-      "date": "2026-12-26T07:47:33Z",
-      "size": 8996531,
-      "sha256": "6d1dbea1b100bcfb2e8887ccee8218521fa2c47ad76c0367cbf28e33bc53fe11",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-115/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-115"
+      "build": 121,
+      "date": "2026-12-26T13:40:26Z",
+      "size": 9420013,
+      "sha256": "b4d70f46c64d5b28814b38738773d1fbb49f2bb09cf52c28b2b19b34334eeb9f",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-121/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-121"
     },
     "notes": [
+      {
+        "build": 121,
+        "date": "2026-12-26T13:40:26Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-121",
+        "items": [
+          {
+            "title": "Download episodes",
+            "body": "Keep podcast episodes on your phone and listen without a connection. The button is beside Listen to this episode, and downloaded episodes get their own list next to Starred."
+          }
+        ]
+      },
+      {
+        "build": 120,
+        "date": "2026-12-26T12:41:33Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-120",
+        "items": [
+          {
+            "title": "Search your articles",
+            "body": "Search now looks through the articles from your RSS feeds too, by title, opening lines, author or website. It works offline."
+          }
+        ]
+      },
+      {
+        "build": 119,
+        "date": "2026-12-26T11:43:20Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-119",
+        "items": [
+          {
+            "title": "Sleep timer for podcasts",
+            "body": "Have an episode stop by itself after 15, 30, 45 or 60 minutes. The timer is under the episode's controls."
+          }
+        ]
+      },
+      {
+        "build": 118,
+        "date": "2026-12-26T10:45:01Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-118",
+        "items": [
+          {
+            "title": "Listen to podcasts",
+            "body": "Episodes from your RSS feeds now play in CuttleFeed, with the screen off and while you do something else. Skip, change the speed or pause from the app or Android's own controls. Each episode carries on where you stopped."
+          }
+        ]
+      },
+      {
+        "build": 117,
+        "date": "2026-12-26T09:36:27Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-117",
+        "items": [
+          {
+            "title": "Better translations",
+            "body": "The words on buttons, tabs and notifications are rewritten in Spanish, French, German, Italian, Portuguese, Dutch, Polish, Russian, Turkish, Japanese, Korean and Swedish, and translations that made no sense are gone from every language."
+          }
+        ]
+      },
+      {
+        "build": 116,
+        "date": "2026-12-26T09:12:14Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-116",
+        "items": [
+          {
+            "title": "Whole articles",
+            "body": "When a feed only gives the opening lines, Show the whole article gets the rest from the website and lays it out like any other article, without menus or pop-ups. You can have it happen for every article of a feed."
+          }
+        ]
+      },
       {
         "build": 115,
         "date": "2026-12-26T07:47:33Z",
@@ -462,98 +520,64 @@
             "body": "The new Videos button on Home plays Bluesky's videos full screen, one after another. Swipe up for the next, tap to pause, double-tap to like, or switch to the people you follow."
           }
         ]
-      },
-      {
-        "build": 108,
-        "date": "2026-12-25T22:16:24Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-108",
-        "items": [
-          {
-            "title": "The unread number clears",
-            "body": "Opening Notifications now marks your Bluesky ones as read, so the red number goes. Before, it could get stuck on ones Bluesky counts but doesn't list."
-          }
-        ]
-      },
-      {
-        "build": 107,
-        "date": "2026-12-25T21:48:08Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-107",
-        "items": [
-          {
-            "title": "More than one Lemmy account",
-            "body": "Add your other Lemmy accounts under Feeds → Lemmy, then switch between them there or at the top of Lemmy's Home."
-          }
-        ]
-      },
-      {
-        "build": 106,
-        "date": "2026-12-25T21:27:19Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-106",
-        "items": [
-          {
-            "title": "Write Lemmy posts",
-            "body": "Signed in to Lemmy, the pencil on Lemmy's Home and on every community starts a post: a title, and a link or some text if you like."
-          },
-          {
-            "title": "Find what you saved on Lemmy",
-            "body": "Posts you save now have a place of their own: Home → Lemmy → Saved."
-          }
-        ]
-      },
-      {
-        "build": 104,
-        "date": "2026-12-25T20:56:13Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-104",
-        "items": [
-          {
-            "title": "Videos in a small window",
-            "body": "Leave the app while a video plays and it carries on in a corner of the screen. Or tap the small window button in the player, and keep reading while you watch."
-          }
-        ]
-      },
-      {
-        "build": 103,
-        "date": "2026-12-25T20:25:50Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-103",
-        "items": [
-          {
-            "title": "Hear about new articles",
-            "body": "Choose the RSS feeds you don't want to miss: Feeds → RSS → a feed's menu → Notify me of new articles. Your phone checks them itself, about every half hour."
-          },
-          {
-            "title": "Phone notifications for Lemmy",
-            "body": "Replies to you on Lemmy, and mentions of you, now reach you while the app is closed. Turn on \"Notify me on this phone\" in Settings; if it's on already, there's nothing to do."
-          }
-        ]
-      },
-      {
-        "build": 102,
-        "date": "2026-12-25T11:58:20Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-102",
-        "items": [
-          {
-            "title": "Lemmy replies in Notifications",
-            "body": "When you're signed in to Lemmy, answers to you and mentions of you show in Notifications and count on its badge. Tap one to see it in its conversation."
-          },
-          {
-            "title": "Find Lemmy communities from Search",
-            "body": "Once you've added Lemmy, Search has a Communities tab beside Posts and People."
-          }
-        ]
       }
     ]
   },
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 72,
-      "date": "2026-12-26T08:35:07Z",
-      "size": 7490568,
-      "sha256": "f171fcb35011cd498e3936a3cf1e0c4375cb696e72e0724a83077b702d03de31",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-72/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-72"
+      "build": 76,
+      "date": "2026-12-26T13:16:12Z",
+      "size": 7487764,
+      "sha256": "68a2c4f9948bf7a5905f829fc7facbec82dcd1aa15c7fabd7e65f5351add3289",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-76/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-76"
     },
     "notes": [
+      {
+        "build": 76,
+        "date": "2026-12-26T13:16:12Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-76",
+        "items": [
+          {
+            "title": "Updates never interrupt you",
+            "body": "An update that installs by itself now waits until you've stopped using the app, so a video, a song or a note isn't cut off. It's downloaded already and goes in soon after. If an app is always in use, you get a notification after a day."
+          }
+        ]
+      },
+      {
+        "build": 75,
+        "date": "2026-12-26T10:53:29Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-75",
+        "items": [
+          {
+            "title": "Told when updates can't arrive",
+            "body": "If your phone blocks Cuttle Apps in the background, saves data or runs out of space, the home screen says so and leads you to what to do. You can put it aside for a month. On tablets, the list now marks the app whose page is open next to it."
+          }
+        ]
+      },
+      {
+        "build": 74,
+        "date": "2026-12-26T09:50:50Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-74",
+        "items": [
+          {
+            "title": "Search every change",
+            "body": "What's new has a search over everything that changed in every app. It shows each change that has your words, with them marked, and the list is now sorted under the day each build came out."
+          }
+        ]
+      },
+      {
+        "build": 73,
+        "date": "2026-12-26T09:12:00Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-73",
+        "items": [
+          {
+            "title": "Five more languages put right",
+            "body": "The main screens are rewritten in Russian, Turkish, Japanese, Korean and Swedish, and Portuguese now reads as it does in Portugal. Hundreds of broken automatic translations are gone from the other languages, which show English there instead."
+          }
+        ]
+      },
       {
         "build": 72,
         "date": "2026-12-26T08:35:07Z",
@@ -651,62 +675,6 @@
           {
             "title": "A tile in Quick Settings",
             "body": "Swipe down from the top of the screen and the cuttlefish tile lights up when there are updates. Tap it to start them. Add it from Settings → Add the Quick Settings tile."
-          }
-        ]
-      },
-      {
-        "build": 62,
-        "date": "2026-12-26T00:24:23Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-62",
-        "items": [
-          {
-            "title": "A cuttlefish at sea",
-            "body": "The top of the home screen now says how things stand: whether your apps are up to date, when that was checked, and one button for every update. Touch the water to send the cuttlefish on a lap."
-          },
-          {
-            "title": "The cuttlefish swims in your notifications",
-            "body": "On Android 16, a download's notification has the cuttlefish swimming along its bar."
-          },
-          {
-            "title": "What's new, whatever your network",
-            "body": "Release notes now load when GitHub has had too many questions from your mobile network. They used to say they couldn't be loaded."
-          }
-        ]
-      },
-      {
-        "build": 60,
-        "date": "2026-12-25T23:09:30Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-60",
-        "items": [
-          {
-            "title": "Leave while it downloads",
-            "body": "Downloads carry on when you go to another app or turn the screen off. A notification shows how far each one is, with a Cancel button, and another tells you when it's ready to install."
-          }
-        ]
-      },
-      {
-        "build": 59,
-        "date": "2026-12-25T22:36:23Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-59",
-        "items": [
-          {
-            "title": "Smooth from screen to screen",
-            "body": "An app's icon glides from the list onto its page, and swiping back shows the screen underneath as you go. Every screen is where you left it."
-          },
-          {
-            "title": "From What's new to the app",
-            "body": "Open a change in What's new and tap See this app to go straight to its page."
-          }
-        ]
-      },
-      {
-        "build": 58,
-        "date": "2026-12-25T22:01:35Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-58",
-        "items": [
-          {
-            "title": "A page for every app",
-            "body": "Tap an app to see pictures of it, what's new, its size and version, and everything you can do with it in one place. Pictures open full screen and work offline."
           }
         ]
       }
