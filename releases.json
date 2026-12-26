@@ -199,19 +199,49 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 114,
-      "date": "2026-12-25T22:10:32Z",
-      "size": 207538199,
-      "sha256": "7318367bbccad01a5c176c156b0a905b78d53593606856232ceee0b2ccd05012",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-114/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-114",
+      "build": 117,
+      "date": "2026-12-26T01:36:00Z",
+      "size": 207582643,
+      "sha256": "cc1560c9cf0c63734d4903e2a6c4745b08da5489b1330d55efef186ea5d4165c",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-117/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-117",
       "phone": {
-        "size": 61169664,
-        "sha256": "d2d687bc80621022bf99b044544e47bb8c8d348fdaa27c85a5ce55e67dd2e1c4",
-        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-114/CuttleTube-arm64-v8a.apk"
+        "size": 61214108,
+        "sha256": "c4184d0007f146ff041e945a8ab6b6d5efc9e362b6fbdaffdd1fdbb6d9108d9d",
+        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-117/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 117,
+        "date": "2026-12-26T01:36:00Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-117",
+        "items": [
+          {
+            "title": "Groups for your subscriptions",
+            "body": "On the Subscriptions page, tap New group, name it and tick its channels. Each group has its own feed, one tap away. Groups stay on this phone and don't change who you're subscribed to."
+          }
+        ]
+      },
+      {
+        "build": 116,
+        "date": "2026-12-26T00:29:50Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-116",
+        "items": [
+          {
+            "title": "Read along, or find the moment",
+            "body": "Videos with captions have a Transcript button. It follows along as the video plays; search it for a word, then tap a line to jump there."
+          },
+          {
+            "title": "Smoother when your connection changes",
+            "body": "Moving between Wi-Fi and mobile data no longer leaves the app waiting on the old connection, and losing it altogether is noticed straight away."
+          },
+          {
+            "title": "Search filters",
+            "body": "Narrow a search by upload date and length, or put the most popular first. Tap Filters above the results."
+          }
+        ]
+      },
       {
         "build": 114,
         "date": "2026-12-25T22:10:32Z",
@@ -397,46 +427,57 @@
             "body": "A new switch in Settings → Appearance makes the dark theme's backgrounds pure black, which suits OLED screens. Buttons, toggles and highlights keep your Material You colours."
           }
         ]
-      },
-      {
-        "build": 99,
-        "date": "2026-12-24T18:41:54Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-99",
-        "items": [
-          {
-            "title": "Cleaner translations",
-            "body": "Stray ▁ marks no longer appear between words in 23 languages, including French, Greek and Malay. A few phrases that hadn't translated properly now show in English instead."
-          }
-        ]
-      },
-      {
-        "build": 91,
-        "date": "2026-11-11T18:55:44Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-91",
-        "items": [
-          {
-            "title": "Videos play after YouTube redirects them",
-            "body": "The player keeps the video connection on HTTPS when YouTube's servers redirect a request, fixing the cleartext error that stopped some videos from starting."
-          },
-          {
-            "title": "A new look for What's New",
-            "body": "Release notes follow your Material You colours, with animated cards and a shape that morphs as the screen opens. The same notes appear on GitHub alongside the APK."
-          }
-        ]
       }
     ]
   },
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 110,
-      "date": "2026-12-26T00:12:39Z",
-      "size": 8807592,
-      "sha256": "c274c84db8068b38b21358b1763f52782f980590def4df38c3e1d6ea06edc033",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-110/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-110"
+      "build": 113,
+      "date": "2026-12-26T02:20:59Z",
+      "size": 8979379,
+      "sha256": "5c969b256d0a2c73bb3c7ac7a10c6d336bc6f6446dc272b66b52586feb832d90",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-113/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-113"
     },
     "notes": [
+      {
+        "build": 113,
+        "date": "2026-12-26T02:20:59Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-113",
+        "items": [
+          {
+            "title": "Post videos",
+            "body": "Add a video of up to 10 minutes to a Bluesky post, with alt text. Large ones are made smaller on your phone first, so they upload faster."
+          }
+        ]
+      },
+      {
+        "build": 112,
+        "date": "2026-12-26T01:21:32Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-112",
+        "items": [
+          {
+            "title": "Send posts to friends",
+            "body": "A post's menu now has Send in a message: pick a chat or search for someone, and add a few words if you like."
+          },
+          {
+            "title": "Notifications open where they should",
+            "body": "Tapping a phone notification or the widget now always shows Notifications, instead of a chat or post you'd left open there."
+          }
+        ]
+      },
+      {
+        "build": 111,
+        "date": "2026-12-26T00:37:19Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-111",
+        "items": [
+          {
+            "title": "Message notifications",
+            "body": "Bluesky messages now show up on your phone too, with the same Notify me on this phone setting. Muted chats and requests stay quiet."
+          }
+        ]
+      },
       {
         "build": 110,
         "date": "2026-12-26T00:12:39Z",
@@ -551,65 +592,54 @@
             "body": "Your phone no longer dims and locks in the middle of a video. Paused or finished, it sleeps as usual."
           }
         ]
-      },
-      {
-        "build": 99,
-        "date": "2026-12-25T04:53:29Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-99",
-        "items": [
-          {
-            "title": "A much smaller download",
-            "body": "CuttleFeed is about a third of its former size, with nothing taken away."
-          },
-          {
-            "title": "Tidier here and there",
-            "body": "Signing in with an app password no longer leaves Home empty. Searching posts signed out now says what to do, full-screen video covers the whole screen, photos keep a close button, and names get more room beside handles."
-          }
-        ]
-      },
-      {
-        "build": 98,
-        "date": "2026-12-24T23:59:26Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-98",
-        "items": [
-          {
-            "title": "RSS feeds",
-            "body": "Follow any website, blog, podcast or YouTube channel with a feed: Home → Feeds → RSS. Articles open in a clean reader with stars, a text size button and Next unread. Import and export lists (OPML) to move between apps."
-          },
-          {
-            "title": "Lemmy",
-            "body": "Browse Lemmy's communities without an account, or sign in to vote, save, subscribe and reply. Choose your server in Home → Feeds → Lemmy."
-          },
-          {
-            "title": "Everything on one Home",
-            "body": "Once you add RSS or Lemmy, Home gets buttons for All, Bluesky, RSS, Lemmy and X. All mixes Bluesky, RSS and your Lemmy subscriptions, newest first."
-          }
-        ]
-      },
-      {
-        "build": 97,
-        "date": "2026-12-24T23:50:45Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-97",
-        "items": [
-          {
-            "title": "Butterflyfish is now CuttleFeed",
-            "body": "A new name and icon for the same app. Your accounts, drafts and settings are where you left them, and updates carry on as usual."
-          }
-        ]
       }
     ]
   },
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 60,
-      "date": "2026-12-25T23:09:30Z",
-      "size": 7105443,
-      "sha256": "5329d3ed6bfeab1e677147e34bbdf6d0e428fc58e26378de4f9ad208388da78f",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-60/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-60"
+      "build": 64,
+      "date": "2026-12-26T01:46:13Z",
+      "size": 7194879,
+      "sha256": "c032fc52f54d306d23c41acca6341abcbf0d6ae3975bc2ae1bd4747086e3aa18",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-64/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-64"
     },
     "notes": [
+      {
+        "build": 64,
+        "date": "2026-12-26T01:46:13Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-64",
+        "items": [
+          {
+            "title": "Share an app",
+            "body": "Open an app's page and tap Share for a code a friend can scan with their camera to download it, or send them the link."
+          },
+          {
+            "title": "A tile in Quick Settings",
+            "body": "Swipe down from the top of the screen and the cuttlefish tile lights up when there are updates. Tap it to start them. Add it from Settings → Add the Quick Settings tile."
+          }
+        ]
+      },
+      {
+        "build": 62,
+        "date": "2026-12-26T00:24:23Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-62",
+        "items": [
+          {
+            "title": "A cuttlefish at sea",
+            "body": "The top of the home screen now says how things stand: whether your apps are up to date, when that was checked, and one button for every update. Touch the water to send the cuttlefish on a lap."
+          },
+          {
+            "title": "The cuttlefish swims in your notifications",
+            "body": "On Android 16, a download's notification has the cuttlefish swimming along its bar."
+          },
+          {
+            "title": "What's new, whatever your network",
+            "body": "Release notes now load when GitHub has had too many questions from your mobile network. They used to say they couldn't be loaded."
+          }
+        ]
+      },
       {
         "build": 60,
         "date": "2026-12-25T23:09:30Z",
@@ -749,41 +779,6 @@
           {
             "title": "The other apps have new names too",
             "body": "Angelfish is now CuttleTube, Butterflyfish is now CuttleFeed and Squill is now CuttleNotes. Each card shows the old name as well, and an app takes on its new name on your phone when it next updates."
-          }
-        ]
-      },
-      {
-        "build": 46,
-        "date": "2026-12-24T23:35:07Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-46",
-        "items": [
-          {
-            "title": "Downloads you can leave and cancel",
-            "body": "Opening Settings no longer stops a download. You can see its size and cancel it, and tapping twice doesn't start it twice."
-          },
-          {
-            "title": "Release channels that hold",
-            "body": "Switching to Beta or Stable no longer offers a Nightly build found earlier."
-          },
-          {
-            "title": "Mobile data when you say so",
-            "body": "If Shoal is set to Wi-Fi only, tapping Update now asks whether to use mobile data just this once."
-          },
-          {
-            "title": "A clearer What's new",
-            "body": "See the changes in every build an update brings, properly laid out."
-          },
-          {
-            "title": "Pitch black",
-            "body": "A new switch in Settings → Appearance makes the dark theme's backgrounds pure black, which suits OLED screens."
-          },
-          {
-            "title": "Shortcuts and a more honest widget",
-            "body": "Hold Shoal's icon for updates, accounts and history. The widget only says you're up to date after a check that worked."
-          },
-          {
-            "title": "Safer accounts",
-            "body": "Signing out asks first and clears more of the sign-in, and Bluesky and YouTube problems are explained with a way to try again."
           }
         ]
       }
