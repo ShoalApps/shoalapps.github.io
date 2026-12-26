@@ -199,19 +199,41 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 128,
-      "date": "2026-12-26T13:14:03Z",
-      "size": 207652075,
-      "sha256": "cd6f31dd3d13df8985e6fe95f7a3d97a5b16d81bac51c4ed1405489e3133cfdf",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-128/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-128",
+      "build": 130,
+      "date": "2026-12-26T15:10:27Z",
+      "size": 207663115,
+      "sha256": "deae916b6e73a04897cfc00c6ae7eb466cb99aefc57620d962f4801cad76ac14",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-130/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-130",
       "phone": {
-        "size": 61283540,
-        "sha256": "1d8a692fcf1bef4ab5b75d7ba3de71ea7454e2d1a472c488efe809580911c24e",
-        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-128/CuttleTube-arm64-v8a.apk"
+        "size": 61294580,
+        "sha256": "36ee28f6123854bdbf575f2ea327071f58f745ab0007506e9ebce566ebf8bb8a",
+        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-130/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 130,
+        "date": "2026-12-26T15:10:27Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-130",
+        "items": [
+          {
+            "title": "Hear it better",
+            "body": "Sound, in the player's options, can skip the silences in a talk and make quiet videos louder."
+          }
+        ]
+      },
+      {
+        "build": 129,
+        "date": "2026-12-26T14:16:07Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-129",
+        "items": [
+          {
+            "title": "Captions that stay on",
+            "body": "Turn captions on once and the next videos have them too, in the language you picked. Choose from four text sizes."
+          }
+        ]
+      },
       {
         "build": 128,
         "date": "2026-12-26T13:14:03Z",
@@ -333,50 +355,31 @@
             "body": "On the page of a channel you're subscribed to, tap Add to group to choose its groups."
           }
         ]
-      },
-      {
-        "build": 117,
-        "date": "2026-12-26T01:36:00Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-117",
-        "items": [
-          {
-            "title": "Groups for your subscriptions",
-            "body": "On the Subscriptions page, tap New group, name it and tick its channels. Each group has its own feed, one tap away. Groups stay on this phone and don't change who you're subscribed to."
-          }
-        ]
-      },
-      {
-        "build": 116,
-        "date": "2026-12-26T00:29:50Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-116",
-        "items": [
-          {
-            "title": "Read along, or find the moment",
-            "body": "Videos with captions have a Transcript button. It follows along as the video plays; search it for a word, then tap a line to jump there."
-          },
-          {
-            "title": "Smoother when your connection changes",
-            "body": "Moving between Wi-Fi and mobile data no longer leaves the app waiting on the old connection, and losing it altogether is noticed straight away."
-          },
-          {
-            "title": "Search filters",
-            "body": "Narrow a search by upload date and length, or put the most popular first. Tap Filters above the results."
-          }
-        ]
       }
     ]
   },
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 121,
-      "date": "2026-12-26T13:40:26Z",
-      "size": 9420013,
-      "sha256": "b4d70f46c64d5b28814b38738773d1fbb49f2bb09cf52c28b2b19b34334eeb9f",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-121/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-121"
+      "build": 122,
+      "date": "2026-12-26T14:42:21Z",
+      "size": 9422009,
+      "sha256": "178e284beb109bbdf32aefe3723630105d33e55a1e523a5f1b505184b10567ac",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-122/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-122"
     },
     "notes": [
+      {
+        "build": 122,
+        "date": "2026-12-26T14:42:21Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-122",
+        "items": [
+          {
+            "title": "Find podcasts by name",
+            "body": "Under Feeds, RSS, tap Find podcasts and type a name. Links from Apple Podcasts work as well: paste one where you'd add a website."
+          }
+        ]
+      },
       {
         "build": 121,
         "date": "2026-12-26T13:40:26Z",
@@ -509,31 +512,31 @@
             "body": "Read and write Bluesky messages, from the envelope at the top of Notifications or on someone's profile. Answer requests, react, mute or leave a chat. You'll need to sign in once more, so Bluesky can ask whether to allow it."
           }
         ]
-      },
-      {
-        "build": 109,
-        "date": "2026-12-25T23:45:38Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-109",
-        "items": [
-          {
-            "title": "Swipe through videos",
-            "body": "The new Videos button on Home plays Bluesky's videos full screen, one after another. Swipe up for the next, tap to pause, double-tap to like, or switch to the people you follow."
-          }
-        ]
       }
     ]
   },
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 76,
-      "date": "2026-12-26T13:16:12Z",
-      "size": 7487764,
-      "sha256": "68a2c4f9948bf7a5905f829fc7facbec82dcd1aa15c7fabd7e65f5351add3289",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-76/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-76"
+      "build": 77,
+      "date": "2026-12-26T14:07:55Z",
+      "size": 7489732,
+      "sha256": "7507c694c26cc4ea3e287b95b3d3f292db9416c4ac26123750b3a5099dd3a9c4",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-77/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-77"
     },
     "notes": [
+      {
+        "build": 77,
+        "date": "2026-12-26T14:07:55Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-77",
+        "items": [
+          {
+            "title": "Report a problem",
+            "body": "Every app's page can now report a problem or suggest an idea. It opens GitHub's form with the app, its build, your Android version and your phone already filled in, and nothing is sent until you send it."
+          }
+        ]
+      },
       {
         "build": 76,
         "date": "2026-12-26T13:16:12Z",
@@ -660,21 +663,6 @@
           {
             "title": "Update history with what changed",
             "body": "Update history is sorted by day, and shows what each update brought."
-          }
-        ]
-      },
-      {
-        "build": 64,
-        "date": "2026-12-26T01:46:13Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-64",
-        "items": [
-          {
-            "title": "Share an app",
-            "body": "Open an app's page and tap Share for a code a friend can scan with their camera to download it, or send them the link."
-          },
-          {
-            "title": "A tile in Quick Settings",
-            "body": "Swipe down from the top of the screen and the cuttlefish tile lights up when there are updates. Tap it to start them. Add it from Settings → Add the Quick Settings tile."
           }
         ]
       }
