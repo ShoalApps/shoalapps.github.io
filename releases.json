@@ -199,19 +199,97 @@
   "angelfish": {
     "name": "CuttleTube",
     "latest": {
-      "build": 117,
-      "date": "2026-12-26T01:36:00Z",
-      "size": 207582643,
-      "sha256": "cc1560c9cf0c63734d4903e2a6c4745b08da5489b1330d55efef186ea5d4165c",
-      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-117/CuttleTube.apk",
-      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-117",
+      "build": 123,
+      "date": "2026-12-26T08:34:54Z",
+      "size": 207676391,
+      "sha256": "1ca6b9e3c381e0b1370e3ac7f437bc4f0502128629392911b600fa5309616cfc",
+      "url": "https://github.com/ShoalApps/angelfish/releases/download/build-123/CuttleTube.apk",
+      "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-123",
       "phone": {
-        "size": 61214108,
-        "sha256": "c4184d0007f146ff041e945a8ab6b6d5efc9e362b6fbdaffdd1fdbb6d9108d9d",
-        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-117/CuttleTube-arm64-v8a.apk"
+        "size": 61307856,
+        "sha256": "18d9b78f854ad5cbe2408bdfb80863eb85492b5c25d79bc7e82f6db211496b99",
+        "url": "https://github.com/ShoalApps/angelfish/releases/download/build-123/CuttleTube-arm64-v8a.apk"
       }
     },
     "notes": [
+      {
+        "build": 123,
+        "date": "2026-12-26T08:34:54Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-123",
+        "items": [
+          {
+            "title": "Take a playlist with you",
+            "body": "Download all saves a whole playlist for offline, as videos or only the sound. You can stop it halfway."
+          }
+        ]
+      },
+      {
+        "build": 122,
+        "date": "2026-12-26T07:40:25Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-122",
+        "items": [
+          {
+            "title": "Carries on after a tunnel",
+            "body": "If your connection drops, the player says so, then plays on from the same spot once you're back online."
+          }
+        ]
+      },
+      {
+        "build": 121,
+        "date": "2026-12-26T06:31:58Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-121",
+        "items": [
+          {
+            "title": "Search inside a channel",
+            "body": "Tap the magnifying glass on a channel's page to look through only its videos, however old."
+          },
+          {
+            "title": "Flick the player away",
+            "body": "A short flick now shrinks the player or opens it again, without dragging it across the screen."
+          }
+        ]
+      },
+      {
+        "build": 120,
+        "date": "2026-12-26T04:06:10Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-120",
+        "items": [
+          {
+            "title": "Mark the moment",
+            "body": "Tap Moments under a video to save the point you're at, with a note if you like. The You tab lists them all; tap one to jump straight there, or share a video's moments as text with links."
+          }
+        ]
+      },
+      {
+        "build": 119,
+        "date": "2026-12-26T03:11:17Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-119",
+        "items": [
+          {
+            "title": "Back up everything",
+            "body": "Settings, then Data: save your settings, subscriptions, groups, playlists and history to one file, and bring them back here or on a new phone. Your sign-in is never in the file."
+          }
+        ]
+      },
+      {
+        "build": 118,
+        "date": "2026-12-26T02:39:01Z",
+        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-118",
+        "items": [
+          {
+            "title": "The whole channel",
+            "body": "Channel pages now have Shorts, Live and Playlists beside Videos. Open a Short there and you can swipe on through that channel's others."
+          },
+          {
+            "title": "YouTube playlists",
+            "body": "Play a channel's playlist from the start, shuffle it, or save a copy to this phone. Links to playlists and channels from other apps open here too."
+          },
+          {
+            "title": "Straight into a group",
+            "body": "On the page of a channel you're subscribed to, tap Add to group to choose its groups."
+          }
+        ]
+      },
       {
         "build": 117,
         "date": "2026-12-26T01:36:00Z",
@@ -293,154 +371,39 @@
             "body": "The player gives YouTube's reason in plain words, without the error code around it."
           }
         ]
-      },
-      {
-        "build": 108,
-        "date": "2026-12-25T11:15:13Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-108",
-        "items": [
-          {
-            "title": "A new opening",
-            "body": "The app's own cuttlefish now blinks, jets off and leaves you at Home. It takes under a second and no longer waits for the internet."
-          },
-          {
-            "title": "Swipe down to leave full screen",
-            "body": "Swiping in full screen no longer changes the brightness or volume. Swipe down to go back to the video's page, or from the very top for your notifications. The old swipes are under Swipe controls in Developer settings."
-          },
-          {
-            "title": "Home is there when you open it",
-            "body": "The videos from last time show straight away while new ones load. If you've already started scrolling, the new ones join on below instead of moving what you're looking at."
-          },
-          {
-            "title": "Less waiting for videos",
-            "body": "Playback starts sooner on a good connection, and tapping a video that is already being fetched no longer fetches it again. The next video is looked up before this one ends."
-          },
-          {
-            "title": "Less buffering",
-            "body": "More of the video is kept ready, going back ten seconds doesn't load it again, and if playback keeps stopping the quality drops to one your connection can carry. A quality you pick yourself is left alone."
-          }
-        ]
-      },
-      {
-        "build": 106,
-        "date": "2026-12-25T05:51:52Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-106",
-        "items": [
-          {
-            "title": "A much smaller download",
-            "body": "About 61 MB on most phones, down from 225 MB, with nothing taken out. From the next update on, the app fetches only the file made for your device. CuttleTube.apk still installs on everything, including Waydroid."
-          },
-          {
-            "title": "When YouTube blocks a video",
-            "body": "If YouTube says it can't tell your network from a bot, the app now tries two other ways to play the video. If those are refused too, you can open it in YouTube, and there are still videos to watch next."
-          },
-          {
-            "title": "Search that keeps up with you",
-            "body": "Fast typing no longer loses letters, and the keyboard goes away when you search."
-          },
-          {
-            "title": "A calmer start",
-            "body": "A new install asks one question at a time, and Shorts opens straight away instead of behind a notice."
-          },
-          {
-            "title": "Tested before it reaches you",
-            "body": "Every build is now installed and used on a test phone before it is released, instead of after."
-          }
-        ]
-      },
-      {
-        "build": 103,
-        "date": "2026-12-24T23:49:06Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-103",
-        "items": [
-          {
-            "title": "Angelfish is now CuttleTube",
-            "body": "It is the same app with a new name. Your accounts, playlists, history and downloads are all where you left them, and updates carry on as before."
-          },
-          {
-            "title": "Shoal is now Cuttle Apps",
-            "body": "The family has a new name too, and so does its installer. If yours still says Shoal, it still works and changes with its next update."
-          },
-          {
-            "title": "Ready for a new address",
-            "body": "Updates, the privacy policy and our website links keep working if the project's web address changes. A download that gets cut off is no longer mistaken for a finished update."
-          }
-        ]
-      },
-      {
-        "build": 102,
-        "date": "2026-12-24T23:34:57Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-102",
-        "items": [
-          {
-            "title": "Comments that are easier to read",
-            "body": "Replies open straight down instead of sweeping in from the side. Text is larger, names stand out, long comments fold behind Read more, and you can see how many there are."
-          },
-          {
-            "title": "A Home that knows you",
-            "body": "Signed in, Home follows YouTube's own order. Signed out, it now builds suggestions from what you've watched on this phone, mixed with your subscriptions."
-          },
-          {
-            "title": "Refreshing, the way you expect",
-            "body": "Home keeps loading as you scroll and stays where you left it. Pull down for new videos, or tap Home to go to the top and tap again to refresh."
-          },
-          {
-            "title": "Small comforts while watching",
-            "body": "Hold a finger on the video to play at double speed, and see how far you got along the bottom of each thumbnail."
-          }
-        ]
-      },
-      {
-        "build": 101,
-        "date": "2026-12-24T19:10:22Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-101",
-        "items": [
-          {
-            "title": "Your full history",
-            "body": "Open You → History → See all to search everything you've watched on this phone, remove single videos, or pause history."
-          },
-          {
-            "title": "Hide a channel",
-            "body": "Choose Hide this channel from a video's menu to keep it out of your feeds, search and suggestions. Change your mind in Settings → Hidden channels."
-          },
-          {
-            "title": "Bring your subscriptions",
-            "body": "Import them from NewPipe or Google Takeout, or export your own, without signing in. It's in Settings → Subscriptions."
-          },
-          {
-            "title": "More in the player",
-            "body": "Repeat a section, fine-tune the speed in small steps, share a video at the current time, and add ten minutes to the sleep timer."
-          },
-          {
-            "title": "Fixes",
-            "body": "Signing in no longer removes channels you followed on this phone, and bells stay as you set them. Try again carries on from where a video stopped, the quality you pick stays picked, comments no longer appear under the wrong video, and saved downloads that start in the background finish."
-          }
-        ]
-      },
-      {
-        "build": 100,
-        "date": "2026-12-24T18:52:15Z",
-        "page": "https://github.com/ShoalApps/angelfish/releases/tag/build-100",
-        "items": [
-          {
-            "title": "Pitch black",
-            "body": "A new switch in Settings → Appearance makes the dark theme's backgrounds pure black, which suits OLED screens. Buttons, toggles and highlights keep your Material You colours."
-          }
-        ]
       }
     ]
   },
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 113,
-      "date": "2026-12-26T02:20:59Z",
-      "size": 8979379,
-      "sha256": "5c969b256d0a2c73bb3c7ac7a10c6d336bc6f6446dc272b66b52586feb832d90",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-113/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-113"
+      "build": 115,
+      "date": "2026-12-26T07:47:33Z",
+      "size": 8996531,
+      "sha256": "6d1dbea1b100bcfb2e8887ccee8218521fa2c47ad76c0367cbf28e33bc53fe11",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-115/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-115"
     },
     "notes": [
+      {
+        "build": 115,
+        "date": "2026-12-26T07:47:33Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-115",
+        "items": [
+          {
+            "title": "Write threads",
+            "body": "Add another post while writing one, as many as you need, and post them all at once. They're sent together, so a thread never stops halfway. Tap any of them to change it first."
+          },
+          {
+            "title": "Share into CuttleFeed",
+            "body": "CuttleFeed is now in Android's share menu. Send it a link, some words, up to four pictures or a video from any app, and a new Bluesky post starts with it."
+          },
+          {
+            "title": "Link previews",
+            "body": "Links in your posts now get a card with the page's title and picture. Take it off with the cross, or delete the link's text and keep the card."
+          }
+        ]
+      },
       {
         "build": 113,
         "date": "2026-12-26T02:20:59Z",
@@ -577,35 +540,105 @@
             "body": "Once you've added Lemmy, Search has a Communities tab beside Posts and People."
           }
         ]
-      },
-      {
-        "build": 101,
-        "date": "2026-12-25T09:05:46Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-101",
-        "items": [
-          {
-            "title": "A better video player",
-            "body": "Double-tap a side to skip 10 seconds, hold for double speed, swipe up or down to close, and choose the speed, quality and captions. A button turns the screen for wide videos."
-          },
-          {
-            "title": "The screen stays on while you watch",
-            "body": "Your phone no longer dims and locks in the middle of a video. Paused or finished, it sleeps as usual."
-          }
-        ]
       }
     ]
   },
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 64,
-      "date": "2026-12-26T01:46:13Z",
-      "size": 7194879,
-      "sha256": "c032fc52f54d306d23c41acca6341abcbf0d6ae3975bc2ae1bd4747086e3aa18",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-64/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-64"
+      "build": 72,
+      "date": "2026-12-26T08:35:07Z",
+      "size": 7490568,
+      "sha256": "f171fcb35011cd498e3936a3cf1e0c4375cb696e72e0724a83077b702d03de31",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-72/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-72"
     },
     "notes": [
+      {
+        "build": 72,
+        "date": "2026-12-26T08:35:07Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-72",
+        "items": [
+          {
+            "title": "Check-up",
+            "body": "Updates not arriving? Settings has a check-up that goes through everything they depend on, from your connection to Android's battery limits, and has a button to fix what's in the way."
+          }
+        ]
+      },
+      {
+        "build": 71,
+        "date": "2026-12-26T07:34:06Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-71",
+        "items": [
+          {
+            "title": "Choose your icon",
+            "body": "Cuttle Apps' icon now comes in seven colours, from Reef to Deep sea. Pick yours in Settings, under Appearance."
+          },
+          {
+            "title": "Installs wait for you",
+            "body": "If you leave while Android is asking about an install, a notification now leads you back to it."
+          }
+        ]
+      },
+      {
+        "build": 70,
+        "date": "2026-12-26T06:36:00Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-70",
+        "items": [
+          {
+            "title": "New pictures on the app pages",
+            "body": "Each app's page shows what it can do on cards in its own colour, with new pictures of CuttleTube and Cuttle Apps. Tap one to fill the screen, then pinch or tap twice to look closer."
+          }
+        ]
+      },
+      {
+        "build": 69,
+        "date": "2026-12-26T05:24:53Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-69",
+        "items": [
+          {
+            "title": "Better translations",
+            "body": "The main screens are now fully in German, French, Spanish, Portuguese, Italian, Dutch and Polish, and odd ones are fixed: the German Back button no longer says Rücken, the one you lie on."
+          }
+        ]
+      },
+      {
+        "build": 68,
+        "date": "2026-12-26T04:17:51Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-68",
+        "items": [
+          {
+            "title": "Pick your apps during setup",
+            "body": "On a new phone, choose the Cuttle apps you want and they're installed in one go. The cuttlefish swims further with each thing you allow."
+          }
+        ]
+      },
+      {
+        "build": 67,
+        "date": "2026-12-26T03:37:54Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-67",
+        "items": [
+          {
+            "title": "Two panes on wide screens",
+            "body": "On tablets, unfolded foldables and phones held sideways, your apps stay on the left while an app's page, What's new or Settings opens beside them."
+          }
+        ]
+      },
+      {
+        "build": 66,
+        "date": "2026-12-26T03:02:07Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-66",
+        "items": [
+          {
+            "title": "A new widget",
+            "body": "The cuttlefish swims on your home screen too, with your other Cuttle apps one tap away and a dot on those with an update waiting. Add it from Settings → Add the widget."
+          },
+          {
+            "title": "Update history with what changed",
+            "body": "Update history is sorted by day, and shows what each update brought."
+          }
+        ]
+      },
       {
         "build": 64,
         "date": "2026-12-26T01:46:13Z",
@@ -674,111 +707,6 @@
           {
             "title": "A page for every app",
             "body": "Tap an app to see pictures of it, what's new, its size and version, and everything you can do with it in one place. Pictures open full screen and work offline."
-          }
-        ]
-      },
-      {
-        "build": 57,
-        "date": "2026-12-25T21:35:37Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-57",
-        "items": [
-          {
-            "title": "Cuttle Apps tells you when it has updated itself",
-            "body": "Android closes Cuttle Apps while it's being updated. Now a notification says once that's done and what changed, and a tap opens it again."
-          }
-        ]
-      },
-      {
-        "build": 56,
-        "date": "2026-12-25T21:21:35Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-56",
-        "items": [
-          {
-            "title": "See the download size first",
-            "body": "Each app shows how big its update or install is before you start it, for your phone's own processor. The mobile data question says how much it would use."
-          }
-        ]
-      },
-      {
-        "build": 54,
-        "date": "2026-12-25T20:40:30Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-54",
-        "items": [
-          {
-            "title": "Add the widget from Settings",
-            "body": "Settings → Background updates → Add the widget puts it on your home screen, where it shows what's ready and can update everything with one tap. Its preview picture now looks like the real thing too."
-          },
-          {
-            "title": "What's new without the repeats",
-            "body": "Each change is listed once, under the build that first had it, instead of again for every build that followed."
-          }
-        ]
-      },
-      {
-        "build": 52,
-        "date": "2026-12-25T12:14:24Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-52",
-        "items": [
-          {
-            "title": "Update straight from the notification",
-            "body": "Update notifications now have an Update button that starts everything that's ready. Update all on the home-screen widget does the same, where before it only looked for updates."
-          },
-          {
-            "title": "Downloads carry on where they stopped",
-            "body": "If the connection drops, Cuttle Apps tries again by itself and continues from what it already has, even after it's been closed. Cancelling still clears the download."
-          }
-        ]
-      },
-      {
-        "build": 50,
-        "date": "2026-12-25T09:49:53Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-50",
-        "items": [
-          {
-            "title": "A cuttlefish on the loading bars",
-            "body": "It swims along as an app downloads, and across while Cuttle Apps installs or looks for updates."
-          },
-          {
-            "title": "New releases are noticed sooner",
-            "body": "Cuttle Apps now looks every hour instead of once a day, and every few minutes while it's open. You're told once about each update, and an update that fails waits a day before it's tried again by itself."
-          },
-          {
-            "title": "See what changed everywhere",
-            "body": "Each update lists its changes right on the home screen and in its notification. The new What's new button shows the latest changes in every Cuttle app, and works offline once loaded."
-          }
-        ]
-      },
-      {
-        "build": 48,
-        "date": "2026-12-25T00:50:10Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-48",
-        "items": [
-          {
-            "title": "A simpler home screen",
-            "body": "Apps are grouped by what they need, and each update says what it brings. Tap an app for its versions, notes and everything else. How installs work has moved to Settings, and only comes back here if it needs your help."
-          },
-          {
-            "title": "A much smaller app",
-            "body": "Cuttle Apps is now about 7 MB instead of 20 MB. Code and pictures nothing used are gone, and everything works as before."
-          },
-          {
-            "title": "Smaller downloads for other apps too",
-            "body": "When an app offers a small version for your phone's processor, Cuttle Apps now picks that one by itself."
-          }
-        ]
-      },
-      {
-        "build": 47,
-        "date": "2026-12-24T23:40:33Z",
-        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-47",
-        "items": [
-          {
-            "title": "Shoal is now Cuttle Apps",
-            "body": "A new name and icon for the same app. Your settings, sign-ins and updates carry on as before."
-          },
-          {
-            "title": "The other apps have new names too",
-            "body": "Angelfish is now CuttleTube, Butterflyfish is now CuttleFeed and Squill is now CuttleNotes. Each card shows the old name as well, and an app takes on its new name on your phone when it next updates."
           }
         ]
       }
