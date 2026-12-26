@@ -6,8 +6,53 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-25T22:10:32Z</updated>
+  <updated>2026-12-26T00:12:39Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleFeed build 110</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-110</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-110"/>
+    <published>2026-12-26T00:12:39Z</published>
+    <updated>2026-12-26T00:12:39Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Direct messages:&lt;/strong&gt; Read and write Bluesky messages, from the envelope at the top of Notifications or on someone's profile. Answer requests, react, mute or leave a chat. You'll need to sign in once more, so Bluesky can ask whether to allow it.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 109</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-109</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-109"/>
+    <published>2026-12-25T23:45:38Z</published>
+    <updated>2026-12-25T23:45:38Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Swipe through videos:&lt;/strong&gt; The new Videos button on Home plays Bluesky's videos full screen, one after another. Swipe up for the next, tap to pause, double-tap to like, or switch to the people you follow.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 60</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-60</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-60"/>
+    <published>2026-12-25T23:09:30Z</published>
+    <updated>2026-12-25T23:09:30Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Leave while it downloads:&lt;/strong&gt; Downloads carry on when you go to another app or turn the screen off. A notification shows how far each one is, with a Cancel button, and another tells you when it's ready to install.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 59</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-59</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-59"/>
+    <published>2026-12-25T22:36:23Z</published>
+    <updated>2026-12-25T22:36:23Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Smooth from screen to screen:&lt;/strong&gt; An app's icon glides from the list onto its page, and swiping back shows the screen underneath as you go. Every screen is where you left it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;From What's new to the app:&lt;/strong&gt; Open a change in What's new and tap See this app to go straight to its page.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 108</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-108</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-108"/>
+    <published>2026-12-25T22:16:24Z</published>
+    <updated>2026-12-25T22:16:24Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;The unread number clears:&lt;/strong&gt; Opening Notifications now marks your Bluesky ones as read, so the red number goes. Before, it could get stuck on ones Bluesky counts but doesn't list.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleTube build 114</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-114</id>
@@ -277,15 +322,6 @@
     <updated>2026-12-24T23:37:37Z</updated>
     <category term="squill" label="CuttleNotes"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Type a time in a reminder:&lt;/strong&gt; Write "call mum tomorrow 5pm" or "bins every other tuesday" and tap once to set it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Repeats that fit:&lt;/strong&gt; Every 2 weeks, every 3 months, or only on the days you choose. Update Squill on all your devices, as older versions ring on the plain repeat.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Find reminders, and undo:&lt;/strong&gt; Search them, and take back a tick or a delete, on the phone and the computer.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Better note search:&lt;/strong&gt; Narrow it down with tag:, folder:, title:, is:todo or "exact words", and see the part that matched. Sort notes by date or name.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Find and replace, and an outline:&lt;/strong&gt; Look for words inside a note, change them all, or jump to a heading. Callouts and ==highlights== show in reading view.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tidy shapes:&lt;/strong&gt; Hold the pen still at the end of a stroke to turn it into a clean line, circle or box. Undo brings back your own.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Slide layouts and themes:&lt;/strong&gt; Six layouts, six colour themes, and lines that help things line up as you drag.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A quicker computer app:&lt;/strong&gt; Ctrl+P goes to any note or command, F1 lists the shortcuts, and there's a trash, a web page export and find in a note.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Safer notes:&lt;/strong&gt; Words typed during a sync, a failed save or a clash between devices are kept, and renaming a note updates more kinds of link.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleFeed build 95</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-95</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-95"/>
-    <published>2026-12-24T23:35:11Z</published>
-    <updated>2026-12-24T23:35:11Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Saved posts and quotes:&lt;/strong&gt; Save a post from its menu and find it at the top of your profile. The repost button now also quotes, and tapping the counts on a post shows who liked, reposted or quoted it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Choose your feeds:&lt;/strong&gt; The new Feeds button on Home finds, previews, pins and reorders feeds. Search suggests people, remembers recent searches, shows what's trending and can filter by person, date and language.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Better notifications:&lt;/strong&gt; The tab shows how many are unread, similar ones share a row, and tapping a reply opens the reply. Settings can also show them as phone notifications, off unless you turn it on.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;More say over who you meet:&lt;/strong&gt; Block or report posts and accounts, mute whole threads, and choose who can reply to or quote what you post.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Easier threads and posting:&lt;/strong&gt; Sort replies, continue long threads, pull to refresh, and get suggestions when you type an @. Web addresses link without https://.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pitch black and text size:&lt;/strong&gt; Settings → Appearance has a pure black dark theme for OLED screens and four sizes for post text.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>Cuttle Apps build 46</title>

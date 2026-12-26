@@ -429,14 +429,47 @@
   "butterflyfish": {
     "name": "CuttleFeed",
     "latest": {
-      "build": 107,
-      "date": "2026-12-25T21:48:08Z",
-      "size": 8754892,
-      "sha256": "4c809094f19ff0950fd77933381dc25406be447346293efc380a7dab11951bed",
-      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-107/CuttleFeed.apk",
-      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-107"
+      "build": 110,
+      "date": "2026-12-26T00:12:39Z",
+      "size": 8807592,
+      "sha256": "c274c84db8068b38b21358b1763f52782f980590def4df38c3e1d6ea06edc033",
+      "url": "https://github.com/ShoalApps/butterflyfish/releases/download/build-110/CuttleFeed.apk",
+      "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-110"
     },
     "notes": [
+      {
+        "build": 110,
+        "date": "2026-12-26T00:12:39Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-110",
+        "items": [
+          {
+            "title": "Direct messages",
+            "body": "Read and write Bluesky messages, from the envelope at the top of Notifications or on someone's profile. Answer requests, react, mute or leave a chat. You'll need to sign in once more, so Bluesky can ask whether to allow it."
+          }
+        ]
+      },
+      {
+        "build": 109,
+        "date": "2026-12-25T23:45:38Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-109",
+        "items": [
+          {
+            "title": "Swipe through videos",
+            "body": "The new Videos button on Home plays Bluesky's videos full screen, one after another. Swipe up for the next, tap to pause, double-tap to like, or switch to the people you follow."
+          }
+        ]
+      },
+      {
+        "build": 108,
+        "date": "2026-12-25T22:16:24Z",
+        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-108",
+        "items": [
+          {
+            "title": "The unread number clears",
+            "body": "Opening Notifications now marks your Bluesky ones as read, so the red number goes. Before, it could get stuck on ones Bluesky counts but doesn't list."
+          }
+        ]
+      },
       {
         "build": 107,
         "date": "2026-12-25T21:48:08Z",
@@ -563,51 +596,46 @@
             "body": "A new name and icon for the same app. Your accounts, drafts and settings are where you left them, and updates carry on as usual."
           }
         ]
-      },
-      {
-        "build": 95,
-        "date": "2026-12-24T23:35:11Z",
-        "page": "https://github.com/ShoalApps/butterflyfish/releases/tag/build-95",
-        "items": [
-          {
-            "title": "Saved posts and quotes",
-            "body": "Save a post from its menu and find it at the top of your profile. The repost button now also quotes, and tapping the counts on a post shows who liked, reposted or quoted it."
-          },
-          {
-            "title": "Choose your feeds",
-            "body": "The new Feeds button on Home finds, previews, pins and reorders feeds. Search suggests people, remembers recent searches, shows what's trending and can filter by person, date and language."
-          },
-          {
-            "title": "Better notifications",
-            "body": "The tab shows how many are unread, similar ones share a row, and tapping a reply opens the reply. Settings can also show them as phone notifications, off unless you turn it on."
-          },
-          {
-            "title": "More say over who you meet",
-            "body": "Block or report posts and accounts, mute whole threads, and choose who can reply to or quote what you post."
-          },
-          {
-            "title": "Easier threads and posting",
-            "body": "Sort replies, continue long threads, pull to refresh, and get suggestions when you type an @. Web addresses link without https://."
-          },
-          {
-            "title": "Pitch black and text size",
-            "body": "Settings → Appearance has a pure black dark theme for OLED screens and four sizes for post text."
-          }
-        ]
       }
     ]
   },
   "shoal": {
     "name": "Cuttle Apps",
     "latest": {
-      "build": 58,
-      "date": "2026-12-25T22:01:35Z",
-      "size": 7056159,
-      "sha256": "2c722aa17f728cda5420d140efe03d6d1bd4b7466abc97aad01f6ef77039366e",
-      "url": "https://github.com/ShoalApps/shoal/releases/download/build-58/CuttleApps.apk",
-      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-58"
+      "build": 60,
+      "date": "2026-12-25T23:09:30Z",
+      "size": 7105443,
+      "sha256": "5329d3ed6bfeab1e677147e34bbdf6d0e428fc58e26378de4f9ad208388da78f",
+      "url": "https://github.com/ShoalApps/shoal/releases/download/build-60/CuttleApps.apk",
+      "page": "https://github.com/ShoalApps/shoal/releases/tag/build-60"
     },
     "notes": [
+      {
+        "build": 60,
+        "date": "2026-12-25T23:09:30Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-60",
+        "items": [
+          {
+            "title": "Leave while it downloads",
+            "body": "Downloads carry on when you go to another app or turn the screen off. A notification shows how far each one is, with a Cancel button, and another tells you when it's ready to install."
+          }
+        ]
+      },
+      {
+        "build": 59,
+        "date": "2026-12-25T22:36:23Z",
+        "page": "https://github.com/ShoalApps/shoal/releases/tag/build-59",
+        "items": [
+          {
+            "title": "Smooth from screen to screen",
+            "body": "An app's icon glides from the list onto its page, and swiping back shows the screen underneath as you go. Every screen is where you left it."
+          },
+          {
+            "title": "From What's new to the app",
+            "body": "Open a change in What's new and tap See this app to go straight to its page."
+          }
+        ]
+      },
       {
         "build": 58,
         "date": "2026-12-25T22:01:35Z",
