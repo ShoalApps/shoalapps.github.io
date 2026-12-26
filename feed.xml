@@ -6,8 +6,53 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-26T19:41:54Z</updated>
+  <updated>2026-12-26T22:50:57Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>Cuttle Apps build 81</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-81</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-81"/>
+    <published>2026-12-26T22:50:57Z</published>
+    <updated>2026-12-26T22:50:57Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Updates while you sleep:&lt;/strong&gt; Turn on Only while charging in Settings, and updates that go in by themselves wait until your phone is plugged in. The ones you start don't wait.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 137</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-137</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-137"/>
+    <published>2026-12-26T22:29:27Z</published>
+    <updated>2026-12-26T22:29:27Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Shorts without a connection:&lt;/strong&gt; Opening Shorts just as your connection drops could close the app. It now stays open and tells you what's wrong.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A queue you can shape:&lt;/strong&gt; The queue now shows each video's picture and how long it all takes. Drag a video by its handle to move it, shuffle the lot, or save the queue as a playlist. Removed something by mistake? Undo puts it back where it was.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 80</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-80</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-80"/>
+    <published>2026-12-26T21:38:55Z</published>
+    <updated>2026-12-26T21:38:55Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Choose the app's colours:&lt;/strong&gt; Settings has a palette for each icon: Reef, Ocean, Coral, Urchin, Anemone, Kelp and Deep sea, or your wallpaper's colours as before. The widget follows, and phones older than Android 12 finally have a choice.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Calmer installs on older phones:&lt;/strong&gt; On Android 8 and 9, Cuttle Apps could ask you to install an app twice, or say an install didn't finish when it had. It now waits for Android's answer.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 135</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-135</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-135"/>
+    <published>2026-12-26T20:22:33Z</published>
+    <updated>2026-12-26T20:22:33Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;New videos, at a glance:&lt;/strong&gt; A notification about a new video now shows its picture and the channel's, with buttons to add it to your queue or download it without opening the app. Videos you filter out of your feeds, such as Shorts when they're off, no longer notify you.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 79</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-79</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-79"/>
+    <published>2026-12-26T20:03:59Z</published>
+    <updated>2026-12-26T20:03:59Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Send an app without internet:&lt;/strong&gt; Open an app's page, tap Share, then Send the app itself. It goes straight to a phone nearby with Quick Share or Bluetooth, and Cuttle Apps can send itself too.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleFeed build 125</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-125</id>
@@ -252,15 +297,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Check-up:&lt;/strong&gt; Updates not arriving? Settings has a check-up that goes through everything they depend on, from your connection to Android's battery limits, and has a button to fix what's in the way.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>CuttleTube build 123</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-123</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-123"/>
-    <published>2026-12-26T08:34:54Z</published>
-    <updated>2026-12-26T08:34:54Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Take a playlist with you:&lt;/strong&gt; Download all saves a whole playlist for offline, as videos or only the sound. You can stop it halfway.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleFeed build 115</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-115</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-115"/>
@@ -268,15 +304,6 @@
     <updated>2026-12-26T07:47:33Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Write threads:&lt;/strong&gt; Add another post while writing one, as many as you need, and post them all at once. They're sent together, so a thread never stops halfway. Tap any of them to change it first.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Share into CuttleFeed:&lt;/strong&gt; CuttleFeed is now in Android's share menu. Send it a link, some words, up to four pictures or a video from any app, and a new Bluesky post starts with it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Link previews:&lt;/strong&gt; Links in your posts now get a card with the page's title and picture. Take it off with the cross, or delete the link's text and keep the card.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleTube build 122</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-122</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-122"/>
-    <published>2026-12-26T07:40:25Z</published>
-    <updated>2026-12-26T07:40:25Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Carries on after a tunnel:&lt;/strong&gt; If your connection drops, the player says so, then plays on from the same spot once you're back online.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>Cuttle Apps build 71</title>
@@ -295,33 +322,6 @@
     <updated>2026-12-26T06:36:00Z</updated>
     <category term="shoal" label="Cuttle Apps"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;New pictures on the app pages:&lt;/strong&gt; Each app's page shows what it can do on cards in its own colour, with new pictures of CuttleTube and Cuttle Apps. Tap one to fill the screen, then pinch or tap twice to look closer.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Cuttle Apps build 69</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-69</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-69"/>
-    <published>2026-12-26T05:24:53Z</published>
-    <updated>2026-12-26T05:24:53Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Better translations:&lt;/strong&gt; The main screens are now fully in German, French, Spanish, Portuguese, Italian, Dutch and Polish, and odd ones are fixed: the German Back button no longer says Rücken, the one you lie on.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Cuttle Apps build 68</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-68</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-68"/>
-    <published>2026-12-26T04:17:51Z</published>
-    <updated>2026-12-26T04:17:51Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Pick your apps during setup:&lt;/strong&gt; On a new phone, choose the Cuttle apps you want and they're installed in one go. The cuttlefish swims further with each thing you allow.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Cuttle Apps build 67</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-67</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-67"/>
-    <published>2026-12-26T03:37:54Z</published>
-    <updated>2026-12-26T03:37:54Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Two panes on wide screens:&lt;/strong&gt; On tablets, unfolded foldables and phones held sideways, your apps stay on the left while an app's page, What's new or Settings opens beside them.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>CuttleFeed build 113</title>
