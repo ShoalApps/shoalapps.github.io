@@ -6,8 +6,80 @@
   <link rel="self" type="application/atom+xml" href="https://shoalapps.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://shoalapps.github.io/news.html"/>
   <icon>https://shoalapps.github.io/logo.svg</icon>
-  <updated>2026-12-26T15:10:27Z</updated>
+  <updated>2026-12-26T19:41:54Z</updated>
   <author><name>Cuttle Apps</name></author>
+  <entry>
+    <title>CuttleFeed build 125</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-125</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-125"/>
+    <published>2026-12-26T19:41:54Z</published>
+    <updated>2026-12-26T19:41:54Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Long episodes download fully:&lt;/strong&gt; Downloading a long podcast episode carries on when you leave the app, and if you allow notifications, one shows how far it is.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>Cuttle Apps build 78</title>
+    <id>tag:shoalapps.github.io,2026:shoal/build-78</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-78"/>
+    <published>2026-12-26T19:23:38Z</published>
+    <updated>2026-12-26T19:23:38Z</updated>
+    <category term="shoal" label="Cuttle Apps"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Five languages finished:&lt;/strong&gt; Russian, Turkish, Japanese, Korean and Swedish now cover the app pages, the check-up, accounts and error messages as well, instead of falling back to English.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Installing while you leave Wi-Fi:&lt;/strong&gt; Tap Install just as your phone changes networks and it waits a moment instead of giving up. If a download can't go on, it now says plainly why.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 134</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-134</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-134"/>
+    <published>2026-12-26T19:11:52Z</published>
+    <updated>2026-12-26T19:11:52Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Not interested:&lt;/strong&gt; Tap the three dots on a suggested video or Short and choose Not interested. It makes way at once, with an Undo, and its channel is suggested less each time you do it. This stays on your phone. The same menu can now download a video, too.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 133</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-133</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-133"/>
+    <published>2026-12-26T18:09:54Z</published>
+    <updated>2026-12-26T18:09:54Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Tidier Shorts and channels:&lt;/strong&gt; The buttons on Shorts stay readable on any video. On a channel's page, tap its description to read all of it.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 124</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-124</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-124"/>
+    <published>2026-12-26T17:57:19Z</published>
+    <updated>2026-12-26T17:57:19Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Your own lists:&lt;/strong&gt; Make Bluesky lists and read the posts of just the people on them. Add someone from the menu on their profile, and find your lists under Feeds, where you can pin one to Home.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 132</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-132</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-132"/>
+    <published>2026-12-26T17:13:55Z</published>
+    <updated>2026-12-26T17:13:55Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Find any setting:&lt;/strong&gt; Settings has a search box, which works in your language too. Captions and their size are now under Playback.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleFeed build 123</title>
+    <id>tag:shoalapps.github.io,2026:butterflyfish/build-123</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-123"/>
+    <published>2026-12-26T16:49:36Z</published>
+    <updated>2026-12-26T16:49:36Z</updated>
+    <category term="butterflyfish" label="CuttleFeed"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Pin your posts:&lt;/strong&gt; Keep one of your Bluesky posts at the top of your profile. Tap the three dots on the post, then Pin to your profile.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <title>CuttleTube build 131</title>
+    <id>tag:shoalapps.github.io,2026:angelfish/build-131</id>
+    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-131"/>
+    <published>2026-12-26T16:15:03Z</published>
+    <updated>2026-12-26T16:15:03Z</updated>
+    <category term="angelfish" label="CuttleTube"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Your time, your choice:&lt;/strong&gt; Time watched, in the You tab, shows your week. If you like, it can also suggest a break after a long sitting.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>CuttleTube build 130</title>
     <id>tag:shoalapps.github.io,2026:angelfish/build-130</id>
@@ -225,15 +297,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;New pictures on the app pages:&lt;/strong&gt; Each app's page shows what it can do on cards in its own colour, with new pictures of CuttleTube and Cuttle Apps. Tap one to fill the screen, then pinch or tap twice to look closer.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>CuttleTube build 121</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-121</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-121"/>
-    <published>2026-12-26T06:31:58Z</published>
-    <updated>2026-12-26T06:31:58Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Search inside a channel:&lt;/strong&gt; Tap the magnifying glass on a channel's page to look through only its videos, however old.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Flick the player away:&lt;/strong&gt; A short flick now shrinks the player or opens it again, without dragging it across the screen.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>Cuttle Apps build 69</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-69</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-69"/>
@@ -252,15 +315,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Pick your apps during setup:&lt;/strong&gt; On a new phone, choose the Cuttle apps you want and they're installed in one go. The cuttlefish swims further with each thing you allow.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>CuttleTube build 120</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-120</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-120"/>
-    <published>2026-12-26T04:06:10Z</published>
-    <updated>2026-12-26T04:06:10Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Mark the moment:&lt;/strong&gt; Tap Moments under a video to save the point you're at, with a note if you like. The You tab lists them all; tap one to jump straight there, or share a video's moments as text with links.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>Cuttle Apps build 67</title>
     <id>tag:shoalapps.github.io,2026:shoal/build-67</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-67"/>
@@ -270,33 +324,6 @@
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Two panes on wide screens:&lt;/strong&gt; On tablets, unfolded foldables and phones held sideways, your apps stay on the left while an app's page, What's new or Settings opens beside them.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
-    <title>CuttleTube build 119</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-119</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-119"/>
-    <published>2026-12-26T03:11:17Z</published>
-    <updated>2026-12-26T03:11:17Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Back up everything:&lt;/strong&gt; Settings, then Data: save your settings, subscriptions, groups, playlists and history to one file, and bring them back here or on a new phone. Your sign-in is never in the file.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Cuttle Apps build 66</title>
-    <id>tag:shoalapps.github.io,2026:shoal/build-66</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/shoal/releases/tag/build-66"/>
-    <published>2026-12-26T03:02:07Z</published>
-    <updated>2026-12-26T03:02:07Z</updated>
-    <category term="shoal" label="Cuttle Apps"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;A new widget:&lt;/strong&gt; The cuttlefish swims on your home screen too, with your other Cuttle apps one tap away and a dot on those with an update waiting. Add it from Settings → Add the widget.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Update history with what changed:&lt;/strong&gt; Update history is sorted by day, and shows what each update brought.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleTube build 118</title>
-    <id>tag:shoalapps.github.io,2026:angelfish/build-118</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/angelfish/releases/tag/build-118"/>
-    <published>2026-12-26T02:39:01Z</published>
-    <updated>2026-12-26T02:39:01Z</updated>
-    <category term="angelfish" label="CuttleTube"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;The whole channel:&lt;/strong&gt; Channel pages now have Shorts, Live and Playlists beside Videos. Open a Short there and you can swipe on through that channel's others.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;YouTube playlists:&lt;/strong&gt; Play a channel's playlist from the start, shuffle it, or save a copy to this phone. Links to playlists and channels from other apps open here too.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Straight into a group:&lt;/strong&gt; On the page of a channel you're subscribed to, tap Add to group to choose its groups.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
     <title>CuttleFeed build 113</title>
     <id>tag:shoalapps.github.io,2026:butterflyfish/build-113</id>
     <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-113"/>
@@ -304,33 +331,6 @@
     <updated>2026-12-26T02:20:59Z</updated>
     <category term="butterflyfish" label="CuttleFeed"/>
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Post videos:&lt;/strong&gt; Add a video of up to 10 minutes to a Bluesky post, with alt text. Large ones are made smaller on your phone first, so they upload faster.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleFeed build 112</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-112</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-112"/>
-    <published>2026-12-26T01:21:32Z</published>
-    <updated>2026-12-26T01:21:32Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Send posts to friends:&lt;/strong&gt; A post's menu now has Send in a message: pick a chat or search for someone, and add a few words if you like.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Notifications open where they should:&lt;/strong&gt; Tapping a phone notification or the widget now always shows Notifications, instead of a chat or post you'd left open there.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleFeed build 111</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-111</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-111"/>
-    <published>2026-12-26T00:37:19Z</published>
-    <updated>2026-12-26T00:37:19Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Message notifications:&lt;/strong&gt; Bluesky messages now show up on your phone too, with the same Notify me on this phone setting. Muted chats and requests stay quiet.&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>CuttleFeed build 110</title>
-    <id>tag:shoalapps.github.io,2026:butterflyfish/build-110</id>
-    <link rel="alternate" type="text/html" href="https://github.com/ShoalApps/butterflyfish/releases/tag/build-110"/>
-    <published>2026-12-26T00:12:39Z</published>
-    <updated>2026-12-26T00:12:39Z</updated>
-    <category term="butterflyfish" label="CuttleFeed"/>
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Direct messages:&lt;/strong&gt; Read and write Bluesky messages, from the envelope at the top of Notifications or on someone's profile. Answer requests, react, mute or leave a chat. You'll need to sign in once more, so Bluesky can ask whether to allow it.&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>CuttleNotes build 47</title>
